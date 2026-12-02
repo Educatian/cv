@@ -1,6 +1,6 @@
 window.__cvSiteData = {
-  "generatedAt": "2026-12-02T17:00:39.437933+00:00",
-  "sourceCv": "/home/runner/work/cv/cv/CV_202605_MOON.docx",
+  "generatedAt": "2026-12-02T18:05:30.144103+00:00",
+  "sourceCv": "CV_202605_MOON.docx",
   "profile": {
     "name": "Dr. Jewoong Moon",
     "cvDate": "November 11, 2026",
@@ -20,7 +20,7 @@ window.__cvSiteData = {
     "homepage": "https://educatian.github.io/cv",
     "researchgate": "https://www.researchgate.net/profile/Jewoong-Moon",
     "labWebsite": "https://educatian.github.io/adie",
-    "cvDownloadPath": "CV_202605_MOON.docx?v=be67ec7da6f9",
+    "cvDownloadPath": "CV_202605_MOON.docx?v=c61e346b1a61",
     "cvDownloadFilename": "CV_20261111_MOON.docx"
   },
   "contact": {
@@ -51,7 +51,7 @@ window.__cvSiteData = {
       "label": "Book chapters"
     },
     {
-      "value": "42",
+      "value": "46",
       "label": "Working papers"
     },
     {
@@ -1676,6 +1676,42 @@ window.__cvSiteData = {
       "type": "Journal Manuscript",
       "status": "Submitted",
       "year": "Pipeline",
+      "title": "How K-12 School Districts Define AI Governance: Shared Policy Language, Local Variation, and Unequal Public Visibility",
+      "authors": "Kim, J., Moon, J., & Yang, M.",
+      "note": "",
+      "venue": "American Journal of Education",
+      "citation": "Kim, J., Moon, J., & Yang, M. (Submitted). How K-12 School Districts Define AI Governance: Shared Policy Language, Local Variation, and Unequal Public Visibility. American Journal of Education.",
+      "link": ""
+    },
+    {
+      "bucket": "Submitted or Under Review",
+      "type": "Journal Manuscript",
+      "status": "Submitted",
+      "year": "Pipeline",
+      "title": "Designing feedback-supported immersive virtual reality for safety training",
+      "authors": "Awoyemi, I. D., Moon, J., Abu, S., & Song, S.",
+      "note": "mentored collaboration",
+      "venue": "TechTrends",
+      "citation": "* Awoyemi, I. D., Moon, J., Abu, S., & Song, S. (Submitted). Designing feedback-supported immersive virtual reality for safety training. TechTrends.",
+      "link": ""
+    },
+    {
+      "bucket": "Submitted or Under Review",
+      "type": "Journal Manuscript",
+      "status": "Submitted",
+      "year": "Pipeline",
+      "title": "Students’ judgements of embodied agent feedback and dialogue in immersive safety training",
+      "authors": "Awoyemi, I. D., Moon, J., Abu, S., & Song, S.",
+      "note": "mentored collaboration",
+      "venue": "Journal of Computer Assisted Learning",
+      "citation": "* Awoyemi, I. D., Moon, J., Abu, S., & Song, S. (Submitted). Students’ judgements of embodied agent feedback and dialogue in immersive safety training. Journal of Computer Assisted Learning.",
+      "link": ""
+    },
+    {
+      "bucket": "Submitted or Under Review",
+      "type": "Journal Manuscript",
+      "status": "Submitted",
+      "year": "Pipeline",
       "title": "Evaluating generative AI tutors across learners’ cognitive profiles through post hoc log analysis",
       "authors": "Moon, J., & Lee, J. Y.",
       "note": "",
@@ -1784,18 +1820,6 @@ window.__cvSiteData = {
       "type": "Journal Manuscript",
       "status": "Submitted",
       "year": "Pipeline",
-      "title": "Teacher engagement in play-based teaching: An interaction analysis in mixed-reality simulation",
-      "authors": "Lim, J., Moon, J., & Chen, Y.",
-      "note": "",
-      "venue": "Journal of Research on Technology in Education",
-      "citation": "Lim, J., Moon, J., & Chen, Y. (Submitted). Teacher engagement in play-based teaching: An interaction analysis in mixed-reality simulation. Journal of Research on Technology in Education.",
-      "link": ""
-    },
-    {
-      "bucket": "Submitted or Under Review",
-      "type": "Journal Manuscript",
-      "status": "Submitted",
-      "year": "Pipeline",
       "title": "Learning to orchestrate with generative-AI student agents: Process analytics of pre-service teacher discourse",
       "authors": "Moon, J., Hong, S., & Hwang, J.",
       "note": "corresponding author",
@@ -1866,13 +1890,13 @@ window.__cvSiteData = {
     {
       "bucket": "Submitted or Under Review",
       "type": "Journal Manuscript",
-      "status": "Under review",
+      "status": "Revising to resubmit",
       "year": "Pipeline",
       "title": "A Bayesian meta-analysis of virtual reality-based safety training in construction sector",
       "authors": "Moon, J., Awoyemi, I., Abu, S., Kim, E., & Marchiori, R.",
       "note": "corresponding author",
       "venue": "Virtual Reality",
-      "citation": "*‡ Moon, J., Awoyemi, I., Abu, S., Kim, E., & Marchiori, R. (Under review). A Bayesian meta-analysis of virtual reality-based safety training in construction sector. Virtual Reality.",
+      "citation": "*‡ Moon, J., Awoyemi, I., Abu, S., Kim, E., & Marchiori, R. (Revising to resubmit). A Bayesian meta-analysis of virtual reality-based safety training in construction sector. Virtual Reality.",
       "link": ""
     },
     {
@@ -1938,13 +1962,13 @@ window.__cvSiteData = {
     {
       "bucket": "Submitted or Under Review",
       "type": "Journal Manuscript",
-      "status": "Under review",
+      "status": "Revising to resubmit",
       "year": "Pipeline",
       "title": "Exploring fidelity dimensions in extended reality technologies for mechanical engineering education: A systematic review",
       "authors": "Awoyemi, I., Abu, S., Yuvaraja, H. K., Patiballa, K., & Moon, J.",
       "note": "mentored collaboration",
       "venue": "TechTrends",
-      "citation": "* Awoyemi, I., Abu, S., Yuvaraja, H. K., Patiballa, K., & Moon, J. (Under review). Exploring fidelity dimensions in extended reality technologies for mechanical engineering education: A systematic review. TechTrends. (ESCI-indexed journal).",
+      "citation": "* Awoyemi, I., Abu, S., Yuvaraja, H. K., Patiballa, K., & Moon, J. (Revising to resubmit). Exploring fidelity dimensions in extended reality technologies for mechanical engineering education: A systematic review. TechTrends. (ESCI-indexed journal).",
       "link": ""
     },
     {
@@ -1998,13 +2022,25 @@ window.__cvSiteData = {
     {
       "bucket": "Submitted or Under Review",
       "type": "Journal Manuscript",
-      "status": "Under review",
+      "status": "Revising to resubmit",
       "year": "Pipeline",
-      "title": "Exploratory versus structured interaction: Curiosity-related expression and information retention in two digital learning environments",
+      "title": "Exploratory versus structured interaction in two elementary classrooms: Curiosity-related expression and information retention",
       "authors": "Ham, E., & Moon, J.",
       "note": "corresponding author",
       "venue": "Behaviour & Information Technology",
-      "citation": "‡ Ham, E., & Moon, J. (Under review). Exploratory versus structured interaction: Curiosity-related expression and information retention in two digital learning environments. Behaviour & Information Technology.",
+      "citation": "‡ Ham, E., & Moon, J. (Revising to resubmit). Exploratory versus structured interaction in two elementary classrooms: Curiosity-related expression and information retention. Behaviour & Information Technology.",
+      "link": ""
+    },
+    {
+      "bucket": "Submitted or Under Review",
+      "type": "Book Chapter",
+      "status": "Submitted",
+      "year": "Pipeline",
+      "title": "Analytics in immersive learning experience design: Introducing the MIRROR framework",
+      "authors": "Moon, J., Awoyemi, I. D., Abu, S., Olowolafe, S., & Sharma, V.",
+      "note": "corresponding author",
+      "venue": "Educational media and technology yearbook (Research Corner). Springer",
+      "citation": "*‡ Moon, J., Awoyemi, I. D., Abu, S., Olowolafe, S., & Sharma, V. (Submitted). Analytics in immersive learning experience design: Introducing the MIRROR framework. Educational media and technology yearbook (Research Corner). Springer.",
       "link": ""
     },
     {
@@ -2060,6 +2096,30 @@ window.__cvSiteData = {
       "type": "Journal Manuscript",
       "status": "In preparation",
       "year": "Pipeline",
+      "title": "Balancing play and learning: PreK-5 teachers’ conceptualizations and enactments of play-based teaching in mixed reality simulation",
+      "authors": "Lim, J., Moon, J., Ramberg, E., Lee, J., Chen, Y., & Anderson, E.",
+      "note": "",
+      "venue": "Education 3-13",
+      "citation": "Lim, J., Moon, J., Ramberg, E., Lee, J., Chen, Y., & Anderson, E. (In preparation). Balancing play and learning: PreK-5 teachers’ conceptualizations and enactments of play-based teaching in mixed reality simulation. Education 3-13.",
+      "link": ""
+    },
+    {
+      "bucket": "In Preparation",
+      "type": "Journal Manuscript",
+      "status": "In preparation",
+      "year": "Pipeline",
+      "title": "Pausing to Ask: Help-Seeking Dialogues With a Generative AI Tutor in Manipulative Statistics Simulations",
+      "authors": "Moon, J., & Kim, T.",
+      "note": "",
+      "venue": "Technology, Knowledge and Learning",
+      "citation": "Moon, J., & Kim, T. (In preparation). Pausing to Ask: Help-Seeking Dialogues With a Generative AI Tutor in Manipulative Statistics Simulations. Technology, Knowledge and Learning.",
+      "link": ""
+    },
+    {
+      "bucket": "In Preparation",
+      "type": "Journal Manuscript",
+      "status": "In preparation",
+      "year": "Pipeline",
       "title": "Operationalising CEFR in L2 English writing assessment: Divergence patterns between human teachers and large language model judges",
       "authors": "Wong, W. L., & Moon, J.",
       "note": "",
@@ -2077,30 +2137,6 @@ window.__cvSiteData = {
       "note": "",
       "venue": "",
       "citation": "Wong, W. L., & Moon, J. (Revising to resubmit). When frontier LLMs disagree: Diametric scoring bias between Gemini and GPT-4o on CEFR writing in Malaysian upper primary ESL.",
-      "link": ""
-    },
-    {
-      "bucket": "In Preparation",
-      "type": "Journal Manuscript",
-      "status": "In preparation",
-      "year": "Pipeline",
-      "title": "Design and development research of immersive virtual reality-supported safety training for construction engineering education",
-      "authors": "Awoyemi, I. D., Moon, J., & Song, S.",
-      "note": "mentored collaboration",
-      "venue": "TechTrends",
-      "citation": "* Awoyemi, I. D., Moon, J., & Song, S. (In preparation). Design and development research of immersive virtual reality-supported safety training for construction engineering education. TechTrends.",
-      "link": ""
-    },
-    {
-      "bucket": "In Preparation",
-      "type": "Journal Manuscript",
-      "status": "In preparation",
-      "year": "Pipeline",
-      "title": "Judging value and credibility in feedback and dialogue with an embodied artificial intelligence agent in immersive safety training",
-      "authors": "Awoyemi, I. D., Moon, J., Abu, S., & Song, S.",
-      "note": "mentored collaboration",
-      "venue": "British Journal of Educational Technology",
-      "citation": "* Awoyemi, I. D., Moon, J., Abu, S., & Song, S. (In preparation). Judging value and credibility in feedback and dialogue with an embodied artificial intelligence agent in immersive safety training. British Journal of Educational Technology.",
       "link": ""
     },
     {
@@ -2141,6 +2177,18 @@ window.__cvSiteData = {
     },
     {
       "bucket": "In Preparation",
+      "type": "Book Chapter",
+      "status": "In preparation",
+      "year": "Pipeline",
+      "title": "Designing for epistemic immersion in graduate academic writing: A design journey with AI-mediated feedback",
+      "authors": "Moon, J., Cho, M.-H., & Wong, W. L.",
+      "note": "corresponding author",
+      "venue": "Immersive education and artificial intelligence: Critical perspectives on learning, design, and innovation",
+      "citation": "‡ Moon, J., Cho, M.-H., & Wong, W. L. (In preparation). Designing for epistemic immersion in graduate academic writing: A design journey with AI-mediated feedback. Immersive education and artificial intelligence: Critical perspectives on learning, design, and innovation.",
+      "link": ""
+    },
+    {
+      "bucket": "In Preparation",
       "type": "Conference Proposal",
       "status": "Revising to resubmit",
       "year": "Pipeline",
@@ -2177,11 +2225,11 @@ window.__cvSiteData = {
     }
   ],
   "workingPaperSummary": {
-    "total": 42,
-    "submittedOrUnderReview": 32,
-    "inPreparation": 10,
-    "journalManuscripts": 35,
-    "bookChapters": 3,
+    "total": 46,
+    "submittedOrUnderReview": 35,
+    "inPreparation": 11,
+    "journalManuscripts": 37,
+    "bookChapters": 5,
     "conferenceProposals": 4
   },
   "grants": {
