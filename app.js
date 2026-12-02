@@ -401,6 +401,26 @@ const serviceThumbProfiles = {
   },
 };
 
+// Additional local journal artwork for unpublished manuscripts. Existing gallery and
+// service artwork is reused below; provenance and text fallbacks are in SOURCES.md.
+const workingJournalCoverImages = {
+  "Behaviour & Information Technology": "assets/journal-covers/bit.webp",
+  "TechTrends": "assets/journal-covers/techtrends.webp",
+  "Virtual Reality": "assets/journal-covers/virtual-reality.webp",
+  "Education and Information Technologies": "assets/journal-covers/education-information-technologies.webp",
+  "Educational Technology Research and Development": "assets/journal-covers/etrd.webp",
+  "Metacognition and Learning": "assets/journal-covers/metacognition-learning.webp",
+  "Journal of Computing in Higher Education": "assets/journal-covers/computing-higher-education.webp",
+  "International Journal of Educational Technology in Higher Education": "assets/journal-covers/ethe.webp",
+  "Journal of Computer Assisted Learning": "assets/journal-covers/jcal.webp",
+  "Journal of Research in Science Teaching": "assets/journal-covers/research-science-teaching.webp",
+  "Computers and Education: Artificial Intelligence": "assets/journal-covers/ceai.webp",
+  "Internet and Higher Education": "assets/journal-covers/internet-higher-education.webp",
+  "International Journal of Educational Research": "assets/journal-covers/international-educational-research.webp",
+  "International Journal of Disaster Risk Reduction": "assets/journal-covers/disaster-risk-reduction.webp",
+  "Educational Research Review": "assets/journal-covers/educational-research-review.webp",
+};
+
 function slugifyVenue(value = "") {
   return value.toLowerCase().replace(/[^a-z0-9]+/g, "");
 }
@@ -1781,6 +1801,31 @@ function renderBookChapters() {
   document.dispatchEvent(new CustomEvent("panel:content-updated"));
 }
 
+function hasWorkingJournalThumb(item) {
+  return item.type === "Journal Manuscript" && item.bucket === "Submitted or Under Review";
+}
+
+function renderWorkingJournalThumb(item) {
+  if (!hasWorkingJournalThumb(item)) return "";
+  const venue = item.venue?.trim() || "Journal not specified";
+  const front = findJournalFrontProfile(item.venue);
+  // Prefer existing local gallery/service artwork; never introduce a hotlink.
+  const localImage = [workingJournalCoverImages[venue], front?.coverImage, serviceThumbProfiles[venue]?.image]
+    .find((image) => image?.startsWith("assets/")) || "";
+  return `
+    <figure class="working-paper-journal-artwork">
+      <div class="publication-thumb is-journal-front working-paper-journal-thumb">
+        ${localImage ? `<img class="journal-cover-image" src="${escapeHtml(localImage)}" alt="${escapeHtml(`${venue} journal cover; manuscript venue only`)}" width="320" height="420" loading="lazy" decoding="async" />` : ""}
+        <div class="journal-front theme-default working-paper-journal-fallback" role="img" aria-label="${escapeHtml(`${venue} — text journal thumbnail`)}" ${localImage ? "hidden" : ""}>
+          <span class="journal-front-topline">Journal</span>
+          <span class="journal-front-masthead">${escapeHtml(venue)}</span>
+        </div>
+      </div>
+      <figcaption>Manuscript</figcaption>
+    </figure>
+  `;
+}
+
 function renderWorkingPapers() {
   const list = document.getElementById("working-paper-list");
   if (!list) {
@@ -1802,8 +1847,9 @@ function renderWorkingPapers() {
   list.innerHTML = pagedItems
     .map(
       (item, index) => `
-        <li class="working-paper-item">
+        <li class="working-paper-item${hasWorkingJournalThumb(item) ? " has-journal-thumb" : ""}">
           <span class="working-paper-index">${startIndex + index + 1}</span>
+          ${renderWorkingJournalThumb(item)}
           <div class="working-paper-body">
             <div class="working-paper-meta">
               <span class="publication-year">${escapeHtml(item.year || "Pipeline")}</span>
@@ -1819,6 +1865,15 @@ function renderWorkingPapers() {
       `
     )
     .join("");
+
+  list.querySelectorAll(".working-paper-journal-thumb img").forEach((image) => {
+    const showFallback = () => {
+      image.hidden = true;
+      image.nextElementSibling.hidden = false;
+    };
+    image.addEventListener("error", showFallback, { once: true });
+    if (image.complete && image.naturalWidth === 0) showFallback();
+  });
 
   renderWorkingPaperPagination(totalPages);
   document.dispatchEvent(new CustomEvent("panel:content-updated"));
