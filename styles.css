@@ -5184,3 +5184,123 @@ body::before {
   }
 }
 
+
+
+/* Unpublished journal manuscripts reuse the published gallery's portrait frame. */
+.working-paper-item.has-journal-thumb {
+  grid-template-columns: 2rem 128px minmax(0, 1fr);
+  align-items: start;
+}
+
+.has-journal-thumb .working-paper-index {
+  min-height: 2rem;
+}
+
+.working-paper-journal-artwork {
+  min-width: 0;
+  margin: 0;
+}
+
+.working-paper-journal-thumb {
+  width: 100%;
+}
+
+.working-paper-journal-thumb .journal-cover-image {
+  object-fit: contain;
+}
+
+.working-paper-journal-fallback {
+  width: 100%;
+  min-height: 0;
+  padding: 0.7rem;
+  justify-content: center;
+  box-shadow: none;
+  border: 0;
+  border-radius: 0;
+  overflow-wrap: anywhere;
+}
+
+.working-paper-journal-fallback::before,
+.working-paper-journal-fallback::after {
+  display: none;
+}
+
+.working-paper-journal-fallback[hidden],
+.working-paper-journal-thumb img[hidden] {
+  display: none;
+}
+
+.working-paper-journal-fallback .journal-front-topline {
+  max-width: none;
+  font-size: 0.6rem;
+}
+
+.working-paper-journal-fallback .journal-front-masthead {
+  font-size: 0.85rem;
+  line-height: 1.3;
+}
+
+.working-paper-journal-artwork figcaption {
+  margin-top: 0.45rem;
+  color: var(--muted);
+  font-size: 0.65rem;
+  font-weight: 750;
+  letter-spacing: 0.05em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+@media (max-width: 760px) {
+  .working-paper-item.has-journal-thumb {
+    position: relative;
+    grid-template-columns: 96px minmax(0, 1fr);
+    gap: 0.65rem;
+  }
+
+  .has-journal-thumb .working-paper-index {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    width: 1.8rem;
+    min-height: 1.8rem;
+  }
+
+  .working-paper-journal-artwork {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .has-journal-thumb .working-paper-body {
+    display: contents;
+  }
+
+  .has-journal-thumb .working-paper-meta {
+    grid-column: 2;
+    grid-row: 1;
+    align-self: center;
+    min-width: 0;
+    padding-top: 1.5rem;
+  }
+
+  .has-journal-thumb .working-paper-status,
+  .has-journal-thumb .complete-publication-category {
+    max-width: 100%;
+    padding: 0.25rem 0.4rem;
+    font-size: 0.65rem;
+    letter-spacing: 0.04em;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .has-journal-thumb .working-paper-body > :not(.working-paper-meta) {
+    grid-column: 1 / -1;
+  }
+
+  .working-paper-journal-fallback {
+    padding: 0.5rem;
+  }
+
+  .working-paper-journal-fallback .journal-front-masthead {
+    font-size: 0.75rem;
+  }
+}

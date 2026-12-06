@@ -34,7 +34,13 @@ try {
   return
 }
 
-& git fetch origin 2>&1 | Out-Null
+# Read the current remote CV before parsing. Divergence and conflicting local
+# edits require a person; unattended refreshes must never choose a winning copy.
+. (Join-Path $PSScriptRoot 'cv_git_sync.ps1')
+if (-not (Sync-CvRemote -Root $Root -Log { param($Message) L $Message })) {
+  L '[autopush] remote reconciliation required; abort'
+  return
+}
 
 # --- Always regenerate site-data and sanity-check parser output. ----------
 # Rationale: docx mtime can lag actual edits (Word buffers saves) and the
@@ -89,8 +95,7 @@ if errors:
 L "[sanity] $sanity"
 if ($LASTEXITCODE -ne 0) {
   L "[autopush] SANITY CHECK FAILED -- parsed count != docx (n=N); not pushing"
-  # Revert generated files so next run starts clean
-  & git checkout -- assets/site-data.generated.json assets/site-data.js 2>&1 | Out-Null
+  # Preserve the failed output for inspection; do not discard working files.
   return
 }
 
@@ -117,18 +122,11 @@ if (-not $staged) {
   }
 }
 
-# --- Reconcile with remote without touching docx in working tree. ---------
-# `merge -s ours` records origin/main as a parent but keeps OUR content
-# verbatim (remote auto-regen commits are stale by construction).
-$behind = (& git rev-list "HEAD..origin/main" --count) -as [int]
-if ($behind -gt 0) {
-  L "[autopush] $behind commit(s) behind origin/main; merging with -s ours"
-  & git merge -s ours origin/main --no-edit 2>&1 | ForEach-Object { L "[merge] $_" }
-  if ($LASTEXITCODE -ne 0) {
-    L "[autopush] merge failed; aborting"
-    & git merge --abort 2>&1 | Out-Null
-    return
-  }
+# Recheck after the local commit in case another writer published during the
+# refresh. Leave divergent local commits intact and let a person reconcile them.
+if (-not (Sync-CvRemote -Root $Root -Log { param($Message) L $Message })) {
+  L '[autopush] remote changed during refresh; local commit preserved, not pushed'
+  return
 }
 
 # --- Push if ahead. -------------------------------------------------------

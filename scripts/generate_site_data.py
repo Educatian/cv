@@ -1423,7 +1423,7 @@ def build_site_data(cv_path: Path) -> Dict[str, object]:
 
     return {
         "generatedAt": dt.datetime.now(dt.timezone.utc).isoformat(),
-        "sourceCv": str(cv_path),
+        "sourceCv": cv_path.name,
         "profile": profile,
         "contact": contact,
         "overview": overview,
