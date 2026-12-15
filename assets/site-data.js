@@ -1,6 +1,6 @@
 window.__cvSiteData = {
-  "generatedAt": "2026-12-15T20:11:22.311916+00:00",
-  "sourceCv": "C:\\Users\\jewoo\\Desktop\\_System\\_projects\\cv\\CV_202605_MOON.docx",
+  "generatedAt": "2026-12-15T20:11:37.493843+00:00",
+  "sourceCv": "/home/runner/work/cv/cv/CV_202605_MOON.docx",
   "profile": {
     "name": "Dr. Jewoong Moon",
     "cvDate": "November 11, 2026",
@@ -1921,12 +1921,12 @@ window.__cvSiteData = {
     {
       "bucket": "Submitted or Under Review",
       "type": "Journal Manuscript",
-      "status": "Minor revision",
+      "status": "Working paper",
       "year": "Pipeline",
-      "title": "A systematic review of learning analytics for feedback support in K–12 settings",
-      "authors": "Lim, J., Kim, C., & Moon, J.",
+      "title": "Lim, J., Kim, C., & Moon, J. (Minor revision). A systematic review of learning analytics for feedback support in K–12 se",
+      "authors": "Lim, J., Kim, C., & Moon, J. (Minor revision). A systematic review of learning analytics for feedback support in K–12 settings. Educational Research Review. (SSCI-indexed journal).",
       "note": "",
-      "venue": "Educational Research Review",
+      "venue": "",
       "citation": "Lim, J., Kim, C., & Moon, J. (Minor revision). A systematic review of learning analytics for feedback support in K–12 settings. Educational Research Review. (SSCI-indexed journal).",
       "link": ""
     },
