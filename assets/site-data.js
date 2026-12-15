@@ -1,5 +1,5 @@
 window.__cvSiteData = {
-  "generatedAt": "2026-12-15T20:11:22.311916+00:00",
+  "generatedAt": "2026-12-15T20:17:11.618070+00:00",
   "sourceCv": "C:\\Users\\jewoo\\Desktop\\_System\\_projects\\cv\\CV_202605_MOON.docx",
   "profile": {
     "name": "Dr. Jewoong Moon",
@@ -20,7 +20,7 @@ window.__cvSiteData = {
     "homepage": "https://educatian.github.io/cv",
     "researchgate": "https://www.researchgate.net/profile/Jewoong-Moon",
     "labWebsite": "https://educatian.github.io/adie",
-    "cvDownloadPath": "CV_202605_MOON.docx?v=888b40d6a766",
+    "cvDownloadPath": "CV_202605_MOON.docx?v=e94c591815b5",
     "cvDownloadFilename": "CV_20261111_MOON.docx"
   },
   "contact": {
@@ -280,7 +280,7 @@ window.__cvSiteData = {
     {
       "year": "2026",
       "title": "Arts-integrated generative AI literacy: A nested mixed-methods case study with preservice teachers",
-      "authors": "Abu, S., Moon, J., & Ghooreian, A.",
+      "authors": "Abu, S., Awoyemi, I., Ghooreian, A., & Moon, J.",
       "venue": "TechTrends",
       "link": "",
       "tags": [
@@ -1120,7 +1120,7 @@ window.__cvSiteData = {
     {
       "year": "2026",
       "category": "International",
-      "citation": "* Abu, S., Moon, J., & Ghooreian, A. (In press, 2026). Arts-integrated generative AI literacy: A nested mixed-methods case study with preservice teachers. TechTrends. [ESCI-indexed, IF = 5.2, IF5 = 4.6]",
+      "citation": "* Abu, S., Awoyemi, I., Ghooreian, A., & Moon, J. (In press, 2026). Arts-integrated generative AI literacy: A nested mixed-methods case study with preservice teachers. TechTrends. [ESCI-indexed, IF = 5.2, IF5 = 4.6]",
       "link": ""
     },
     {
