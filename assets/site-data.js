@@ -1,5 +1,5 @@
 window.__cvSiteData = {
-  "generatedAt": "2026-12-14T17:00:03.528300+00:00",
+  "generatedAt": "2026-12-15T20:11:22.311916+00:00",
   "sourceCv": "C:\\Users\\jewoo\\Desktop\\_System\\_projects\\cv\\CV_202605_MOON.docx",
   "profile": {
     "name": "Dr. Jewoong Moon",
@@ -20,7 +20,7 @@ window.__cvSiteData = {
     "homepage": "https://educatian.github.io/cv",
     "researchgate": "https://www.researchgate.net/profile/Jewoong-Moon",
     "labWebsite": "https://educatian.github.io/adie",
-    "cvDownloadPath": "CV_202605_MOON.docx?v=be67ec7da6f9",
+    "cvDownloadPath": "CV_202605_MOON.docx?v=888b40d6a766",
     "cvDownloadFilename": "CV_20261111_MOON.docx"
   },
   "contact": {
@@ -39,7 +39,7 @@ window.__cvSiteData = {
   },
   "stats": [
     {
-      "value": "63",
+      "value": "64",
       "label": "Journal articles"
     },
     {
@@ -51,7 +51,7 @@ window.__cvSiteData = {
       "label": "Book chapters"
     },
     {
-      "value": "42",
+      "value": "41",
       "label": "Working papers"
     },
     {
@@ -277,6 +277,19 @@ window.__cvSiteData = {
     }
   ],
   "publications": [
+    {
+      "year": "2026",
+      "title": "Arts-integrated generative AI literacy: A nested mixed-methods case study with preservice teachers",
+      "authors": "Abu, S., Moon, J., & Ghooreian, A.",
+      "venue": "TechTrends",
+      "link": "",
+      "tags": [
+        "GenAI",
+        "Teacher Ed"
+      ],
+      "note": "mentored collaboration",
+      "status": "In press"
+    },
     {
       "year": "2026",
       "title": "GAIDE: A guiding framework for K-12 teachers in creating AI-powered learning technologies through vibe coding",
@@ -1107,6 +1120,12 @@ window.__cvSiteData = {
     {
       "year": "2026",
       "category": "International",
+      "citation": "* Abu, S., Moon, J., & Ghooreian, A. (In press, 2026). Arts-integrated generative AI literacy: A nested mixed-methods case study with preservice teachers. TechTrends. [ESCI-indexed, IF = 5.2, IF5 = 4.6]",
+      "link": ""
+    },
+    {
+      "year": "2026",
+      "category": "International",
       "citation": "Song, Y., Choi, S., Kim, J., Kim, Y., Weisberg, L. R., & Moon, J. (In press, 2026). GAIDE: A guiding framework for K-12 teachers in creating AI-powered learning technologies through vibe coding. Journal of Research on Technology in Education.",
       "link": ""
     },
@@ -1808,18 +1827,6 @@ window.__cvSiteData = {
       "type": "Journal Manuscript",
       "status": "Revising to resubmit",
       "year": "Pipeline",
-      "title": "Embodied arts-integrated AI literacy: A nested mixed-methods study with K-12 educators",
-      "authors": "Abu, S., Moon, J., & Ghooreian, A.",
-      "note": "mentored collaboration",
-      "venue": "TechTrends",
-      "citation": "* Abu, S., Moon, J., & Ghooreian, A. (Revising to resubmit). Embodied arts-integrated AI literacy: A nested mixed-methods study with K-12 educators. TechTrends.",
-      "link": ""
-    },
-    {
-      "bucket": "Submitted or Under Review",
-      "type": "Journal Manuscript",
-      "status": "Revising to resubmit",
-      "year": "Pipeline",
       "title": "Leveraging automated machine learning (AutoML) to predict and analyze student success factors in online learning environments (OLEs)",
       "authors": "Amari, A. Y., Moon, J., & Bagdy, L.",
       "note": "",
@@ -1914,13 +1921,13 @@ window.__cvSiteData = {
     {
       "bucket": "Submitted or Under Review",
       "type": "Journal Manuscript",
-      "status": "Under review",
+      "status": "Minor revision",
       "year": "Pipeline",
       "title": "A systematic review of learning analytics for feedback support in K–12 settings",
       "authors": "Lim, J., Kim, C., & Moon, J.",
       "note": "",
       "venue": "Educational Research Review",
-      "citation": "Lim, J., Kim, C., & Moon, J. (Under review). A systematic review of learning analytics for feedback support in K–12 settings. Educational Research Review. (SSCI-indexed journal).",
+      "citation": "Lim, J., Kim, C., & Moon, J. (Minor revision). A systematic review of learning analytics for feedback support in K–12 settings. Educational Research Review. (SSCI-indexed journal).",
       "link": ""
     },
     {
@@ -2177,10 +2184,10 @@ window.__cvSiteData = {
     }
   ],
   "workingPaperSummary": {
-    "total": 42,
-    "submittedOrUnderReview": 32,
+    "total": 41,
+    "submittedOrUnderReview": 31,
     "inPreparation": 10,
-    "journalManuscripts": 35,
+    "journalManuscripts": 34,
     "bookChapters": 3,
     "conferenceProposals": 4
   },
