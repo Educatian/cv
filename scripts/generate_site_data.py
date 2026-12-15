@@ -871,12 +871,12 @@ def parse_book_chapters(paragraphs: Sequence[str]) -> List[Dict[str, object]]:
 
 
 def parse_status_from_working_paper(citation: str) -> str:
-    match = re.search(r"\((Submitted|Under review|In preparation|Revising to resubmit|Abstract submitted|abstract accepted[^)]*)\)", citation, re.I)
+    match = re.search(r"\((Submitted|Under review|Minor revision|Major revision|In preparation|Revising to resubmit|Abstract submitted|abstract accepted[^)]*)\)", citation, re.I)
     return clean_text(match.group(1)) if match else "Working paper"
 
 
 def parse_authors_from_working_paper(citation: str) -> str:
-    status_match = re.search(r"\((Submitted|Under review|In preparation|Revising to resubmit|Abstract submitted|abstract accepted[^)]*)\)", citation, re.I)
+    status_match = re.search(r"\((Submitted|Under review|Minor revision|Major revision|In preparation|Revising to resubmit|Abstract submitted|abstract accepted[^)]*)\)", citation, re.I)
     if not status_match:
         return parse_authors_from_citation(citation)
     return clean_text(citation[: status_match.start()])
@@ -888,7 +888,7 @@ def clean_working_paper_remainder(text: str) -> str:
 
 
 def parse_title_from_working_paper(citation: str) -> str:
-    status_match = re.search(r"\((Submitted|Under review|In preparation|Revising to resubmit|Abstract submitted|abstract accepted[^)]*)\)\.\s*", citation, re.I)
+    status_match = re.search(r"\((Submitted|Under review|Minor revision|Major revision|In preparation|Revising to resubmit|Abstract submitted|abstract accepted[^)]*)\)\.\s*", citation, re.I)
     if not status_match:
         return parse_title_from_citation(citation)
     after_status = clean_working_paper_remainder(citation[status_match.end() :])
@@ -897,7 +897,7 @@ def parse_title_from_working_paper(citation: str) -> str:
 
 
 def parse_working_paper_venue(citation: str) -> str:
-    status_match = re.search(r"\((Submitted|Under review|In preparation|Revising to resubmit|Abstract submitted|abstract accepted[^)]*)\)\.\s*", citation, re.I)
+    status_match = re.search(r"\((Submitted|Under review|Minor revision|Major revision|In preparation|Revising to resubmit|Abstract submitted|abstract accepted[^)]*)\)\.\s*", citation, re.I)
     if not status_match:
         return ""
     after_status = clean_working_paper_remainder(citation[status_match.end() :])
