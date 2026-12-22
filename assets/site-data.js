@@ -1,5 +1,5 @@
 window.__cvSiteData = {
-  "generatedAt": "2026-12-20T17:00:14.357867+00:00",
+  "generatedAt": "2026-12-22T17:00:04.163869+00:00",
   "sourceCv": "C:\\Users\\jewoo\\Desktop\\_System\\_projects\\cv\\CV_202605_MOON.docx",
   "profile": {
     "name": "Dr. Jewoong Moon",
