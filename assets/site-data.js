@@ -1,6 +1,6 @@
 window.__cvSiteData = {
-  "generatedAt": "2026-12-22T17:00:04.163869+00:00",
-  "sourceCv": "C:\\Users\\jewoo\\Desktop\\_System\\_projects\\cv\\CV_202605_MOON.docx",
+  "generatedAt": "2026-12-24T07:04:00.957814+00:00",
+  "sourceCv": "/home/runner/work/cv/cv/CV_202605_MOON.docx",
   "profile": {
     "name": "Dr. Jewoong Moon",
     "cvDate": "November 11, 2026",
@@ -20,7 +20,7 @@ window.__cvSiteData = {
     "homepage": "https://educatian.github.io/cv",
     "researchgate": "https://www.researchgate.net/profile/Jewoong-Moon",
     "labWebsite": "https://educatian.github.io/adie",
-    "cvDownloadPath": "CV_202605_MOON.docx?v=e94c591815b5",
+    "cvDownloadPath": "CV_202605_MOON.docx?v=c677cf441ef1",
     "cvDownloadFilename": "CV_20261111_MOON.docx"
   },
   "contact": {
@@ -39,7 +39,7 @@ window.__cvSiteData = {
   },
   "stats": [
     {
-      "value": "64",
+      "value": "65",
       "label": "Journal articles"
     },
     {
@@ -51,7 +51,7 @@ window.__cvSiteData = {
       "label": "Book chapters"
     },
     {
-      "value": "41",
+      "value": "40",
       "label": "Working papers"
     },
     {
@@ -158,6 +158,11 @@ window.__cvSiteData = {
     "Finalist (2016-2021), Instructional Systems and Learning Technologies Program Award, Florida State University"
   ],
   "news": [
+    {
+      "date": "2026-12-23",
+      "type": "Accepted",
+      "text": "A systematic review of learning analytics for feedback support in K–12 settings, with Jieun Lim and Chaeyeon Kim, accepted by Educational Research Review; now in production."
+    },
     {
       "date": "2026-11-02",
       "type": "Submission",
@@ -277,6 +282,20 @@ window.__cvSiteData = {
     }
   ],
   "publications": [
+    {
+      "year": "2026",
+      "title": "A systematic review of learning analytics for feedback support in K–12 settings",
+      "authors": "Lim, J., Kim, C., & Moon, J.",
+      "venue": "Educational Research Review",
+      "link": "",
+      "tags": [
+        "Analytics",
+        "STEM",
+        "Review"
+      ],
+      "note": "",
+      "status": "In press"
+    },
     {
       "year": "2026",
       "title": "Arts-integrated generative AI literacy: A nested mixed-methods case study with preservice teachers",
@@ -1120,6 +1139,12 @@ window.__cvSiteData = {
     {
       "year": "2026",
       "category": "International",
+      "citation": "Lim, J., Kim, C., & Moon, J. (In press, 2026). A systematic review of learning analytics for feedback support in K–12 settings. Educational Research Review. [SSCI-indexed, IF = 10.3, IF5 = 16.7]",
+      "link": ""
+    },
+    {
+      "year": "2026",
+      "category": "International",
       "citation": "* Abu, S., Awoyemi, I., Ghooreian, A., & Moon, J. (In press, 2026). Arts-integrated generative AI literacy: A nested mixed-methods case study with preservice teachers. TechTrends. [ESCI-indexed, IF = 5.2, IF5 = 4.6]",
       "link": ""
     },
@@ -1921,18 +1946,6 @@ window.__cvSiteData = {
     {
       "bucket": "Submitted or Under Review",
       "type": "Journal Manuscript",
-      "status": "Minor revision",
-      "year": "Pipeline",
-      "title": "A systematic review of learning analytics for feedback support in K–12 settings",
-      "authors": "Lim, J., Kim, C., & Moon, J.",
-      "note": "",
-      "venue": "Educational Research Review",
-      "citation": "Lim, J., Kim, C., & Moon, J. (Minor revision). A systematic review of learning analytics for feedback support in K–12 settings. Educational Research Review. (SSCI-indexed journal).",
-      "link": ""
-    },
-    {
-      "bucket": "Submitted or Under Review",
-      "type": "Journal Manuscript",
       "status": "Submitted",
       "year": "Pipeline",
       "title": "Overcoming pre-service teachers’ AI anxiety through collaborative online discussions on generative AI: Linguistic insights in cognitive and emotional trajectories",
@@ -2184,10 +2197,10 @@ window.__cvSiteData = {
     }
   ],
   "workingPaperSummary": {
-    "total": 41,
-    "submittedOrUnderReview": 31,
+    "total": 40,
+    "submittedOrUnderReview": 30,
     "inPreparation": 10,
-    "journalManuscripts": 34,
+    "journalManuscripts": 33,
     "bookChapters": 3,
     "conferenceProposals": 4
   },
