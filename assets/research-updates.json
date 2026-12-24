@@ -1,6 +1,11 @@
 {
-  "updatedAt": "2026-11-02",
+  "updatedAt": "2026-12-23",
   "news": [
+    {
+      "date": "2026-12-23",
+      "type": "Accepted",
+      "text": "A systematic review of learning analytics for feedback support in K–12 settings, with Jieun Lim and Chaeyeon Kim, accepted by Educational Research Review; now in production."
+    },
     {
       "date": "2026-11-02",
       "type": "Submission",
