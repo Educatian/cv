@@ -599,6 +599,14 @@ const journalFrontProfiles = {
   },
 };
 
+// Paper-specific thumbnails, used instead of the journal cover. Keyed by exact title.
+const publicationThumbProfiles = {
+  "A systematic review of learning analytics for feedback support in K–12 settings": {
+    image: "assets/publication-thumbs/la-feedback-k12-review.png",
+    alt: "Graphic for this paper: a bar chart beside lines of text inside a speech bubble",
+  },
+};
+
 const serviceThumbProfiles = {
   "Behaviour & Information Technology": {
     image: "assets/service-thumbs/bit-cover-official.png",
@@ -876,6 +884,21 @@ function getPublicationLookups() {
 }
 
 function renderJournalFrontThumb(item) {
+  const paperThumb = publicationThumbProfiles[item.title];
+  if (paperThumb) {
+    return `
+      <img
+        class="journal-cover-image"
+        src="${paperThumb.image}"
+        alt="${escapeHtml(paperThumb.alt)}"
+        loading="lazy"
+        width="320"
+        height="420"
+        decoding="async"
+      />
+    `;
+  }
+
   const front = getJournalFrontConfig(item);
   const featureLabel = item.tags.slice(0, 2).join(" / ") || "Research article";
 
