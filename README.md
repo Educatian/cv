@@ -4,9 +4,11 @@ Static academic CV website that can now be regenerated from a CV `.docx`.
 
 ## Core Files
 
-- `index.html` - page structure
-- `styles.css` - responsive visual system
-- `app.js` - client-side rendering with generated-data fallback
+- `index.html` - page structure and the four game descriptions
+- `site.css` - layout, type and the light and dark themes
+- `app.js` - renders the generated data, search, stills viewer, theme and navigation
+- `assets/scene/` - the 3D gallery (`gallery.js`), its shared runtime (`stage.js`) and the still images used when 3D is off. It loads after the page and is skipped for reduced motion, data saver or missing WebGL2. Add `?tier=low` or `?tier=high` to the address to test a quality level.
+- `assets/vendor/three/` - three.js r180 (MIT). `assets/fonts/` - Familjen Grotesk and Source Serif 4 (SIL Open Font License 1.1)
 - `publication.html` / `publication.js` - publication detail pages
 - `CV_<date>_MOON.docx` - dated CV source(s) in the repo root; the parser auto-selects the newest one (currently `CV_202605_MOON.docx`) and serves it as the download
 - `assets/site-data.generated.json` - parsed CV data for inspection
