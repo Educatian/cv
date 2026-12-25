@@ -3,20 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jewoong Moon | Learning games, immersive learning and analytics</title>
-<meta name="description" content="Jewoong Moon, Assistant Professor of Instructional Technology at The University of Alabama. Research, publications, projects, teaching, and learning games.">
+<title>Jewoong Moon | Instructional Technology, The University of Alabama</title>
+<meta name="description" content="Jewoong Moon, Assistant Professor of Instructional Technology at The University of Alabama. Research, publications, projects, funding and teaching.">
 <meta name="author" content="Jewoong Moon">
 <meta name="theme-color" content="#f3f4ef">
 <link rel="canonical" href="https://educatian.github.io/cv/">
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Jewoong Moon">
-<meta property="og:title" content="Jewoong Moon | Learning games, immersive learning and analytics">
+<meta property="og:title" content="Jewoong Moon | Instructional Technology, The University of Alabama">
 <meta property="og:description" content="Assistant Professor of Instructional Technology at The University of Alabama. Research in digital game-based learning, extended reality, learning analytics and educational data mining.">
 <meta property="og:url" content="https://educatian.github.io/cv/">
-<meta property="og:image" content="https://educatian.github.io/cv/assets/og-gallery.jpg">
+<meta property="og:image" content="https://educatian.github.io/cv/assets/og-record.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="A gallery of rooms in different colours, with a portrait of Jewoong Moon beside the first doorway">
+<meta property="og:image:alt" content="Printed article pages arranged as a spiral tower">
 <meta property="profile:first_name" content="Jewoong">
 <meta property="profile:last_name" content="Moon">
 <meta name="twitter:card" content="summary_large_image">
@@ -34,7 +34,7 @@
   if (want && gl) root.className = "scene-on";
 })();
 </script>
-<link rel="stylesheet" href="site.css?v=20261225">
+<link rel="stylesheet" href="site.css?v=20261226">
 <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -81,18 +81,20 @@
       }
     </script>
 <script defer src="assets/site-data.js?v=5a14f72adb6e"></script>
-<script defer src="assets/projects-data.js?v=20261225"></script>
+<script defer src="assets/projects-data.js?v=20261226"></script>
 <script defer src="assets/journal-covers.js?v=20261225"></script>
 <script defer src="assets/teaching-design.js?v=550de4cf1ee32ae09cd6"></script>
-<script defer src="app.js?v=20261225"></script>
+<script defer src="app.js?v=20261226"></script>
+<script defer src="assets/scene/depth.js?v=20261226"></script>
 </head>
 <body>
-<a class="skip" href="#research">Skip to research and publications</a>
+<a class="skip" href="#about">Skip to main content</a>
+<canvas id="scene" aria-hidden="true"></canvas>
+<div id="labels" aria-hidden="true"></div>
 <header class="head">
   <a class="name" href="#top">Jewoong Moon</a>
   <nav id="nav" aria-label="Main">
     <ul>
-      <li><a href="#games">Games</a></li>
       <li><a href="#research">Research</a></li>
       <li><a href="#publications">Publications</a></li>
       <li><a href="#projects">Projects</a></li>
@@ -100,104 +102,69 @@
       <li><a href="#teaching">Teaching</a></li>
       <li><a href="#service">Service</a></li>
       <li><a href="#contact">Contact</a></li>
+      <li><a data-cv href="CV_202605_MOON.docx" download="CV_20261111_MOON.docx">CV</a></li>
     </ul>
   </nav>
+  <button class="tool" type="button" id="motion">3D off</button>
   <button class="tool" type="button" id="theme">Dark</button>
   <button class="tool menu" type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
 </header>
 <main id="top">
-  <section class="stage" id="stage" aria-label="Introduction and games">
-    <div class="view">
-      <div class="poster"></div>
-      <canvas aria-hidden="true"></canvas>
-      <button class="tool motion" type="button" id="motion">Turn off 3D</button>
+  <section class="hero" data-view="tower" aria-label="Introduction">
+    <div class="poster"></div>
+    <div class="intro">
+      <h1>Jewoong Moon</h1>
+      <p class="role">Assistant Professor of Instructional Technology</p>
+      <p class="affil"><span data-bind="profile.department">Department of Educational Leadership, Policy, and Technology Studies</span><br>The University of Alabama</p>
+      <p class="sum" data-bind="overview.paragraphs.0">Dr. Jewoong Moon studies how computationally rich learning environments can better support teacher education, inclusive STEM learning, and adaptive educational experiences.</p>
+      <p class="acts"><a class="btn" data-cv href="CV_202605_MOON.docx" download="CV_20261111_MOON.docx">Download CV</a> <a class="btn quiet" href="#publications">Publications</a></p>
+      <p class="where"><a href="https://scholar.google.com/citations?user=b-epW38AAAAJ&amp;hl=en">Google Scholar</a> <a href="https://orcid.org/0000-0001-6311-3019">ORCID</a> <a href="https://educatian.github.io/adie/">AdDIE Lab</a> <a href="mailto:jmoon19@ua.edu">Email</a></p>
     </div>
-    <div class="stops">
-      <div class="stop" data-stop>
-        <div class="stop-in intro">
-          <h1>Jewoong Moon</h1>
-          <p class="role" data-bind="profile.heroTitleMeta">Assistant Professor of Instructional Technology, The University of Alabama</p>
-          <p class="sum">I study how people learn in games and immersive environments, and what the traces they leave can tell us. I also direct the <a href="https://educatian.github.io/adie/">AdDIE Lab</a>.</p>
-          <p class="acts"><a class="btn" href="#publications">Publications</a> <a class="btn quiet" data-cv href="CV_202605_MOON.docx" download="CV_20261111_MOON.docx">Download CV</a></p>
-          <p class="rooms"><span>Now showing</span> <a href="#mecha">MECHA // LAB</a> <a href="#tide">Trace to Tide</a> <a href="#reboot">Reboot Seoul 2050</a> <a href="#ethobot">Ethobot VR</a></p>
-        </div>
+  </section>
+
+  <section class="sheet" id="about" aria-labelledby="about-h"><div class="in">
+    <div class="about">
+      <div class="portrait tilt"><img src="assets/headshot-640.webp" width="640" height="640" alt="Portrait of Jewoong Moon"></div>
+      <div>
+        <h2 id="about-h">About</h2>
+        <p class="lead" data-bind="profile.heroPanelTitle">A research agenda centered on teacher learning, immersive simulation, AI-enhanced pedagogy, and evidence-rich models of how learners act, adapt, and solve problems across digital settings.</p>
+        <p class="prose">Dr. Moon directs the <a href="https://educatian.github.io/adie/">AdDIE Lab</a>, Adaptive Design of Immersive E-Learning.</p>
       </div>
-      <div class="works" id="games">
-        <article class="stop work" id="mecha" data-stop aria-labelledby="mecha-t">
-          <div class="stop-in"><div class="label">
-            <h2 id="mecha-t">MECHA // LAB: Night Shift</h2>
-            <p class="medium">Engineering game. Unity 6, Windows. In development.</p>
-            <p class="text">The player is the night technician of a small workshop. An in-game drafting assistant hands over designs that look fine and forget what things weigh. The player builds a two-joint arm, draws the forces, works out the numbers, tightens the bolts in order and runs the load test. A poor design overheats, tips over or breaks.</p>
-            <div class="stills">
-              <button type="button" data-still="assets/games/mecha-1.webp"><img src="assets/games/mecha-1-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="A finished two-joint arm on the workbench at night"></button>
-              <button type="button" data-still="assets/games/mecha-2.webp"><img src="assets/games/mecha-2-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="The force diagram drawn over the arm, with the forces and moments panel"></button>
-              <button type="button" data-still="assets/games/mecha-3.webp"><img src="assets/games/mecha-3-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="A design that fails the load test and breaks at the shoulder"></button>
-              <button type="button" data-still="assets/games/mecha-4.webp"><img src="assets/games/mecha-4-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Lock Nine at dawn, with the gate raised"></button>
-            </div>
-          </div></div>
-        </article>
-        <article class="stop work right" id="tide" data-stop aria-labelledby="tide-t">
-          <div class="stop-in"><div class="label">
-            <h2 id="tide-t">Trace to Tide</h2>
-            <p class="medium">Cycling game. Unity 6, Windows. In development.</p>
-            <p class="text">A bicycle ride across Alabama in ten stages, from the Natchez Trace to the Gulf. Roads, rivers, hills and buildings are at full scale and come from open map data. Along the way the player finds the places on thirty postcards mailed home in October 1974, and reads history boards about what happened there.</p><p class="credit">Map data © OpenStreetMap contributors. Elevation: U.S. Geological Survey.</p>
-            <div class="stills">
-              <button type="button" data-still="assets/games/tide-1.webp"><img src="assets/games/tide-1-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Riding over the lake bridge at Gulf Shores towards a low sun"></button>
-              <button type="button" data-still="assets/games/tide-2.webp"><img src="assets/games/tide-2-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="White pelicans over the Tennessee River bridge"></button>
-              <button type="button" data-still="assets/games/tide-3.webp"><img src="assets/games/tide-3-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Open fields and October hills beside the Chief Ladiga Trail"></button>
-              <button type="button" data-still="assets/games/tide-4.webp"><img src="assets/games/tide-4-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Monarch butterflies in the dune grass at Gulf Shores"></button>
-            </div>
-          </div></div>
-        </article>
-        <article class="stop work" id="reboot" data-stop aria-labelledby="reboot-t">
-          <div class="stop-in"><div class="label">
-            <h2 id="reboot-t">Reboot Seoul 2050</h2>
-            <p class="medium">AI ethics and computational thinking. Browser game, in development.</p>
-            <p class="text">Rescue systems still run in the Seoul of 2050, but their rules leave people behind. As a small rescue robot, the player listens to residents, inspects records, programs repairs and decides how limited help is shared, then sees who gained and who is still waiting. The stills show the Korean edition.</p>
-            <div class="stills">
-              <button type="button" data-still="assets/games/reboot-1.webp"><img src="assets/games/reboot-1-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Lights return to a row of shops in the Suyu alley"></button>
-              <button type="button" data-still="assets/games/reboot-2.webp"><img src="assets/games/reboot-2-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="The rescue robot arrives in the dark Suyu alley"></button>
-              <button type="button" data-still="assets/games/reboot-3.webp"><img src="assets/games/reboot-3-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="A classroom in The Faceless School episode"></button>
-              <button type="button" data-still="assets/games/reboot-4.webp"><img src="assets/games/reboot-4-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Seoul in the early morning at the end of the campaign"></button>
-            </div>
-          </div></div>
-        </article>
-        <article class="stop work right" id="ethobot" data-stop aria-labelledby="ethobot-t">
-          <div class="stop-in"><div class="label">
-            <h2 id="ethobot-t">Ethobot VR</h2>
-            <p class="medium">AI ethics in immersive environments. Unity, in development.</p>
-            <p class="text">Learners explore a coastal town, meet its residents and trace apparently independent robot claims back to their sources. They hear different perspectives, revise a decision with evidence, and leave a record of their reasoning. Empirical evaluation is still to come.</p>
-            <div class="stills">
-              <button type="button" data-still="assets/games/ethobot-1.webp"><img src="assets/games/ethobot-1-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Meeting a harbor resident beside the waterfront in Harbor Echo"></button>
-              <button type="button" data-still="assets/games/ethobot-2.webp"><img src="assets/games/ethobot-2-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Inside Tide Cafe with residents of the town"></button>
-            </div>
-          </div></div>
-        </article>
+    </div>
+    <div class="two">
+      <div><h3>Appointment and education</h3><ul class="rows" data-list="education"></ul></div>
+      <div id="news"><h3>News</h3><ul class="rows" data-list="news"></ul><p class="more"><button class="btn quiet" type="button" data-more="news">Show all news</button></p></div>
+    </div>
+  </div></section>
+
+  <section class="research" id="research" data-view="topics" aria-labelledby="research-h">
+    <div class="pin" data-clear>
+      <div class="panel">
+        <h2 id="research-h">Research</h2>
+        <ul class="fields" data-list="fields"><li>Digital Game-Based Learning</li><li>Inclusive and Immersive learning experience design (Extended Reality)</li><li>Learning Analytics</li><li>Educational Data Mining</li><li>Adaptive Learning System Design</li><li>Engineering Education</li></ul>
+        <h3 id="topics-h">Journal articles by topic</h3>
+        <ul class="topics" data-list="topics-pick" aria-labelledby="topics-h"></ul>
+        <p class="hint">An article can belong to several topics. Choose one to list its articles.</p>
       </div>
     </div>
   </section>
 
-  <section class="cat" id="research" aria-labelledby="research-h">
-    <header><h2 id="research-h">Research</h2></header>
-    <div>
-      <div class="about">
-        <div>
-          <p class="lead" data-bind="overview.paragraphs.0">Dr. Jewoong Moon studies how computationally rich learning environments can better support teacher education, inclusive STEM learning, and adaptive educational experiences.</p>
-          <p class="prose" data-bind="profile.heroPanelTitle">A research agenda centered on teacher learning, immersive simulation, AI-enhanced pedagogy, and evidence-rich models of how learners act, adapt, and solve problems across digital settings.</p>
-          <ul class="fields" data-list="fields"><li>Digital Game-Based Learning</li><li>Inclusive and Immersive learning experience design (Extended Reality)</li><li>Learning Analytics</li><li>Educational Data Mining</li><li>Adaptive Learning System Design</li><li>Engineering Education</li></ul>
-        </div>
-        <img src="assets/headshot-640.webp" width="640" height="640" loading="lazy" alt="Portrait of Jewoong Moon">
-      </div>
-      <div class="sub"><h3>Appointment and education</h3><ul class="rows" data-list="education"></ul></div>
-      <div class="sub" id="news"><h3>News</h3><ul class="rows" data-list="news"></ul><p class="more"><button class="btn quiet" type="button" data-more="news">Show all news</button></p></div>
-    </div>
+  <section class="sheet" id="publications" aria-labelledby="publications-h"><div class="in">
+    <header class="top"><h2 id="publications-h">Publications</h2></header>
+    <dl class="nums" data-list="stats"></dl>
+    <h3 id="selected-h">Selected publications</h3>
+    <p class="soft">The most cited journal articles with a DOI, from Google Scholar counts.</p>
+    <ol class="picks" data-list="picks" aria-labelledby="selected-h"></ol>
+  </div></section>
+
+  <section class="years" data-view="years" aria-labelledby="years-h">
+    <div class="over" data-clear><h2 id="years-h">Journal articles by year</h2><p class="soft" data-list="yearnote"></p></div>
+    <ul class="chart flat" data-list="yearchart" aria-labelledby="years-h"></ul>
   </section>
 
-  <section class="cat" id="publications" aria-labelledby="publications-h">
-    <header><h2 id="publications-h">Publications</h2><p>Journal articles first, then chapters and work in the pipeline. The list is generated from the current CV.</p></header>
-    <div>
-      <dl class="nums" data-list="stats"></dl>
-      <div class="find">
+  <section class="sheet" id="articles" aria-labelledby="articles-h"><div class="in">
+    <header class="top"><h2 id="articles-h">All journal articles</h2><p>The list is generated from the current CV.</p></header>
+    <div class="find">
         <div><label class="sr" for="q">Search journal articles</label><input id="q" type="search" placeholder="Search title, author or journal" autocomplete="off"></div>
         <div><label class="sr" for="tag">Topic</label><select id="tag"><option value="">All topics</option></select></div>
       </div>
@@ -209,13 +176,12 @@
         <details class="fold"><summary><span>Working papers <span data-n="working"></span></span></summary><div data-list="working"></div></details>
       </div>
       <noscript><p class="prose">This list needs JavaScript. The complete record is in the <a href="CV_202605_MOON.docx">CV (Word document)</a>.</p></noscript>
-    </div>
-  </section>
+  </div></section>
 
-  <section class="cat" id="analytics" aria-labelledby="analytics-h">
-    <header><h2 id="analytics-h">Citations</h2><p data-bind-analytics="source">From Google Scholar and OpenAlex.</p></header>
-    <div>
-      <dl class="nums" data-list="scholar"></dl>
+
+  <section class="sheet" id="analytics" aria-labelledby="analytics-h"><div class="in">
+    <header class="top"><h2 id="analytics-h">Citations</h2><p><span data-bind-analytics="source">From Google Scholar and OpenAlex.</span></p></header>
+    <dl class="nums" data-list="scholar"></dl>
       <h3 id="chart-h">Citations per year</h3>
       <ul class="chart" data-list="chart" aria-labelledby="chart-h"></ul>
       <div class="sub">
@@ -224,39 +190,87 @@
         <details class="fold"><summary>Topics and venues</summary><div class="two"><div><h3>Topics</h3><ul class="rows" data-list="topics"></ul></div><div><h3>Venues</h3><ul class="rows" data-list="venues"></ul></div></div></details>
         <details class="fold"><summary>Compared with others in the field</summary><div data-list="benchmark"></div></details>
       </div>
-    </div>
-  </section>
+  </div></section>
 
-  <section class="cat" id="projects" aria-labelledby="projects-h">
-    <header><h2 id="projects-h">Projects</h2><p>Tools, simulations and guides from research and teaching.</p></header>
-    <div>
-      <div class="pick" role="group" aria-label="Filter projects" data-list="cats"></div>
-      <ul class="proj" data-list="projects"></ul>
-      <p class="more"><button class="btn quiet" type="button" data-more="projects">Show all projects</button></p>
-    </div>
-  </section>
 
-  <section class="cat" id="grants" aria-labelledby="grants-h">
-    <header><h2 id="grants-h">Funding</h2><p data-list="grantsum"></p></header>
-    <div>
-      <h3>Funded</h3><ul class="grants" data-list="funded"></ul>
+  <div class="gap" data-view="drift" aria-hidden="true"></div>
+
+  <section class="sheet" id="projects" aria-labelledby="projects-h"><div class="in">
+    <header class="top"><h2 id="projects-h">Projects</h2><p>Tools, simulations and guides from research and teaching.</p></header>
+    <div class="pick" role="group" aria-label="Filter projects" data-list="cats"></div>
+    <ul class="proj" data-list="projects"></ul>
+    <p class="more"><button class="btn quiet" type="button" data-more="projects">Show all projects</button></p>
+    <div class="sub" id="games"><h3>Learning games in development</h3>
+      <ul class="games">
+          <li class="game tilt" id="mecha">
+            <div class="stills">
+              <button type="button" data-still="assets/games/mecha-1.webp"><img src="assets/games/mecha-1-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="A finished two-joint arm on the workbench at night"></button>
+              <button type="button" data-still="assets/games/mecha-2.webp"><img src="assets/games/mecha-2-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="The force diagram drawn over the arm, with the forces and moments panel"></button>
+              <button type="button" data-still="assets/games/mecha-3.webp"><img src="assets/games/mecha-3-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="A design that fails the load test and breaks at the shoulder"></button>
+              <button type="button" data-still="assets/games/mecha-4.webp"><img src="assets/games/mecha-4-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Lock Nine at dawn, with the gate raised"></button>
+            </div>
+            <h4>MECHA // LAB: Night Shift</h4>
+            <p class="medium">Engineering game. Unity 6, Windows. In development.</p>
+            <p>The player is the night technician of a small workshop. An in-game drafting assistant hands over designs that look fine and forget what things weigh. The player builds a two-joint arm, draws the forces, works out the numbers, tightens the bolts in order and runs the load test. A poor design overheats, tips over or breaks.</p>
+          </li>
+          <li class="game tilt" id="tide">
+            <div class="stills">
+              <button type="button" data-still="assets/games/tide-1.webp"><img src="assets/games/tide-1-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Riding over the lake bridge at Gulf Shores towards a low sun"></button>
+              <button type="button" data-still="assets/games/tide-2.webp"><img src="assets/games/tide-2-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="White pelicans over the Tennessee River bridge"></button>
+              <button type="button" data-still="assets/games/tide-3.webp"><img src="assets/games/tide-3-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Open fields and October hills beside the Chief Ladiga Trail"></button>
+              <button type="button" data-still="assets/games/tide-4.webp"><img src="assets/games/tide-4-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Monarch butterflies in the dune grass at Gulf Shores"></button>
+            </div>
+            <h4>Trace to Tide</h4>
+            <p class="medium">Cycling game. Unity 6, Windows. In development.</p>
+            <p>A bicycle ride across Alabama in ten stages, from the Natchez Trace to the Gulf. Roads, rivers, hills and buildings are at full scale and come from open map data. Along the way the player finds the places on thirty postcards mailed home in October 1974, and reads history boards about what happened there.</p><p class="credit">Map data © OpenStreetMap contributors. Elevation: U.S. Geological Survey.</p>
+          </li>
+          <li class="game tilt" id="reboot">
+            <div class="stills">
+              <button type="button" data-still="assets/games/reboot-1.webp"><img src="assets/games/reboot-1-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Lights return to a row of shops in the Suyu alley"></button>
+              <button type="button" data-still="assets/games/reboot-2.webp"><img src="assets/games/reboot-2-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="The rescue robot arrives in the dark Suyu alley"></button>
+              <button type="button" data-still="assets/games/reboot-3.webp"><img src="assets/games/reboot-3-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="A classroom in The Faceless School episode"></button>
+              <button type="button" data-still="assets/games/reboot-4.webp"><img src="assets/games/reboot-4-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Seoul in the early morning at the end of the campaign"></button>
+            </div>
+            <h4>Reboot Seoul 2050</h4>
+            <p class="medium">AI ethics and computational thinking. Browser game, in development.</p>
+            <p>Rescue systems still run in the Seoul of 2050, but their rules leave people behind. As a small rescue robot, the player listens to residents, inspects records, programs repairs and decides how limited help is shared, then sees who gained and who is still waiting. The stills show the Korean edition.</p>
+          </li>
+          <li class="game tilt" id="ethobot">
+            <div class="stills">
+              <button type="button" data-still="assets/games/ethobot-1.webp"><img src="assets/games/ethobot-1-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Meeting a harbor resident beside the waterfront in Harbor Echo"></button>
+              <button type="button" data-still="assets/games/ethobot-2.webp"><img src="assets/games/ethobot-2-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Inside Tide Cafe with residents of the town"></button>
+            </div>
+            <h4>Ethobot VR</h4>
+            <p class="medium">AI ethics in immersive environments. Unity, in development.</p>
+            <p>Learners explore a coastal town, meet its residents and trace apparently independent robot claims back to their sources. They hear different perspectives, revise a decision with evidence, and leave a record of their reasoning. Empirical evaluation is still to come.</p>
+          </li>
+      </ul>
+    </div>
+  </div></section>
+
+
+  <div class="gap" data-view="drift" aria-hidden="true"></div>
+
+  <section class="sheet" id="grants" aria-labelledby="grants-h"><div class="in">
+    <header class="top"><h2 id="grants-h">Funding</h2><p><span data-list="grantsum"></span></p></header>
+    <h3>Funded</h3><ul class="grants" data-list="funded"></ul>
       <div class="sub"><details class="fold"><summary><span>Pending proposals <span data-n="pending"></span></span></summary><div><ul class="grants" data-list="pending"></ul></div></details></div>
-    </div>
-  </section>
+  </div></section>
 
-  <section class="cat" id="teaching" aria-labelledby="teaching-h">
-    <header><h2 id="teaching-h">Teaching</h2><p>Open courseware, courses developed at Alabama, and courses taught.</p></header>
-    <div>
-      <ul class="proj" data-list="courses"></ul>
+
+  <section class="sheet" id="teaching" aria-labelledby="teaching-h"><div class="in">
+    <header class="top"><h2 id="teaching-h">Teaching</h2><p>Open courseware, courses developed at Alabama, and courses taught.</p></header>
+    <ul class="proj" data-list="courses"></ul>
       <div class="sub"><h3>Courses taught</h3><ul class="rows" data-list="taught"></ul></div>
       <div class="sub"><h3>Mentoring</h3><dl class="nums" data-list="mentoring"></dl></div>
-    </div>
-  </section>
+  </div></section>
 
-  <section class="cat" id="service" aria-labelledby="service-h">
-    <header><h2 id="service-h">Service and honors</h2></header>
-    <div>
-      <div class="two">
+
+  <div class="gap" data-view="drift" aria-hidden="true"></div>
+
+  <section class="sheet" id="service" aria-labelledby="service-h"><div class="in">
+    <header class="top"><h2 id="service-h">Service and honors</h2></header>
+    <div class="two">
         <div><h3>Editorial roles</h3><ul class="rows" data-list="editorial"></ul></div>
         <div><h3>Leadership</h3><ul class="rows" data-list="leadership"></ul></div>
       </div>
@@ -264,14 +278,14 @@
       <div class="sub"><h3>Honors</h3><ul class="rows" data-list="honors"></ul></div>
       <div class="sub" id="talks"><h3>Talks and presentations</h3><ul class="rows" data-list="talks"></ul></div>
       <div class="sub"><h3>Affiliations</h3><ul class="fields" data-list="affiliations"></ul></div>
-    </div>
-  </section>
+  </div></section>
 
-  <section class="cat" id="contact" aria-labelledby="contact-h">
-    <header><h2 id="contact-h">Contact</h2></header>
-    <div>
-      <p class="contact"><a href="mailto:jmoon19@ua.edu">jmoon19@ua.edu</a></p>
-      <p class="prose">Autherine Lucy Hall 315E, Tuscaloosa, Alabama<br><span data-bind="profile.department">Department of Educational Leadership, Policy, and Technology Studies</span>, The University of Alabama</p>
+  <section class="contact" id="contact" data-view="stack" aria-labelledby="contact-h">
+    <div class="intro">
+      <h2 id="contact-h">Contact</h2>
+      <p class="mail"><a href="mailto:jmoon19@ua.edu">jmoon19@ua.edu</a></p>
+      <p class="affil">Autherine Lucy Hall 315E, Tuscaloosa, Alabama<br><span data-bind="profile.department">Department of Educational Leadership, Policy, and Technology Studies</span><br>The University of Alabama</p>
+      <p class="acts"><a class="btn" data-cv href="CV_202605_MOON.docx" download="CV_20261111_MOON.docx">Download CV</a></p>
       <p class="where"><a href="https://educatian.github.io/adie/">AdDIE Lab</a> <a href="https://scholar.google.com/citations?user=b-epW38AAAAJ&amp;hl=en">Google Scholar</a> <a href="https://orcid.org/0000-0001-6311-3019">ORCID</a> <a href="https://www.researchgate.net/profile/Jewoong-Moon">ResearchGate</a> <a href="https://github.com/Educatian">GitHub</a> <a href="https://educatian.github.io/">Open method guides</a></p>
     </div>
   </section>

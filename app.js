@@ -14,9 +14,10 @@
   const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch { /* private mode */ } } };
 
   /* Publications: the same ids as before, so old detail links keep working. */
+  const unregistered = new Set(["10.7468/mathedu.2024.63.2.1"]); // TODO: doi.org does not know this DOI (2026-12-25). Shown as text until it resolves.
   const pubs = (data.publications || []).map((p) => {
     const doi = doiOf(url(p.link));
-    return { ...p, link: url(p.link), doi, id: slug(doi || `${p.year}-${p.title}-${p.venue}`) };
+    return { ...p, link: url(p.link), doi, dead: unregistered.has(doi), id: slug(doi || `${p.year}-${p.title}-${p.venue}`) };
   });
   const cover = (venue) => window.__journalCovers?.[String(venue).toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]/g, "")];
   const coverImg = (venue) => { const f = cover(venue); return f ? `<img class="cover" src="assets/journal-covers/thumb/${esc(f)}" alt="" width="51" height="69" loading="lazy">` : '<span class="blank" aria-hidden="true"></span>'; };
@@ -50,7 +51,7 @@
   setTheme(root.dataset.theme || "light");
   themeButton?.addEventListener("click", () => setTheme(root.dataset.theme === "dark" ? "light" : "dark", true));
 
-  if (!$("#stage")) return; // the publication detail page needs only what is above
+  if (!$("#scene")) return; // the publication detail page needs only what is above
 
   /* Text bound to the CV data. The HTML already holds a copy, so nothing jumps. */
   $$("[data-bind]").forEach((el) => {
@@ -77,6 +78,18 @@
   put("talks", (data.talks || []).map((t) => `<li style="grid-template-columns:1fr"><div><strong>${esc(t.title)}</strong><br><span class="d">${esc(t.meta)}</span></div></li>`).join(""));
   put("affiliations", (data.affiliations || []).map((a) => `<li>${link(a.url, a.name)}</li>`).join(""));
 
+  /* Topics. A tag needs eight articles to count as a topic here. The scene reads this record too. */
+  const TOPICS = { GenAI: ["Generative AI", "#2f7d6b"], "Teacher Ed": ["Teacher education", "#b8862f"], XR: ["Extended reality", "#3c6ea3"], STEM: ["STEM education", "#7b8f3a"], Review: ["Reviews and syntheses", "#6b7280"], "Game-Based": ["Game-based learning", "#b4533c"], Analytics: ["Learning analytics", "#2d8a9b"], Autism: ["Autism", "#8a5a94"], "Higher Ed": ["Higher education", "#a3683f"] };
+  const count = (tag) => pubs.filter((p) => p.tags.includes(tag)).length;
+  const topics = Object.entries(TOPICS).map(([tag, [label, color]]) => ({ tag, label, color, count: count(tag) })).filter((t) => t.count >= 8);
+  const colorOf = (p) => topics.find((t) => p.tags.includes(t.tag))?.color || "#6b7280";
+  window.__cv.record = { topics, pages: pubs.map((p) => ({ ...p, color: colorOf(p) })) };
+  put("topics-pick", topics.map((t) => `<li><button type="button" data-topic="${esc(t.tag)}" style="--c:${t.color}">${esc(t.label)} <b>${t.count}</b></button></li>`).join(""));
+  const perYear = Object.entries(pubs.reduce((o, p) => ({ ...o, [p.year]: (o[p.year] || 0) + 1 }), {}));
+  const most = Math.max(...perYear.map(([, n]) => n));
+  put("yearchart", perYear.map(([y, n]) => `<li><div class="bar" style="--v:${n / most}"><span>${n}</span></div><span class="y">${esc(y)}</span></li>`).join(""));
+  put("yearnote", `${pubs.length} articles, ${esc(perYear[0][0])} to ${esc(perYear.at(-1)[0])}.${root.classList.contains("scene-on") ? " Each page is one article. Select a page to open its record." : ""}`);
+
   /* Lists that open with a few items */
   const open = { news: false, pubs: false, projects: false };
   const state = { q: "", tag: "", cat: "" };
@@ -99,7 +112,7 @@
         <p class="t"><a href="publication.html?id=${encodeURIComponent(p.id)}">${esc(p.title)}</a></p>
         <p class="a">${me(p.authors)}</p>
         <p class="v"><i>${esc(p.venue)}</i>, ${esc(p.year)}${p.status ? `. ${esc(p.status)}` : ""}</p>
-        <p class="act">${p.link ? `<a href="${esc(p.link)}" aria-label="${p.doi ? "DOI" : "Source"} for ${esc(p.title)}">${p.doi ? "DOI" : "Source"}</a>` : ""}<button type="button" data-copy="apa" data-id="${esc(p.id)}" aria-label="Copy citation for ${esc(p.title)}">Copy citation</button><button type="button" data-copy="bib" data-id="${esc(p.id)}" aria-label="Copy BibTeX for ${esc(p.title)}">BibTeX</button></p>
+        <p class="act">${p.dead ? `<span>DOI ${esc(p.doi)}</span>` : p.link ? `<a href="${esc(p.link)}" aria-label="${p.doi ? "DOI" : "Source"} for ${esc(p.title)}">${p.doi ? "DOI" : "Source"}</a>` : ""}<button type="button" data-copy="apa" data-id="${esc(p.id)}" aria-label="Copy citation for ${esc(p.title)}">Copy citation</button><button type="button" data-copy="bib" data-id="${esc(p.id)}" aria-label="Copy BibTeX for ${esc(p.title)}">BibTeX</button></p>
       </div></li>`).join(""));
     $("#count").textContent = list.length === pubs.length ? `${pubs.length} journal articles` : `${list.length} of ${pubs.length} journal articles`;
     more("pubs", list.length, 8, "articles");
@@ -117,7 +130,7 @@
   /* Projects. The four games above are not released, so this list leaves them out. */
   const unreleased = new Set(["ethobot-vr", "reboot-seoul-2050"]);
   const privateRepos = new Set(["TeachPlay"]);
-  const offline = new Set(["https://thecrimsonthread.vercel.app"]); // returned 404 on 2026-12-25
+  const offline = new Set(["https://thecrimsonthread.vercel.app"]); // TODO: returned 404 on 2026-12-25, add the new address when there is one
   const cats = window.__cvProjects?.categories || [];
   const projects = (window.__cvProjects?.projects || []).filter((p) => !unreleased.has(p.name));
   const thumb = (src) => src.replace(/project-images\/(.+)\.\w+$/, "project-images/thumb/$1.webp");
@@ -139,6 +152,17 @@
     if (!open[k]) b.scrollIntoView({ block: "center" });
   }));
   news(); publications(); projectList();
+
+  /* Choosing a topic lists its articles. Pointing at one lights its pages in the scene. */
+  const picker = $('[data-list="topics-pick"]'), focusTopic = (e) => dispatchEvent(new CustomEvent("topicfocus", { detail: e?.target.closest("[data-topic]")?.dataset.topic || "" }));
+  ["pointerover", "focusin"].forEach((n) => picker.addEventListener(n, focusTopic));
+  ["pointerleave", "focusout"].forEach((n) => picker.addEventListener(n, () => focusTopic()));
+  picker.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-topic]");
+    if (!b) return;
+    state.tag = $("#tag").value = b.dataset.topic; open.pubs = true; publications();
+    $("#articles").scrollIntoView(); $("#tag").focus({ preventScroll: true });
+  });
 
   /* Funding */
   const grant = (g) => {
@@ -164,6 +188,12 @@
     let a;
     try { a = await (await fetch("assets/research-analytics.json", { cache: "no-cache" })).json(); } catch { return; }
     const s = a.summary || {}, years = (a.annualCitations || []).filter((y) => y.citations > 0), top = Math.max(1, ...years.map((y) => y.citations));
+    const same = (v) => String(v).toLowerCase().replace(/[^a-z0-9]/g, "");
+    const best = (a.topCitedWorks || []).map((w) => ({ w, p: pubs.find((p) => same(p.title) === same(w.title) || (p.doi && p.doi === doiOf(w.url || ""))) })).filter(({ p }) => p?.doi && !p.dead).slice(0, 6);
+    put("picks", best.map(({ w, p }) => `<li style="--c:${colorOf(p)}">
+      <p class="from">${coverImg(p.venue)}<span>${esc(p.venue)}, ${esc(p.year)}</span></p>
+      <div><p class="t"><a href="publication.html?id=${encodeURIComponent(p.id)}">${esc(p.title)}</a></p><p class="a">${me(p.authors)}</p></div>
+      <p class="foot-row"><span>${num(w.citations)} citations</span><a href="https://doi.org/${esc(p.doi)}">doi.org/${esc(p.doi)}</a></p></li>`).join(""));
     put("scholar", stats([["Citations", s.totalCitations], ["h-index", s.hIndex], ["i10-index", s.i10Index], [`Citations ${String(s.sinceLabel || "").toLowerCase()}`, s.sinceYearCitations]].filter(([, v]) => v).map(([label, v]) => ({ label, value: num(v) }))));
     put("chart", years.map((y) => `<li><div class="bar" style="--v:${y.citations / top}"><span>${num(y.citations)}</span></div><span class="y">${y.year}</span></li>`).join(""));
     put("cited", (a.topCitedWorks || []).map((w) => row(num(w.citations), link(url(w.url), w.title), `${esc(w.source || "")}, ${esc(w.year)}`)).join(""));
@@ -177,7 +207,7 @@
     if (src && a.generatedAt) src.textContent = `Totals from Google Scholar. Co-authors, topics and venues from OpenAlex. Updated ${new Date(a.generatedAt).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}.`;
   }
   const once = new IntersectionObserver(([e]) => { if (e.isIntersecting) { once.disconnect(); analytics(); } }, { rootMargin: "1200px" });
-  once.observe($("#analytics"));
+  once.observe($("#publications"));
 
   /* Navigation */
   const nav = $("#nav"), menu = $("#menu");
@@ -185,7 +215,7 @@
   menu.addEventListener("click", () => toggle(!nav.classList.contains("open")));
   nav.addEventListener("click", (e) => { if (e.target.closest("a")) toggle(false); });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && nav.classList.contains("open")) { toggle(false); menu.focus(); } });
-  const links = $$("a", nav), marks = links.map((a) => $(a.getAttribute("href")));
+  const links = $$('a[href^="#"]', nav), marks = links.map((a) => $(a.getAttribute("href")));
   const spy = () => {
     let on = -1;
     marks.forEach((m, i) => { if (m.getBoundingClientRect().top < innerHeight * 0.4) on = i; });
@@ -202,32 +232,28 @@
   viewer.addEventListener("click", (e) => { if (e.target === viewer || e.target.closest("[data-close]")) viewer.close(); const s = e.target.closest("[data-step]"); if (s) step(Number(s.dataset.step)); });
   viewer.addEventListener("keydown", (e) => { if (e.key === "ArrowRight") step(1); if (e.key === "ArrowLeft") step(-1); });
 
-  /* 3D gallery */
-  const stage = $("#stage"), motion = $("#motion");
-  const flat = () => { root.className = "no-scene"; stage.classList.remove("live"); motion.textContent = "Turn on 3D"; };
-  if (!root.classList.contains("scene-on")) motion.textContent = "Turn on 3D";
+  /* 3D scene */
+  const canvas = $("#scene"), motion = $("#motion");
+  const flat = () => { root.className = "no-scene"; motion.textContent = "3D on"; motion.setAttribute("aria-label", "Turn 3D on"); };
+  motion.setAttribute("aria-label", "Turn 3D off");
+  if (!root.classList.contains("scene-on")) flat();
   motion.addEventListener("click", () => { store.set("scene", root.classList.contains("scene-on") ? "off" : "on"); scrollTo(0, 0); location.reload(); });
   let queued = false;
-  const onScroll = () => {
-    if (queued) return;
-    queued = true;
-    requestAnimationFrame(() => { queued = false; spy(); stage.style.setProperty("--hero", Math.max(0, 1 - scrollY / innerHeight * 1.6).toFixed(3)); });
-  };
-  addEventListener("scroll", onScroll, { passive: true });
-  onScroll();
+  addEventListener("scroll", () => { if (!queued) { queued = true; requestAnimationFrame(() => { queued = false; spy(); }); } }, { passive: true });
+  spy();
   if (root.classList.contains("scene-on")) {
-    stage.addEventListener("scenefail", flat);
-    stage.addEventListener("scenepick", (e) => { const b = $(`#${e.detail} [data-still]`); if (b) view(b); });
-    // The still image behind the canvas matches the first frame, so the scene can wait.
+    addEventListener("scenefail", flat);
+    addEventListener("scenepick", (e) => { location.href = `publication.html?id=${encodeURIComponent(pubs[e.detail.page].id)}`; });
+    // The still image matches the first frame, so the scene can wait.
     // It starts with the first movement of the visitor. Larger screens also start it after three seconds.
-    const files = ["./assets/scene/gallery.js", "./assets/scene/stage.js", "./assets/vendor/three/three.module.min.js", "./assets/vendor/three/three.core.min.js"];
+    const files = ["./assets/scene/record.js", "./assets/scene/stage.js", "./assets/vendor/three/three.module.min.js", "./assets/vendor/three/three.core.min.js"];
     const signs = ["pointermove", "pointerdown", "touchstart", "wheel", "scroll", "keydown"];
     let begun = false;
     const boot = () => {
       if (begun) return;
       begun = true;
       signs.forEach((n) => removeEventListener(n, boot));
-      import(files[0]).then((m) => m.start(stage, $("canvas", stage))).then(() => stage.classList.add("live")).catch((err) => { console.warn("3D scene unavailable:", err); flat(); });
+      import(files[0]).then((m) => m.start(canvas)).then(() => root.classList.add("live")).catch((err) => { console.warn("3D scene unavailable:", err); flat(); });
     };
     const ready = () => {
       files.forEach((href) => document.head.append(Object.assign(document.createElement("link"), { rel: "modulepreload", href })));
