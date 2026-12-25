@@ -47,9 +47,10 @@ button, input, select { font: inherit; color: inherit; }
 .tl { font-weight: 700; font-size: 1.02rem; padding: 0.1rem 0.6rem; background: color-mix(in srgb, var(--paper) 88%, transparent); border-radius: 2px; }
 .tl b { font-weight: 500; color: var(--soft); margin-left: 0.25rem; }
 .yl { color: var(--ink); font-size: 1rem; font-variant-numeric: tabular-nums; }
+.yl, .yn { padding: 0 0.2rem; background: color-mix(in srgb, var(--stage) 90%, transparent); border-radius: 2px; }
 .yn { font-weight: 700; font-size: 1.05rem; }
 #labels .tip { white-space: normal; width: 18rem; padding: 0.6rem 0.8rem; background: var(--ink); color: var(--paper); font-size: 0.92rem; line-height: 1.35; border-radius: 2px; transition: opacity 0.15s; }
-main { position: relative; z-index: 2; }
+main { position: relative; z-index: 2; overflow-x: clip; }
 [data-view] { position: relative; }
 .no-scene #scene, .no-scene #labels, .no-scene .gap { display: none; }
 
@@ -80,6 +81,7 @@ h2 { font-size: clamp(2.1rem, 4.2vw, 3.6rem); line-height: 1; letter-spacing: -0
 .sheet h3 { font-size: 1.35rem; line-height: 1.25; font-weight: 700; margin-bottom: 1rem; }
 .sub { margin-top: 4rem; }
 .soft { color: var(--soft); }
+.no-scene .sheet { box-shadow: 0 -1px 0 var(--line); }
 .gap { height: 58vh; }
 .lead { margin-top: 1.2rem; }
 
@@ -197,7 +199,7 @@ details.fold > summary::after { content: "+"; font-size: 1.5rem; line-height: 1;
 details.fold[open] > summary::after { content: "\2212"; }
 details.fold > div { padding: 0 0 1.6rem; }
 
-.chart { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: clamp(0.3rem, 1.4vw, 1.1rem); align-items: end; height: 17rem; }
+.chart { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: clamp(0.3rem, 1.4vw, 1.1rem); align-items: end; height: 17rem; }
 .chart li { display: grid; grid-template-rows: 1fr auto; height: 100%; text-align: center; font-variant-numeric: tabular-nums; }
 .chart .bar { align-self: end; background: var(--bar); min-height: 2px; position: relative; height: calc(var(--v) * 100% - 1.7rem * var(--v)); }
 .chart .bar span { position: absolute; inset: auto 0 100%; padding-bottom: 0.2rem; font-weight: 600; font-size: 0.98rem; }
@@ -256,7 +258,8 @@ dialog .bar p { flex: 1 1 18rem; line-height: 1.4; }
   .scene-on .years { height: 125vh; }
   .about { grid-template-columns: minmax(0, 1fr); } .portrait { width: 11rem; }
   .rows > li, .find, .grants > li { grid-template-columns: minmax(0, 1fr); }
-  .chart .bar span { font-size: 0.85rem; }
+  .chart .bar span { font-size: 0.85rem; } .chart .y { font-size: 0.78rem; letter-spacing: -0.02em; }
+  .no-scene .pin, .no-scene .contact { background: none; }
 }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 @media print { .head, #scene, #labels, .gap, .find, .pick, .more { display: none; } }

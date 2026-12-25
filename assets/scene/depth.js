@@ -25,7 +25,7 @@
   addEventListener("scroll", ask, { passive: true }); addEventListener("resize", ask); stand();
 
   /* Items settle once, the first time they are seen. New list items are picked up as they appear. */
-  const kinds = ".picks > li, .proj > li, .games > li, .people > li, .areas > li, .lab-course-card, .rows > li, .grants > li, .nums > div, .two > div, .portrait, .feature, .programs > li";
+  const kinds = ".person, .picks > li, .proj > li, .games > li, .people > li, .areas > li, .lab-course-card, .rows > li, .grants > li, .nums > div, .two > div, .portrait, .feature, .programs > li";
   const seen = new IntersectionObserver((list) => {
     list.filter((e) => e.isIntersecting).forEach((e, i) => {
       seen.unobserve(e.target);
@@ -48,7 +48,7 @@
   let card = null, box = null;
   const reset = () => { if (card) { card.classList.remove("leaning"); ["--rx", "--ry"].forEach((k) => card.style.setProperty(k, "0deg")); card = null; } };
   addEventListener("pointermove", (e) => {
-    const next = e.target.closest?.(".tilt, .proj > li, .picks > li, .games > li, .lab-course-card");
+    const next = e.target.closest?.(".tilt, .person, .proj > li, .picks > li, .games > li, .lab-course-card");
     if (next !== card) { reset(); card = next; if (card) { box = card.getBoundingClientRect(); card.classList.add("leaning"); } }
     if (!card) return;
     const x = (e.clientX - box.left) / box.width - 0.5, y = (e.clientY - box.top) / box.height - 0.5;
