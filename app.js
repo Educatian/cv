@@ -127,12 +127,12 @@
   put("chapters", chapters.map((c) => row(esc(c.year), link(url(c.link), c.title), `${me(c.authors)} In <i>${esc(c.bookTitle)}</i>. ${esc(c.publisher)}${c.status ? `. ${esc(c.status)}` : ""}`)).join(""));
   put("working", [...new Set(working.map((w) => w.bucket))].map((b) => `<h3 style="margin-top:1rem">${esc(b)}</h3><ul class="rows">${working.filter((w) => w.bucket === b).map((w) => `<li style="grid-template-columns:1fr"><div><strong>${esc(w.title)}</strong><br><span class="d">${me(w.authors)} ${[w.venue, w.type, w.status].filter(Boolean).map(esc).join(". ")}</span></div></li>`).join("")}</ul>`).join(""));
 
-  /* Projects. The four games above are not released, so this list leaves them out. */
-  const unreleased = new Set(["ethobot-vr", "reboot-seoul-2050"]);
+  /* Projects. These two are shown under Learning games, so this list leaves them out. */
+  const shownAsGames = new Set(["ethobot-vr", "reboot-seoul-2050"]);
   const privateRepos = new Set(["TeachPlay"]);
   const offline = new Set(["https://thecrimsonthread.vercel.app"]); // TODO: returned 404 on 2026-12-25, add the new address when there is one
   const cats = window.__cvProjects?.categories || [];
-  const projects = (window.__cvProjects?.projects || []).filter((p) => !unreleased.has(p.name));
+  const projects = (window.__cvProjects?.projects || []).filter((p) => !shownAsGames.has(p.name));
   const thumb = (src) => src.replace(/project-images\/(.+)\.\w+$/, "project-images/thumb/$1.webp");
   function projectList() {
     const list = projects.filter((p) => !state.cat || p.category === state.cat);
