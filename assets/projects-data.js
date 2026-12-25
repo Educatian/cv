@@ -29,7 +29,7 @@ window.__cvProjects = {
         "Evidence-centered design"
       ],
       "repo": "",
-      "live": "https://ethobot3d.pages.dev/",
+      "live": "https://ethobot3d.pages.dev/?mode=trial",
       "status": "Playable development edition",
       "thumb": "assets/project-images/ethobot-vr-20260908.png",
       "imageAlt": "Actual ETHOBOT VR gameplay: meeting a harbor resident beside the waterfront in Harbor Echo.",
