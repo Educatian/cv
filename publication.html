@@ -1,57 +1,36 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Publication Detail | Dr. Jewoong Moon</title>
-    <meta
-      name="description"
-      content="Publication detail page for Dr. Jewoong Moon's research profile."
-    />
-    <script>
-      (function () {
-        try {
-          var saved = localStorage.getItem("theme");
-          var prefersDark = window.matchMedia(
-            "(prefers-color-scheme: dark)"
-          ).matches;
-          var theme = saved || (prefersDark ? "dark" : "light");
-          document.documentElement.setAttribute("data-theme", theme);
-        } catch (e) {}
-      })();
-    </script>
-    <link rel="stylesheet" href="styles.css?v=20260809-addie-logo" />
-    <link rel="stylesheet" href="publication.css?v=20261102" />
-    <script defer src="assets/site-data.js?v=5a14f72adb6e"></script>
-    <script defer src="app.js?v=20261216-journal-covers"></script>
-    <script defer src="publication.js?v=20261102-consistency"></script>
-  </head>
-  <body class="publication-detail-page">
-    <div class="site-shell">
-      <div class="brand-bar">
-        <div class="brand-bar-inner">
-          <span class="brand-university">The University of Alabama</span>
-          <span class="brand-subtitle">College of Education</span>
-        </div>
-      </div>
-
-      <header class="site-header">
-        <div class="brand-lockup">
-          <span class="repo-owner">Jewoong Moon</span>
-          <span class="repo-separator">|</span>
-          <span class="repo-name">Publication Detail</span>
-        </div>
-        <nav class="site-nav" aria-label="Secondary">
-          <a class="nav-tab is-active" href="index.html#publications">Back to Publications</a>
-        </nav>
-      </header>
-
-      <main class="publication-detail-shell">
-        <section class="content-section publication-detail-card" id="publication-detail-root">
-          <p class="section-label">Publication</p>
-          <p class="section-note">Loading publication details...</p>
-        </section>
-      </main>
-    </div>
-  </body>
+<!doctype html>
+<html lang="en" class="no-scene">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Publication | Dr. Jewoong Moon</title>
+<meta name="description" content="Abstract, citation and DOI for a journal article by Dr. Jewoong Moon.">
+<meta name="theme-color" content="#f3f4ef">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<script>
+(function () {
+  var saved = null;
+  try { saved = localStorage.getItem("theme"); } catch (e) {}
+  document.documentElement.dataset.theme = saved || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+})();
+</script>
+<link rel="stylesheet" href="site.css?v=20261227">
+<script defer src="assets/site-data.js?v=5a14f72adb6e"></script>
+<script defer src="assets/journal-covers.js?v=20261226"></script>
+<script defer src="app.js?v=20261227"></script>
+<script defer src="publication.js?v=20261226"></script>
+</head>
+<body>
+<a class="skip" href="#publication">Skip to the publication</a>
+<header class="head">
+  <a class="name" href="index.html">Jewoong Moon</a>
+  <nav class="solo" aria-label="Main"><a href="index.html#publications">All publications</a></nav>
+  <button class="tool" type="button" id="theme">Dark</button>
+</header>
+<main class="record" id="publication">
+  <p>Loading the record.</p>
+  <noscript><p>This page needs JavaScript. <a href="index.html#publications">See all publications</a>.</p></noscript>
+</main>
+<footer class="foot"><p>Dr. Jewoong Moon, The University of Alabama</p><p><a href="index.html">Home</a></p></footer>
+</body>
 </html>

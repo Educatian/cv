@@ -6,7 +6,8 @@ on:
       - 'scripts/*research_analytics*'
       - 'scripts/scholar-validation*'
       - 'assets/research-analytics*.json'
-      - 'analytics.js'
+      - 'publication.js'
+      - 'assets/scene/*.js'
       - 'app.js'
       - '.github/workflows/verify-research-analytics.yml'
   pull_request:
@@ -14,7 +15,8 @@ on:
       - 'scripts/*research_analytics*'
       - 'scripts/scholar-validation*'
       - 'assets/research-analytics*.json'
-      - 'analytics.js'
+      - 'publication.js'
+      - 'assets/scene/*.js'
       - 'app.js'
 permissions:
   contents: read
@@ -32,4 +34,4 @@ jobs:
       - run: pip install requests
       - run: node --test scripts/scholar-validation.test.mjs
       - run: python scripts/test_research_analytics.py
-      - run: node --check analytics.js && node --check app.js
+      - run: node --check app.js && node --check publication.js

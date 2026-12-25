@@ -1,48 +1,41 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Dr. Jewoong Moon | Research CV</title>
-    <meta
-      name="description"
-      content="Academic research portfolio for Dr. Jewoong Moon, featuring work in generative AI, XR, game-based learning, learning analytics, grants, teaching, and service."
-    />
-    <meta name="author" content="Jewoong Moon" />
-    <meta name="theme-color" content="#9e1b32" />
-    <link rel="canonical" href="https://educatian.github.io/cv/" />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300..800&family=Newsreader:opsz,wght@6..72,400..700&family=JetBrains+Mono:wght@400..600&display=swap"
-    />
-
-    <meta property="og:type" content="profile" />
-    <meta property="og:site_name" content="Dr. Jewoong Moon | Research Profile" />
-    <meta property="og:title" content="Dr. Jewoong Moon | Research CV" />
-    <meta
-      property="og:description"
-      content="Assistant Professor of Instructional Technology at The University of Alabama. Research in generative AI, extended reality, game-based learning, and learning analytics."
-    />
-    <meta property="og:url" content="https://educatian.github.io/cv/" />
-    <meta property="og:image" content="https://educatian.github.io/cv/assets/og-social.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Dr. Jewoong Moon research profile: AI, XR, analytics, and learning experience design" />
-    <meta property="profile:first_name" content="Jewoong" />
-    <meta property="profile:last_name" content="Moon" />
-
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Dr. Jewoong Moon | Research CV" />
-    <meta
-      name="twitter:description"
-      content="Research portfolio: generative AI, XR, game-based learning, learning analytics."
-    />
-    <meta name="twitter:image" content="https://educatian.github.io/cv/assets/og-social.png" />
-
-    <script type="application/ld+json">
+<html lang="en" class="no-scene">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jewoong Moon | Instructional Technology, The University of Alabama</title>
+<meta name="description" content="Jewoong Moon, Assistant Professor of Instructional Technology at The University of Alabama. Research, publications, projects, funding and teaching.">
+<meta name="author" content="Jewoong Moon">
+<meta name="theme-color" content="#f3f4ef">
+<link rel="canonical" href="https://educatian.github.io/cv/">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Jewoong Moon">
+<meta property="og:title" content="Jewoong Moon | Instructional Technology, The University of Alabama">
+<meta property="og:description" content="Assistant Professor of Instructional Technology at The University of Alabama. Research in digital game-based learning, extended reality, learning analytics and educational data mining.">
+<meta property="og:url" content="https://educatian.github.io/cv/">
+<meta property="og:image" content="https://educatian.github.io/cv/assets/og-record.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Printed article pages arranged as a spiral tower">
+<meta property="profile:first_name" content="Jewoong">
+<meta property="profile:last_name" content="Moon">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/familjen-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+(function () {
+  var root = document.documentElement, store = {};
+  try { store = localStorage; } catch (e) {}
+  root.dataset.theme = store.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  // 3D is used only when the visitor has not asked for less motion or less data, and the graphics chip supports WebGL2.
+  var calm = matchMedia("(prefers-reduced-motion: reduce)").matches || (navigator.connection && navigator.connection.saveData);
+  var want = store.scene ? store.scene === "on" : !calm, gl = false;
+  if (want) try { gl = !!document.createElement("canvas").getContext("webgl2", { failIfMajorPerformanceCaveat: !store["scene"] }); } catch (e) {}
+  if (want && gl) root.className = "scene-on";
+})();
+</script>
+<link rel="stylesheet" href="site.css?v=20261227">
+<script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "Person",
@@ -87,750 +80,222 @@
         ]
       }
     </script>
-
-    <script>
-      (function () {
-        try {
-          var saved = localStorage.getItem("theme");
-          var prefersDark = window.matchMedia(
-            "(prefers-color-scheme: dark)"
-          ).matches;
-          var theme = saved || (prefersDark ? "dark" : "light");
-          document.documentElement.setAttribute("data-theme", theme);
-        } catch (e) {}
-      })();
-    </script>
-    <link rel="stylesheet" href="styles.css?v=20260809-addie-logo" />
-    <link rel="stylesheet" href="grant-logos.css?v=20260901-grant-layout2" />
-    <link rel="stylesheet" href="teaching-tooltips.css?v=20260901" />
-    <link rel="stylesheet" href="teaching.css?v=20261102" />
-    <script defer src="assets/site-data.js?v=5a14f72adb6e"></script>
-    <script defer src="assets/projects-data.js?v=20260908-project-thumbnails"></script>
-    <script defer src="assets/featured-projects.js?v=20260908-project-thumbnails"></script>
-    <script defer src="assets/featured-rotation.js?v=20260908-project-thumbnails"></script>
-    <script defer src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
-    <script defer src="app.js?v=20261216-journal-covers"></script>
-    <script defer src="assets/teaching-design.js?v=550de4cf1ee32ae09cd6"></script>
-    <script defer src="teaching.js?v=20261102-autosync"></script>
-    <script defer src="analytics.js?v=20261105-citations"></script>
-    <link rel="stylesheet" href="assets/current-portfolio.css?v=20260908-thumbnails">
-  </head>
-  <body>
-    <a class="skip-link" href="#overview">Skip to content</a>
-    <div class="site-shell">
-      <div class="brand-bar">
-        <div class="brand-bar-inner">
-          <span class="brand-university">The University of Alabama</span>
-          <span class="brand-subtitle">College of Education</span>
-          <button
-            type="button"
-            class="theme-toggle"
-            id="theme-toggle"
-            aria-label="Toggle dark mode"
-            title="Toggle dark mode"
-          >
-            <svg
-              class="theme-icon theme-icon-sun"
-              width="16"
-              height="16"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <circle cx="12" cy="12" r="4"></circle>
-              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
-            </svg>
-            <svg
-              class="theme-icon theme-icon-moon"
-              width="16"
-              height="16"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-            </svg>
-          </button>
-        </div>
-      </div>
-
-      <header class="site-header">
-        <div class="brand-lockup">
-          <span class="repo-owner">Jewoong Moon</span>
-          <span class="repo-separator">|</span>
-          <span class="repo-name">Research Profile</span>
-        </div>
-        <nav class="site-nav" aria-label="Profile sections" role="tablist">
-          <button type="button" class="nav-tab is-active" data-panel-target="overview" role="tab">Overview</button>
-          <button type="button" class="nav-tab" data-panel-target="news" role="tab">News</button>
-          <button type="button" class="nav-tab" data-panel-target="projects" role="tab">Projects</button>
-          <button type="button" class="nav-tab" data-panel-target="publications" role="tab">Publications</button>
-          <button type="button" class="nav-tab" data-panel-target="analytics" role="tab">Analytics</button>
-          <button type="button" class="nav-tab" data-panel-target="grants" role="tab">Grants</button>
-          <button type="button" class="nav-tab" data-panel-target="teaching" role="tab">Teaching</button>
-          <button type="button" class="nav-tab" data-panel-target="service" role="tab">Service</button>
-        </nav>
-        <label class="mobile-nav-control" for="mobile-section-nav">
-          <span>Profile section</span>
-          <select id="mobile-section-nav" aria-label="Choose a profile section">
-            <option value="overview">Overview</option>
-            <option value="news">News</option>
-            <option value="projects">Projects</option>
-            <option value="publications">Publications</option>
-            <option value="analytics">Analytics</option>
-            <option value="grants">Grants</option>
-            <option value="teaching">Teaching</option>
-            <option value="service">Service</option>
-          </select>
-        </label>
-      </header>
-
-      <main>
-        <section class="hero">
-          <div class="hero-copy reveal">
-            <p class="eyebrow" id="hero-eyebrow">Instructional Technology | College of Education</p>
-            <h1 id="hero-name">Dr. Jewoong Moon</h1>
-            <p class="hero-title-meta" id="hero-title-meta">
-              Assistant Professor of Instructional Technology
-            </p>
-            <p class="hero-summary" id="hero-summary">
-              Research at The University of Alabama focused on generative AI,
-              extended reality, game-based learning, and learning analytics for
-              adaptive, inclusive, and computationally rich educational
-              environments.
-            </p>
-            <div class="hero-actions" id="hero-actions">
-              <a class="button button-primary" href="mailto:jmoon19@ua.edu"
-                >Contact</a
-              >
-              <a
-                class="button"
-                href="CV_202605_MOON.docx"
-                download="CV_202605_MOON.docx"
-                >Download CV</a
-              >
-            </div>
-          </div>
-
-          <div class="hero-panel reveal">
-            <div class="hero-portrait-card">
-              <img
-                class="hero-portrait"
-                src="assets/headshot.jpg"
-                alt="Portrait of Dr. Jewoong Moon"
-                width="1024"
-                height="1024"
-                decoding="async"
-              />
-            </div>
-            <div class="hero-panel-copy">
-              <div class="focus-chip-row" id="focus-chips"></div>
-            </div>
-          </div>
-        </section>
-
-        <section class="impact-band reveal" aria-label="Impact at a glance">
-          <div class="impact-band-inner">
-            <div
-              class="scholar-snapshot"
-              aria-label="Google Scholar impact snapshot"
-            >
-              <div class="scholar-snapshot-head">
-                <span>Scholar Snapshot</span>
-                <a
-                  id="scholar-profile-link"
-                  href="https://scholar.google.com/citations?user=b-epW38AAAAJ&hl=en&oi=ao"
-                  target="_blank"
-                  rel="noreferrer"
-                  >Google Scholar</a
-                >
-              </div>
-              <div class="scholar-metrics" id="scholar-metrics">
-                <span>Loading citation metrics...</span>
-              </div>
-            </div>
-            <ul
-              class="hero-stats"
-              id="hero-stats"
-              aria-label="Profile metrics"
-            ></ul>
-          </div>
-        </section>
-
-        <section class="main-grid">
-          <aside class="profile-rail">
-            <div class="rail-block profile-intro reveal">
-              <p class="role-line" id="profile-role-line">Assistant Professor · Director, AdDIE Lab</p>
-              <div id="profile-affiliation-lines">
-                <p class="affiliation-line">
-                  Department of Educational Leadership, Policy, and Technology
-                  Studies
-                </p>
-                <p class="affiliation-line">The University of Alabama</p>
-              </div>
-            </div>
-
-            <div class="rail-block reveal">
-              <h2>Contact</h2>
-              <ul class="compact-list" id="contact-list">
-                <li><a href="mailto:jmoon19@ua.edu">jmoon19@ua.edu</a></li>
-                <li>
-                  <a
-                    href="https://www.researchgate.net/profile/Jewoong-Moon"
-                    target="_blank"
-                    rel="noreferrer"
-                    >ResearchGate</a
-                  >
-                </li>
-                <li>Autherine Lucy Hall 315E, Tuscaloosa, Alabama</li>
-              </ul>
-            </div>
-
-            <div class="rail-block reveal">
-              <h2>Research Expertise</h2>
-              <ul class="compact-list" id="expertise-list">
-                <li>Digital game-based learning</li>
-                <li>Inclusive and immersive learning experience design</li>
-                <li>Learning analytics and educational data mining</li>
-                <li>Adaptive learning system design</li>
-                <li>Engineering education</li>
-              </ul>
-            </div>
-
-            <details class="rail-block rail-block-collapsible reveal" open>
-              <summary class="rail-summary">
-                <h2>Affiliations</h2>
-                <span class="rail-toggle-indicator" aria-hidden="true"></span>
-              </summary>
-              <div class="rail-collapsible-body">
-                <ul class="affiliation-list" id="affiliation-list"></ul>
-              </div>
-            </details>
-
-            <details class="rail-block rail-block-collapsible reveal" open>
-              <summary class="rail-summary">
-                <h2>Appointments and Education</h2>
-                <span class="rail-toggle-indicator" aria-hidden="true"></span>
-              </summary>
-              <div class="rail-collapsible-body">
-                <ol class="credential-list" id="appointment-list">
-                <li class="credential-item credential-item-addie">
-                  <a class="credential-logo credential-logo-addie" href="https://educatian.github.io/adie/" target="_blank" rel="noreferrer" aria-label="Visit the AdDIE Lab website">
-                    <img
-                      src="assets/lab-logos/addie-symbol.svg"
-                      alt="AdDIE Lab Immersive Frame logo"
-                      loading="lazy"
-                      width="64"
-                      height="64"
-                      decoding="async"
-                    />
-                  </a>
-                  <div class="credential-copy">
-                    <span class="timeline-year">Current</span>
-                    <span class="credential-title">Director, AdDIE Lab</span>
-                    <span class="timeline-detail">Adaptive Design of Immersive E-Learning Lab</span>
-                  </div>
-                </li>
-                <li class="credential-item">
-                  <div class="credential-logo credential-logo-ua">
-                    <img
-                      src="assets/institution-logos/ua-capstone-a-crimson.svg"
-                      alt="The University of Alabama logo"
-                      loading="lazy"
-                      width="190"
-                      height="48"
-                      decoding="async"
-                    />
-                  </div>
-                  <div class="credential-copy">
-                    <span class="timeline-year">2021-present</span>
-                    <span class="credential-title">Assistant Professor</span>
-                    <span class="timeline-detail"
-                      >Instructional Technology, The University of Alabama</span
-                    >
-                  </div>
-                </li>
-                <li class="credential-item">
-                  <div class="credential-logo credential-logo-fsu">
-                    <img
-                      src="assets/institution-logos/fsu-wordmark-gold.svg"
-                      alt="Florida State University logo"
-                      loading="lazy"
-                      width="190"
-                      height="48"
-                      decoding="async"
-                    />
-                  </div>
-                  <div class="credential-copy">
-                    <span class="timeline-year">2021</span>
-                    <span class="credential-title">PhD</span>
-                    <span class="timeline-detail"
-                      >Instructional Systems and Learning Technologies, Florida
-                      State University</span
-                    >
-                  </div>
-                </li>
-                <li class="credential-item">
-                  <div class="credential-logo credential-logo-cnu">
-                    <img
-                      src="assets/institution-logos/chonnam-national-university.png"
-                      alt="Chonnam National University logo"
-                      loading="lazy"
-                      width="190"
-                      height="38"
-                      decoding="async"
-                    />
-                  </div>
-                  <div class="credential-copy">
-                    <span class="timeline-year">2014</span>
-                    <span class="credential-title">MA</span>
-                    <span class="timeline-detail"
-                      >Educational Technology, Chonnam National University</span
-                    >
-                  </div>
-                </li>
-                <li class="credential-item">
-                  <div class="credential-logo credential-logo-cnu">
-                    <img
-                      src="assets/institution-logos/chonnam-national-university.png"
-                      alt="Chonnam National University logo"
-                      loading="lazy"
-                      width="190"
-                      height="38"
-                      decoding="async"
-                    />
-                  </div>
-                  <div class="credential-copy">
-                    <span class="timeline-year">2012</span>
-                    <span class="credential-title">BEd</span>
-                    <span class="timeline-detail"
-                      >Educational Foundations, Chonnam National University</span
-                    >
-                  </div>
-                </li>
-                </ol>
-              </div>
-            </details>
-
-            <details class="rail-block rail-block-collapsible reveal" open>
-              <summary class="rail-summary">
-                <h2>Selected Honors</h2>
-                <span class="rail-toggle-indicator" aria-hidden="true"></span>
-              </summary>
-              <div class="rail-collapsible-body">
-                <ul class="honor-list" id="honor-list"></ul>
-              </div>
-            </details>
-          </aside>
-
-          <div class="readme-column">
-            <div class="content-deck" id="content-deck">
-              <div class="content-panel is-active" data-panel="overview">
-                <section id="overview" class="content-section reveal">
-                  <div class="section-heading">
-                    <span class="section-label">Overview</span>
-                    <h2 id="overview-heading">Research at the intersection of AI, XR, analytics, and learning experience design</h2>
-                  </div>
-                  <div id="overview-copy">
-                    <p class="lead-paragraph">
-                      Dr. Jewoong Moon studies how computationally rich learning
-                      environments can better support teacher education, inclusive
-                      STEM learning, and adaptive educational experiences. His work
-                      integrates generative AI, virtual and mixed reality, game-based
-                      learning, and multimodal analytics to model learning dynamics
-                      and design new forms of feedback, assessment, and immersive
-                      instruction.
-                    </p>
-                    <p class="lead-paragraph">
-                      This portfolio brings the CV into a concise web format:
-                      research themes, current initiatives, selected publications,
-                      grant activity, mentoring, and academic leadership in one
-                      navigable profile.
-                    </p>
-                  </div>
-                  <div class="pinned-grid" id="initiative-grid"></div>
-                </section>
-              </div>
-
-              <div class="content-panel" data-panel="news">
-                <section id="news" class="content-section reveal">
-                  <div class="section-heading">
-                    <span class="section-label">News</span>
-                    <h2>Recent grants, publications, awards, and talks</h2>
-                  </div>
-                  <div class="news-layout">
-                    <ul class="news-list" id="news-list"></ul>
-                    <aside class="mini-panel">
-                      <h3>Current Momentum</h3>
-                      <p>
-                        Recent work clusters around generative AI for teacher
-                        simulation, multimodal analysis of immersive learning, and
-                        AI-enhanced STEM learning experience design. The portfolio
-                        foregrounds these updates as an active research agenda
-                        rather than a static document.
-                      </p>
-                    </aside>
-                  </div>
-                </section>
-              </div>
-
-              <div class="content-panel" data-panel="projects">
-                <section id="projects" class="content-section reveal">
-                  <div class="section-heading">
-                    <span class="section-label">Projects</span>
-                    <h2>Selected projects</h2>
-                  </div>
-                  <p class="section-note">
-                    Image-led case studies rotate through current design
-                    research, prototypes, and instructional tools. Pause the
-                    sequence or choose the next project at any time.
-                  </p>
-                  <div data-featured-projects data-image-base="assets/project-images/" aria-label="Rotating selected projects"></div>
-                  <div class="project-archive-heading">
-                    <span class="section-label">Project archive</span>
-                    <h3>Forty public research and design projects</h3>
-                    <p class="section-note">Browse the complete collection across AI, XR, learning games, analytics, open guides, and research infrastructure.</p>
-                    <a class="project-link project-link-live" href="https://github.com/Educatian" target="_blank" rel="noreferrer">View all on GitHub</a>
-                  </div>
-                  <div class="project-deck" id="project-deck"></div>
-                </section>
-              </div>
-
-              <div class="content-panel" data-panel="publications">
-                <section id="publications" class="content-section reveal">
-                  <div class="section-heading">
-                    <span class="section-label">Publications</span>
-                    <h2>Journal articles</h2>
-                  </div>
-                  <p class="section-note">
-                    All peer-reviewed journal articles from the attached CV are
-                    shown here in one unified publication gallery.
-                  </p>
-                  <div class="publication-tools" aria-label="Publication search and filters">
-                    <label class="publication-search">
-                      <span>Search publications</span>
-                      <input
-                        id="publication-search"
-                        type="search"
-                        placeholder="Title, author, venue, or keyword"
-                        autocomplete="off"
-                      />
-                    </label>
-                    <div class="filter-bar" id="publication-filters"></div>
-                  </div>
-                  <p class="publication-results-status" id="publication-results-status" aria-live="polite"></p>
-                  <ol class="publication-list" id="publication-list"></ol>
-                  <div class="publication-pagination" id="publication-pagination" aria-label="Publication pages"></div>
-                  <section class="working-paper-block" aria-labelledby="book-chapter-heading">
-                    <div class="working-paper-head">
-                      <div>
-                        <span class="section-label">Scholarly chapters</span>
-                        <h3 id="book-chapter-heading">Book chapters</h3>
-                      </div>
-                    </div>
-                    <ol class="working-paper-list" id="book-chapter-list"></ol>
-                  </section>
-                  <section class="working-paper-block" aria-labelledby="working-paper-heading">
-                    <div class="working-paper-head">
-                      <div>
-                        <span class="section-label">Pipeline</span>
-                        <h3 id="working-paper-heading">Working papers</h3>
-                      </div>
-                      <div class="working-paper-summary" id="working-paper-summary"></div>
-                    </div>
-                    <div class="working-paper-tools" aria-label="Working paper filters">
-                      <button class="filter-button is-active" type="button" data-working-filter="All">All</button>
-                      <button class="filter-button" type="button" data-working-filter="Submitted or Under Review">
-                        Submitted / under review
-                      </button>
-                      <button class="filter-button" type="button" data-working-filter="In Preparation">
-                        In preparation
-                      </button>
-                    </div>
-                    <ol class="working-paper-list" id="working-paper-list"></ol>
-                    <div class="publication-pagination" id="working-paper-pagination" aria-label="Working paper pages"></div>
-                  </section>
-                </section>
-              </div>
-
-              <div class="content-panel" data-panel="grants">
-                <section id="grants" class="content-section reveal">
-                  <div class="section-heading">
-                    <span class="section-label">Funding</span>
-                    <h2>Funded work and proposal pipeline</h2>
-                  </div>
-                  <p class="section-note" id="grant-summary">
-                    Funding totals and proposal activity are generated from the
-                    current CV data.
-                  </p>
-                  <div class="grant-dashboard">
-                    <div class="grant-metrics" id="grant-metrics"></div>
-                    <div class="grant-visual-grid">
-                      <div class="grant-compare-panel">
-                        <div class="grant-panel-head">
-                          <h3>Portfolio Snapshot</h3>
-                          <p>
-                            Overall funding profile across awarded work and active
-                            proposal development.
-                          </p>
-                        </div>
-                        <div class="grant-stack" id="grant-stack"></div>
-                        <div class="grant-concentration" id="grant-concentration"></div>
-                      </div>
-                      <div class="grant-pipeline-panel">
-                        <div class="pipeline-column">
-                          <div class="grant-panel-head">
-                            <h3>Highlighted Funded Awards</h3>
-                            <p>Four current awards scaled within the funded portfolio.</p>
-                          </div>
-                          <div class="grant-bar-list" id="funded-bars"></div>
-                        </div>
-                        <div class="pipeline-column">
-                          <div class="grant-panel-head">
-                            <h3>Active Proposal Pipeline</h3>
-                            <p>Four current proposals scaled within the pipeline.</p>
-                          </div>
-                          <div class="grant-bar-list" id="pending-bars"></div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <section class="grant-all-records">
-                    <button
-                      class="grant-all-records-toggle"
-                      type="button"
-                      aria-expanded="false"
-                      aria-controls="grant-all-records-body"
-                    >
-                      <span>View complete funding record</span>
-                      <span class="grant-all-records-count" id="grant-record-count"></span>
-                    </button>
-                    <div class="grant-all-records-body" id="grant-all-records-body" hidden>
-                      <div class="split-columns">
-                        <div>
-                          <h3>Funded Awards</h3>
-                          <ul class="stack-list" id="funded-list"></ul>
-                        </div>
-                        <div>
-                          <h3>Submitted and Pending</h3>
-                          <ul class="stack-list" id="pending-list"></ul>
-                        </div>
-                      </div>
-                      <div class="grant-withdrawn-list">
-                        <h3>Withdrawn</h3>
-                        <ul class="stack-list" id="withdrawn-list"></ul>
-                      </div>
-                    </div>
-                  </section>
-                </section>
-              </div>
-
-              <div class="content-panel" data-panel="analytics">
-                <section id="analytics" class="content-section reveal">
-                  <div class="section-heading">
-                    <span class="section-label">Research Analytics</span>
-                    <h2>Research dashboard and scholarly impact analytics</h2>
-                  </div>
-                  <p class="section-note">
-                    A hybrid dashboard that uses Google Scholar for citation metrics and OpenAlex for network, topic, venue, access, and field-standing analytics. Each snapshot is labeled with the date it was last refreshed (see Data Source below).
-                  </p>
-
-                  <div class="analytics-pill-row" aria-label="Analytics sections">
-                    <span class="analytics-pill">Impact</span>
-                    <span class="analytics-pill">Outputs</span>
-                    <span class="analytics-pill">Network</span>
-                    <span class="analytics-pill">Topics</span>
-                    <span class="analytics-pill">Access</span>
-                  </div>
-
-                  <div class="analytics-loading" id="analytics-loading">
-                    Loading research analytics...
-                  </div>
-
-                  <div class="analytics-dashboard" id="analytics-dashboard" hidden>
-                    <section class="analytics-panel analytics-meta-panel">
-                      <div class="analytics-panel-head">
-                        <h3>Data Source</h3>
-                        <p id="analytics-source-note">
-                          Google Scholar and OpenAlex records are used together to build this dashboard.
-                        </p>
-                      </div>
-                      <div class="analytics-link-row" id="analytics-link-row"></div>
-                    </section>
-
-                    <div class="analytics-metric-grid" id="analytics-metric-grid"></div>
-
-                    <section class="analytics-panel" id="analytics-field-section" hidden>
-                      <div class="analytics-panel-head">
-                        <h3>Field Standing</h3>
-                        <p>Position against the typical active researcher (≥10 works) in the same OpenAlex topics. Percentiles are exact OpenAlex counts; metrics use the OpenAlex basis (lower than Google Scholar totals) so peers compare like-for-like.</p>
-                      </div>
-                      <div class="analytics-field-grid" id="analytics-field-benchmark"></div>
-                    </section>
-
-                    <div class="analytics-two-up">
-                      <section class="analytics-panel analytics-panel-wide">
-                        <div class="analytics-panel-head">
-                          <h3>Annual Citation Trend</h3>
-                          <p>Year-over-year citation trajectory from the public Google Scholar profile.</p>
-                        </div>
-                        <div class="analytics-chart-shell">
-                          <div class="analytics-chart" id="annual-citations-chart"></div>
-                        </div>
-                      </section>
-
-                      <section class="analytics-panel">
-                        <div class="analytics-panel-head">
-                          <h3>Public Access</h3>
-                          <p>OpenAlex-based open access, repository full text, and OA status mix.</p>
-                        </div>
-                        <div class="analytics-access-summary" id="analytics-access-summary"></div>
-                        <div class="analytics-status-list" id="analytics-status-list"></div>
-                      </section>
-                    </div>
-
-                    <div class="analytics-two-up">
-                      <section class="analytics-panel">
-                        <div class="analytics-panel-head">
-                          <h3>Top Cited Works</h3>
-                          <p>Most-cited publications using Google Scholar cited-by counts matched to local records.</p>
-                        </div>
-                        <div class="analytics-bar-list" id="analytics-top-works"></div>
-                      </section>
-
-                      <section class="analytics-panel">
-                        <div class="analytics-panel-head">
-                          <h3>Venue Distribution</h3>
-                          <p>Top journals, conferences, and publication outlets by output count from OpenAlex.</p>
-                        </div>
-                        <div class="analytics-type-chip-row" id="analytics-type-chip-row"></div>
-                        <div class="analytics-bar-list" id="analytics-source-distribution"></div>
-                      </section>
-                    </div>
-
-                    <div class="analytics-two-up analytics-visuals">
-                      <section class="analytics-panel">
-                        <div class="analytics-panel-head">
-                          <h3>Topic Cluster</h3>
-                          <p>Aggregated interests from OpenAlex topics and work-level keywords.</p>
-                        </div>
-                        <div class="analytics-chart analytics-bubble-chart" id="analytics-topic-cluster"></div>
-                      </section>
-
-                      <section class="analytics-panel analytics-panel-network">
-                        <div class="analytics-panel-head">
-                          <h3>Coauthor Network</h3>
-                          <p>D3 force network of recurring collaborators across OpenAlex-indexed works.</p>
-                        </div>
-                        <div class="analytics-chart analytics-network-chart" id="analytics-network"></div>
-                      </section>
-                    </div>
-
-                    <section class="analytics-panel">
-                      <div class="analytics-panel-head">
-                        <h3>Per-Work Citation Table</h3>
-                        <p>Scholar cited-by counts merged with OpenAlex venue and access metadata.</p>
-                      </div>
-                      <div class="analytics-table-shell">
-                        <table class="analytics-table">
-                          <thead>
-                            <tr>
-                              <th>Title</th>
-                              <th>Year</th>
-                              <th>Source</th>
-                              <th>Citations</th>
-                              <th>Citations / Year</th>
-                              <th>Access</th>
-                            </tr>
-                          </thead>
-                          <tbody id="analytics-work-table"></tbody>
-                        </table>
-                      </div>
-                    </section>
-                  </div>
-                </section>
-              </div>
-
-              <div class="content-panel" data-panel="teaching">
-                <section id="teaching" class="content-section reveal">
-                  <div class="section-heading">
-                    <span class="section-label">Teaching and Mentoring</span>
-                    <h2>Teaching and instructional design</h2>
-                  </div>
-                  <div id="teaching-portfolio"></div>
-                  <section class="teaching-subsection" aria-labelledby="teaching-mentoring-title">
-                    <h3 id="teaching-mentoring-title">Mentoring</h3>
-                    <div class="mini-metric-grid" id="mentoring-metrics"></div>
-                  </section>
-                </section>
-              </div>
-
-              <div class="content-panel" data-panel="service">
-                <section id="service" class="content-section reveal">
-                  <div class="section-heading">
-                    <span class="section-label">Service and Leadership</span>
-                    <h2>Editorial work, society leadership, and field-building</h2>
-                  </div>
-                  <div class="split-columns">
-                    <div>
-                      <h3>Editorial Roles</h3>
-                      <ul class="service-card-list" id="editorial-list"></ul>
-                    </div>
-                    <div>
-                      <h3>Professional Leadership</h3>
-                      <ul class="service-card-list" id="leadership-list"></ul>
-                    </div>
-                  </div>
-                  <div class="service-foot">
-                    <p id="service-review-copy">
-                      Review service includes journals such as <span>Computers &amp;
-                      Education</span>, <span>British Journal of Educational
-                      Technology</span>, <span>IEEE Transactions on Learning
-                      Technologies</span>, <span>Journal of Learning Analytics</span>,
-                      and <span>Virtual Reality</span>, alongside grant review for
-                      the National Science Foundation and the Swiss National Science
-                      Foundation.
-                    </p>
-                  </div>
-                </section>
-
-                <section id="talks" class="content-section reveal auxiliary-section">
-                  <div class="section-heading">
-                    <span class="section-label">Talks and Proceedings</span>
-                    <h2>Recent scholarly communication and project visibility</h2>
-                  </div>
-                  <ul class="talk-list" id="talk-list"></ul>
-                </section>
-              </div>
-            </div>
-          </div>
-        </section>
-      </main>
-
-      <footer class="site-footer">
-        <div class="site-footer-inner">
-          <p class="footer-title">Dr. Jewoong Moon</p>
-          <p>
-            Department of Educational Leadership, Policy, and Technology
-            Studies, The University of Alabama, Tuscaloosa, AL
-          </p>
-          <p>
-            Academic research portfolio for AI, XR, analytics, and learning
-            experience design.
-          </p>
-          <p class="footer-data-status" id="footer-data-status">
-            CV-derived profile data.
-          </p>
-        </div>
-      </footer>
+<script defer src="assets/site-data.js?v=5a14f72adb6e"></script>
+<script defer src="assets/projects-data.js?v=20261226"></script>
+<script defer src="assets/journal-covers.js?v=20261225"></script>
+<script defer src="assets/teaching-design.js?v=550de4cf1ee32ae09cd6"></script>
+<script defer src="app.js?v=20261227"></script>
+<script defer src="assets/scene/depth.js?v=20261226"></script>
+</head>
+<body>
+<a class="skip" href="#about">Skip to main content</a>
+<canvas id="scene" aria-hidden="true"></canvas>
+<div id="labels" aria-hidden="true"></div>
+<header class="head">
+  <a class="name" href="#top">Jewoong Moon</a>
+  <nav id="nav" aria-label="Main">
+    <ul>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#grants">Funding</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="#service">Service</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a data-cv href="CV_202605_MOON.docx" download="CV_20261111_MOON.docx">CV</a></li>
+    </ul>
+  </nav>
+  <button class="tool" type="button" id="motion">3D off</button>
+  <button class="tool" type="button" id="theme">Dark</button>
+  <button class="tool menu" type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+</header>
+<main id="top">
+  <section class="hero" data-view="tower" aria-label="Introduction">
+    <div class="poster"></div>
+    <div class="intro">
+      <h1>Jewoong Moon</h1>
+      <p class="role">Assistant Professor of Instructional Technology</p>
+      <p class="affil"><span data-bind="profile.department">Department of Educational Leadership, Policy, and Technology Studies</span><br>The University of Alabama</p>
+      <p class="sum" data-bind="overview.paragraphs.0">Dr. Jewoong Moon studies how computationally rich learning environments can better support teacher education, inclusive STEM learning, and adaptive educational experiences.</p>
+      <p class="acts"><a class="btn" data-cv href="CV_202605_MOON.docx" download="CV_20261111_MOON.docx">Download CV</a> <a class="btn quiet" href="#publications">Publications</a></p>
+      <p class="where"><a href="https://scholar.google.com/citations?user=b-epW38AAAAJ&amp;hl=en">Google Scholar</a> <a href="https://orcid.org/0000-0001-6311-3019">ORCID</a> <a href="https://educatian.github.io/adie/">AdDIE Lab</a> <a href="mailto:jmoon19@ua.edu">Email</a></p>
     </div>
-  </body>
+  </section>
+
+  <section class="sheet" id="about" aria-labelledby="about-h"><div class="in">
+    <div class="about">
+      <div class="portrait tilt"><img src="assets/headshot-640.webp" width="640" height="640" alt="Portrait of Jewoong Moon"></div>
+      <div>
+        <h2 id="about-h">About</h2>
+        <p class="lead" data-bind="profile.heroPanelTitle">A research agenda centered on teacher learning, immersive simulation, AI-enhanced pedagogy, and evidence-rich models of how learners act, adapt, and solve problems across digital settings.</p>
+        <p class="prose">Dr. Moon directs the <a href="https://educatian.github.io/adie/">AdDIE Lab</a>, Adaptive Design of Immersive E-Learning.</p>
+      </div>
+    </div>
+    <div class="two">
+      <div><h3>Appointment and education</h3><ul class="rows" data-list="education"></ul></div>
+      <div id="news"><h3>News</h3><ul class="rows" data-list="news"></ul><p class="more"><button class="btn quiet" type="button" data-more="news">Show all news</button></p></div>
+    </div>
+  </div></section>
+
+  <section class="research" id="research" data-view="topics" aria-labelledby="research-h">
+    <div class="pin" data-clear>
+      <div class="panel">
+        <h2 id="research-h">Research</h2>
+        <ul class="fields" data-list="fields"><li>Digital Game-Based Learning</li><li>Inclusive and Immersive learning experience design (Extended Reality)</li><li>Learning Analytics</li><li>Educational Data Mining</li><li>Adaptive Learning System Design</li><li>Engineering Education</li></ul>
+        <h3 id="topics-h">Journal articles by topic</h3>
+        <ul class="topics" data-list="topics-pick" aria-labelledby="topics-h"></ul>
+        <p class="hint">An article can belong to several topics. Choose one to list its articles.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sheet" id="publications" aria-labelledby="publications-h"><div class="in">
+    <header class="top"><h2 id="publications-h">Publications</h2></header>
+    <dl class="nums" data-list="stats"></dl>
+    <h3 id="selected-h">Selected publications</h3>
+    <p class="soft">The most cited journal articles with a DOI, from Google Scholar counts.</p>
+    <ol class="picks" data-list="picks" aria-labelledby="selected-h"></ol>
+  </div></section>
+
+  <section class="years" data-view="years" aria-labelledby="years-h">
+    <div class="over" data-clear><h2 id="years-h">Journal articles by year</h2><p class="soft" data-list="yearnote"></p></div>
+    <ul class="chart flat" data-list="yearchart" aria-labelledby="years-h"></ul>
+  </section>
+
+  <section class="sheet" id="articles" aria-labelledby="articles-h"><div class="in">
+    <header class="top"><h2 id="articles-h">All journal articles</h2><p>The list is generated from the current CV.</p></header>
+    <div class="find">
+        <div><label class="sr" for="q">Search journal articles</label><input id="q" type="search" placeholder="Search title, author or journal" autocomplete="off"></div>
+        <div><label class="sr" for="tag">Topic</label><select id="tag"><option value="">All topics</option></select></div>
+      </div>
+      <p class="count" id="count" role="status"></p>
+      <ol class="pubs" data-list="pubs"></ol>
+      <p class="more"><button class="btn quiet" type="button" data-more="pubs">Show all articles</button></p>
+      <div class="sub">
+        <details class="fold"><summary><span>Book chapters <span data-n="chapters"></span></span></summary><div><ul class="rows" data-list="chapters"></ul></div></details>
+        <details class="fold"><summary><span>Working papers <span data-n="working"></span></span></summary><div data-list="working"></div></details>
+      </div>
+      <noscript><p class="prose">This list needs JavaScript. The complete record is in the <a href="CV_202605_MOON.docx">CV (Word document)</a>.</p></noscript>
+  </div></section>
+
+
+  <section class="sheet" id="analytics" aria-labelledby="analytics-h"><div class="in">
+    <header class="top"><h2 id="analytics-h">Citations</h2><p><span data-bind-analytics="source">From Google Scholar and OpenAlex.</span></p></header>
+    <dl class="nums" data-list="scholar"></dl>
+      <h3 id="chart-h">Citations per year</h3>
+      <ul class="chart" data-list="chart" aria-labelledby="chart-h"></ul>
+      <div class="sub">
+        <details class="fold"><summary>Most cited work</summary><div><ul class="rows" data-list="cited"></ul></div></details>
+        <details class="fold"><summary>Frequent co-authors</summary><div><ul class="rows" data-list="coauthors"></ul></div></details>
+        <details class="fold"><summary>Topics and venues</summary><div class="two"><div><h3>Topics</h3><ul class="rows" data-list="topics"></ul></div><div><h3>Venues</h3><ul class="rows" data-list="venues"></ul></div></div></details>
+        <details class="fold"><summary>Compared with others in the field</summary><div data-list="benchmark"></div></details>
+      </div>
+  </div></section>
+
+
+  <div class="gap" data-view="drift" aria-hidden="true"></div>
+
+  <section class="sheet" id="projects" aria-labelledby="projects-h"><div class="in">
+    <header class="top"><h2 id="projects-h">Projects</h2><p>Tools, simulations and guides from research and teaching.</p></header>
+    <div class="pick" role="group" aria-label="Filter projects" data-list="cats"></div>
+    <ul class="proj" data-list="projects"></ul>
+    <p class="more"><button class="btn quiet" type="button" data-more="projects">Show all projects</button></p>
+    <div class="sub" id="games"><h3>Learning games</h3>
+      <ul class="games">
+          <li class="game tilt" id="mecha">
+            <div class="stills">
+              <button type="button" data-still="assets/games/mecha-1.webp"><img src="assets/games/mecha-1-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="A finished two-joint arm on the workbench at night"></button>
+              <button type="button" data-still="assets/games/mecha-2.webp"><img src="assets/games/mecha-2-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="The force diagram drawn over the arm, with the forces and moments panel"></button>
+              <button type="button" data-still="assets/games/mecha-3.webp"><img src="assets/games/mecha-3-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="A design that fails the load test and breaks at the shoulder"></button>
+              <button type="button" data-still="assets/games/mecha-4.webp"><img src="assets/games/mecha-4-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Lock Nine at dawn, with the gate raised"></button>
+            </div>
+            <h4>MECHA // LAB: Night Shift</h4>
+            <p class="medium">Engineering game. Unity 6, Windows. In development.</p>
+            <p>The player is the night technician of a small workshop. An in-game drafting assistant hands over designs that look fine and forget what things weigh. The player builds a two-joint arm, draws the forces, works out the numbers, tightens the bolts in order and runs the load test. A poor design overheats, tips over or breaks.</p>
+          </li>
+          <li class="game tilt" id="tide">
+            <div class="stills">
+              <button type="button" data-still="assets/games/tide-1.webp"><img src="assets/games/tide-1-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Riding over the lake bridge at Gulf Shores towards a low sun"></button>
+              <button type="button" data-still="assets/games/tide-2.webp"><img src="assets/games/tide-2-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="White pelicans over the Tennessee River bridge"></button>
+              <button type="button" data-still="assets/games/tide-3.webp"><img src="assets/games/tide-3-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Open fields and October hills beside the Chief Ladiga Trail"></button>
+              <button type="button" data-still="assets/games/tide-4.webp"><img src="assets/games/tide-4-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Monarch butterflies in the dune grass at Gulf Shores"></button>
+            </div>
+            <h4>Trace to Tide</h4>
+            <p class="medium">Cycling game. Unity 6, Windows. In development.</p>
+            <p>A bicycle ride across Alabama in ten stages, from the Natchez Trace to the Gulf. Roads, rivers, hills and buildings are at full scale and come from open map data. Along the way the player finds the places on thirty postcards mailed home in October 1974, and reads history boards about what happened there.</p><p class="credit">Map data © OpenStreetMap contributors. Elevation: U.S. Geological Survey.</p>
+          </li>
+          <li class="game tilt" id="reboot">
+            <div class="stills">
+              <button type="button" data-still="assets/games/reboot-1.webp"><img src="assets/games/reboot-1-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Lights return to a row of shops in the Suyu alley"></button>
+              <button type="button" data-still="assets/games/reboot-2.webp"><img src="assets/games/reboot-2-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="The rescue robot arrives in the dark Suyu alley"></button>
+              <button type="button" data-still="assets/games/reboot-3.webp"><img src="assets/games/reboot-3-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="A classroom in The Faceless School episode"></button>
+              <button type="button" data-still="assets/games/reboot-4.webp"><img src="assets/games/reboot-4-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Seoul in the early morning at the end of the campaign"></button>
+            </div>
+            <h4>Reboot Seoul 2050</h4>
+            <p class="medium">AI ethics and computational thinking. Browser game.</p>
+            <p>Rescue systems still run in the Seoul of 2050, but their rules leave people behind. As a small rescue robot, the player listens to residents, inspects records, programs repairs and decides how limited help is shared, then sees who gained and who is still waiting. The stills show the Korean edition.</p>
+            <p class="links"><a href="https://reboot2050.pages.dev/" aria-label="Play in the browser: Reboot Seoul 2050">Play in the browser</a></p>
+          </li>
+          <li class="game tilt" id="ethobot">
+            <div class="stills">
+              <button type="button" data-still="assets/games/ethobot-1.webp"><img src="assets/games/ethobot-1-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Meeting a harbor resident beside the waterfront in Harbor Echo"></button>
+              <button type="button" data-still="assets/games/ethobot-2.webp"><img src="assets/games/ethobot-2-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Inside Tide Cafe with residents of the town"></button>
+            </div>
+            <h4>Ethobot VR</h4>
+            <p class="medium">AI ethics in immersive environments. Unity, playable in the browser.</p>
+            <p>Learners explore a coastal town, meet its residents and trace apparently independent robot claims back to their sources. They hear different perspectives, revise a decision with evidence, and leave a record of their reasoning. Empirical evaluation is still to come.</p>
+            <p class="links"><a href="https://ethobot3d.pages.dev/" aria-label="Play in the browser: Ethobot VR">Play in the browser</a></p>
+          </li>
+      </ul>
+    </div>
+  </div></section>
+
+
+  <div class="gap" data-view="drift" aria-hidden="true"></div>
+
+  <section class="sheet" id="grants" aria-labelledby="grants-h"><div class="in">
+    <header class="top"><h2 id="grants-h">Funding</h2><p><span data-list="grantsum"></span></p></header>
+    <h3>Funded</h3><ul class="grants" data-list="funded"></ul>
+      <div class="sub"><details class="fold"><summary><span>Pending proposals <span data-n="pending"></span></span></summary><div><ul class="grants" data-list="pending"></ul></div></details></div>
+  </div></section>
+
+
+  <section class="sheet" id="teaching" aria-labelledby="teaching-h"><div class="in">
+    <header class="top"><h2 id="teaching-h">Teaching</h2><p>Open courseware, courses developed at Alabama, and courses taught.</p></header>
+    <ul class="proj" data-list="courses"></ul>
+      <div class="sub"><h3>Courses taught</h3><ul class="rows" data-list="taught"></ul></div>
+      <div class="sub"><h3>Mentoring</h3><dl class="nums" data-list="mentoring"></dl></div>
+  </div></section>
+
+
+  <div class="gap" data-view="drift" aria-hidden="true"></div>
+
+  <section class="sheet" id="service" aria-labelledby="service-h"><div class="in">
+    <header class="top"><h2 id="service-h">Service and honors</h2></header>
+    <div class="two">
+        <div><h3>Editorial roles</h3><ul class="rows" data-list="editorial"></ul></div>
+        <div><h3>Leadership</h3><ul class="rows" data-list="leadership"></ul></div>
+      </div>
+      <p class="prose" data-bind="serviceReviewCopy"></p>
+      <div class="sub"><h3>Honors</h3><ul class="rows" data-list="honors"></ul></div>
+      <div class="sub" id="talks"><h3>Talks and presentations</h3><ul class="rows" data-list="talks"></ul></div>
+      <div class="sub"><h3>Affiliations</h3><ul class="fields" data-list="affiliations"></ul></div>
+  </div></section>
+
+  <section class="contact" id="contact" data-view="stack" aria-labelledby="contact-h">
+    <div class="intro">
+      <h2 id="contact-h">Contact</h2>
+      <p class="mail"><a href="mailto:jmoon19@ua.edu">jmoon19@ua.edu</a></p>
+      <p class="affil">Autherine Lucy Hall 315E, Tuscaloosa, Alabama<br><span data-bind="profile.department">Department of Educational Leadership, Policy, and Technology Studies</span><br>The University of Alabama</p>
+      <p class="acts"><a class="btn" data-cv href="CV_202605_MOON.docx" download="CV_20261111_MOON.docx">Download CV</a></p>
+      <p class="where"><a href="https://educatian.github.io/adie/">AdDIE Lab</a> <a href="https://scholar.google.com/citations?user=b-epW38AAAAJ&amp;hl=en">Google Scholar</a> <a href="https://orcid.org/0000-0001-6311-3019">ORCID</a> <a href="https://www.researchgate.net/profile/Jewoong-Moon">ResearchGate</a> <a href="https://github.com/Educatian">GitHub</a> <a href="https://educatian.github.io/">Open method guides</a></p>
+    </div>
+  </section>
+</main>
+<footer class="foot"><span>Jewoong Moon, The University of Alabama</span><span data-list="updated"></span></footer>
+<dialog id="viewer" aria-labelledby="viewer-c">
+  <img alt="" width="1280" height="720">
+  <div class="bar"><p id="viewer-c" aria-live="polite"></p><button class="tool" type="button" data-step="-1">Previous</button><button class="tool" type="button" data-step="1">Next</button><button class="tool" type="button" data-close>Close</button></div>
+</dialog>
+</body>
 </html>
