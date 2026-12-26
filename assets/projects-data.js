@@ -141,41 +141,6 @@ window.__cvProjects = {
       "thumbnailCaption": "Research design advisor · prototype interface"
     },
     {
-      "name": "bamatext",
-      "title": "BamaText — Adaptive Physics Textbook",
-      "category": "agents",
-      "language": "TypeScript",
-      "summary": "Adaptive Physics textbook that retunes to each learner in real time: mastery tracking, interactive simulations, and a Socratic AI tutor that probes reasoning rather than handing out answers. React + Vite + Supabase + Google Gemini.",
-      "tags": [
-        "adaptive learning",
-        "Physics",
-        "Socratic AI tutor"
-      ],
-      "repo": "https://github.com/Educatian/bamatext",
-      "live": "",
-      "thumb": "assets/project-images/bamatext-thumbnail-20260908.png",
-      "imageAlt": "BamaText adaptive physics textbook landing screen and learning features.",
-      "thumbnailCaption": "Adaptive textbook · prototype interface"
-    },
-    {
-      "name": "BamaTide",
-      "title": "UA Game Design Microcredential",
-      "category": "agents",
-      "language": "TypeScript",
-      "summary": "MOOC-style platform for the University of Alabama Educational Game Design microcredential program. Lesson sequencing, evidence submission editor, certificate issuance, discussion board, and a Gemini-powered course tutor scoped per view.",
-      "tags": [
-        "microcredential",
-        "MOOC",
-        "game design",
-        "Gemini tutor"
-      ],
-      "repo": "https://github.com/Educatian/BamaTide",
-      "live": "",
-      "thumb": "assets/project-images/bamatide-thumbnail-20260908.png",
-      "imageAlt": "BamaTide educational game design microcredential pilot landing screen.",
-      "thumbnailCaption": "Microcredential pilot · demo interface"
-    },
-    {
       "name": "ethobot3.2",
       "title": "Ethobot 3.2 — AI Ethics Education Assistant",
       "category": "agents",
@@ -689,23 +654,6 @@ window.__cvProjects = {
       "thumb": "assets/project-images/codex-elearn-thumbnail-20260908.png",
       "imageAlt": "Cover of the Codex Collaboration Tutorial for interactive e-learning authoring.",
       "thumbnailCaption": "Interactive e-learning · workflow guide"
-    },
-    {
-      "name": "CRAFT-",
-      "title": "CRAFT — Runtime and Authoring Framework for Training",
-      "category": "ethics-infra",
-      "language": "Python",
-      "summary": "Experimental runtime and authoring framework for creating structured AI-supported training experiences and reusable instructional workflows.",
-      "tags": [
-        "authoring framework",
-        "training",
-        "AI workflow"
-      ],
-      "repo": "https://github.com/Educatian/CRAFT-",
-      "live": "",
-      "thumb": "assets/project-images/craft-thumbnail-20260908.png",
-      "imageAlt": "CRAFT SCORM quiz starter running in browser-only mode, showing its first question.",
-      "thumbnailCaption": "SCORM framework · working quiz example"
     },
     {
       "name": "civilform",
