@@ -188,6 +188,7 @@ h2 { font-size: clamp(2.1rem, 4.2vw, 3.6rem); line-height: 1; letter-spacing: -0
 .pubs .a { font-family: var(--serif); margin-top: 0.25rem; }
 .pubs .v { color: var(--soft); font-size: 0.98rem; margin-top: 0.15rem; }
 .pubs .v i { color: var(--ink); }
+.pubs .ix { display: inline-block; }
 .pubs .act { display: flex; flex-wrap: wrap; gap: 0.2rem 1.2rem; margin-top: 0.3rem; font-size: 0.95rem; }
 .act button, .act a, .plain { background: none; border: 0; padding: 0.35rem 0; color: var(--accent); text-decoration: underline; text-underline-offset: 0.2em; text-decoration-thickness: 1px; cursor: pointer; }
 .pubs h3 { grid-column: 1 / -1; }

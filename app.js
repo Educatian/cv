@@ -19,7 +19,9 @@
     const doi = doiOf(url(p.link));
     return { ...p, link: url(p.link), doi, dead: unregistered.has(doi), id: slug(doi || `${p.year}-${p.title}-${p.venue}`) };
   });
-  const cover = (venue) => window.__journalCovers?.[String(venue).toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]/g, "")];
+  const journalKey = (venue) => String(venue).toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]/g, "");
+  const cover = (venue) => window.__journalCovers?.[journalKey(venue)];
+  const metrics = (venue) => { const m = window.__journalMetrics?.[journalKey(venue)]; return m ? ` <span class="ix">[${esc(m)}]</span>` : ""; };
   const coverImg = (venue) => { const f = cover(venue); return f ? `<img class="cover" src="assets/journal-covers/thumb/${esc(f)}" alt="" width="51" height="69" loading="lazy">` : '<span class="blank" aria-hidden="true"></span>'; };
   const me = (authors) => esc(authors).replace(/Moon, J\./g, "<b>Moon, J.</b>");
   const stop = (s) => /[.!?]$/.test(s) ? s : `${s}.`;
@@ -111,7 +113,7 @@
       <li>${coverImg(p.venue)}<div>
         <p class="t"><a href="publication.html?id=${encodeURIComponent(p.id)}">${esc(p.title)}</a></p>
         <p class="a">${me(p.authors)}</p>
-        <p class="v"><i>${esc(p.venue)}</i>, ${esc(p.year)}${p.status ? `. ${esc(p.status)}` : ""}</p>
+        <p class="v"><i>${esc(p.venue)}</i>, ${esc(p.year)}${p.status ? `. ${esc(p.status)}` : ""}${metrics(p.venue)}</p>
         <p class="act">${p.dead ? `<span>DOI ${esc(p.doi)}</span>` : p.link ? `<a href="${esc(p.link)}" aria-label="${p.doi ? "DOI" : "Source"} for ${esc(p.title)}">${p.doi ? "DOI" : "Source"}</a>` : ""}<button type="button" data-copy="apa" data-id="${esc(p.id)}" aria-label="Copy citation for ${esc(p.title)}">Copy citation</button><button type="button" data-copy="bib" data-id="${esc(p.id)}" aria-label="Copy BibTeX for ${esc(p.title)}">BibTeX</button></p>
       </div></li>`).join(""));
     $("#count").textContent = list.length === pubs.length ? `${pubs.length} journal articles` : `${list.length} of ${pubs.length} journal articles`;
