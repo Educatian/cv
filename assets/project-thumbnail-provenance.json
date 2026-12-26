@@ -12,26 +12,6 @@
       "sha256": "0648b8fc5e1691bcb96ff8e7007d074742ccf4ceaae4e94d0be18c2459c69f25"
     },
     {
-      "project": "bamatext",
-      "file": "bamatext-thumbnail-20260908.png",
-      "sourceRepository": "https://github.com/Educatian/bamatext",
-      "sourceRevision": "e16cce933730e5fa341b35421cef1a404e50d022",
-      "captured": "2026-09-08",
-      "caption": "Adaptive textbook · prototype interface",
-      "notes": "Unmodified application interface, captured from a local preview.",
-      "sha256": "bf17da9379a85073d8f1e69e9af2380de6ee85ff7d2c8bf00a22427b5e13f49e"
-    },
-    {
-      "project": "BamaTide",
-      "file": "bamatide-thumbnail-20260908.png",
-      "sourceRepository": "https://github.com/Educatian/BamaTide",
-      "sourceRevision": "967b88e0267e317651421268f2288a549a77f7eb",
-      "captured": "2026-09-08",
-      "caption": "Microcredential pilot · demo interface",
-      "notes": "Original app rendered locally; added the missing index.tsx module entry to the preview HTML. Built-in demonstration content; no AI call.",
-      "sha256": "ce7c7a35b68d21f0d56a1a9f0a6f6a5a77de8a9e9c2988ebe1355f3270056685"
-    },
-    {
       "project": "videoanalysis",
       "file": "videoanalysis-thumbnail-20260908.png",
       "sourceRepository": "https://github.com/Educatian/videoanalysis",
@@ -69,16 +49,6 @@
       "caption": "Interactive e-learning · workflow guide",
       "notes": "Unmodified application interface, captured from a local preview.",
       "sha256": "9fbe8529a2b1bd20a2d29a8da6c6ef406b020d2e89f0391f1f4d62f2d8428e8a"
-    },
-    {
-      "project": "CRAFT-",
-      "file": "craft-thumbnail-20260908.png",
-      "sourceRepository": "https://github.com/Educatian/CRAFT-",
-      "sourceRevision": "15992b58ea25ccf62a18aca3529fb705a1cd8753",
-      "captured": "2026-09-08",
-      "caption": "SCORM framework · working quiz example",
-      "notes": "Unmodified application interface, captured from a local preview.",
-      "sha256": "6667270e765331001dd3a39eebe701dab8e8e9df653acf5d9a875e3ac1d0fa99"
     },
     {
       "project": "civilform",
