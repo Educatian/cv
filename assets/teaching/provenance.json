@@ -1,38 +1,41 @@
 {
-  "updated": "2026-11-05",
+  "updated": "2026-12-26",
+  "note": "AI and Formative Assessment is planned and has no public page, so it has no image.",
   "assets": [
     {
-      "file": "dale.jpg",
+      "file": "dale.webp",
       "source": "https://dale.teachplay.dev/",
-      "description": "Existing owner course artwork, copied unchanged from the canonical DALE project."
+      "description": "Screenshot of the public course home page, captured 2026-12-26 at 1280x800.",
+      "sha256": "0fa54e7efcfee854700bbf2cdfe7bfe963fbef7f52ac77034c85d891072abe15"
     },
     {
-      "file": "sbl.jpg",
+      "file": "sbl.webp",
       "source": "https://sbl.teachplay.dev/",
-      "description": "Existing owner course artwork, copied unchanged from the canonical SBL project."
+      "description": "Screenshot of the public course home page, captured 2026-12-26 at 1280x800.",
+      "sha256": "61b18c71904daea6b33ef501bd45d608d5f4d577d60e4766068aacb21616de8f"
     },
     {
-      "file": "ail-691.svg",
-      "description": "Original course identity illustration; not an application screenshot."
+      "file": "openstory.webp",
+      "description": "Screenshot of the public course home page, captured 2026-12-26 at 1280x800. Public course access is to be announced, so the address is not listed.",
+      "sha256": "cebe185cbacbacc4b8f8de2bd1cafa3fd6ff9a3b394fc360dfa71ed06d987a6a"
     },
     {
-      "file": "ail-692.svg",
-      "description": "Original course identity illustration; not an application screenshot."
-    },
-    {
-      "file": "ai-formative-assessment.svg",
-      "description": "Original identity illustration for a planned course; no live course implied."
-    },
-    {
-      "file": "openstory.jpg",
-      "description": "Existing owner OpenStory Studio course artwork, copied unchanged. Public course access is to be announced.",
-      "sha256": "916aa9e1a08e1bc76b042006967766c5e85518d1997ddefb3d1a5f4f98569d85"
-    },
-    {
-      "file": "obsnet.jpg",
+      "file": "obsnet.webp",
       "source": "https://obsnet.teachplay.dev/",
-      "description": "Existing owner-authored ObsNet Studio course artwork, copied unchanged.",
-      "sha256": "e48fb5f6f5515637fc8773c2a8e99ba6f6437eb05ad1e1df1f48687c8d7bbd7d"
+      "description": "Screenshot of the public course home page, captured 2026-12-26 at 1280x800.",
+      "sha256": "3a05fcce8f0c2367788feda4033535ba910fd7e7249b3ea621584ad9a5dcba6f"
+    },
+    {
+      "file": "ail-692.webp",
+      "source": "https://catalog.ua.edu/search/?P=AIL%20692",
+      "description": "Screenshot of the course entry in the public University of Alabama catalog, captured 2026-12-26; cropped to the entry, cookie notice hidden.",
+      "sha256": "0bac24820abc3837463c004ebd6a827c4c977a7900324336f9b0cb4382854ef9"
+    },
+    {
+      "file": "ail-693.webp",
+      "source": "https://catalog.ua.edu/search/?P=AIL%20693",
+      "description": "Screenshot of the course entry in the public University of Alabama catalog, captured 2026-12-26; cropped to the entry, cookie notice hidden.",
+      "sha256": "93bc18f86829026080c0090ca0d229b9b92c4b35c1e7648c27db9acb12993a09"
     }
   ]
 }

@@ -64,23 +64,63 @@
   });
   if (data.profile?.cvDownloadPath) $$("[data-cv]").forEach((a) => { a.href = data.profile.cvDownloadPath; a.download = data.profile.cvDownloadFilename || ""; });
 
-  const row = (k, main, extra = "") => `<li>${k === null ? "" : `<span class="k">${k}</span>`}<div><strong>${main}</strong>${extra ? `<br><span class="d">${extra}</span>` : ""}</div></li>`;
+  /* Logo of the funder, society, venue or journal named in a list item. The first match wins. Sources: assets/funder-logos/SOURCES.md and assets/academic-logos/SOURCES.md. */
+  const mark = (src, alt) => `<span class="logo">${src ? `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" decoding="async">` : ""}</span>`;
+  const LOGOS = [
+    [/Museum and Library Services/, "funder-logos/imls.png", "Institute of Museum and Library Services"],
+    [/National Research Foundation of Korea/, "funder-logos/nrf-korea.jpg", "National Research Foundation of Korea"],
+    [/Alabama Commission on Higher Education/, "funder-logos/ache.png", "Alabama Commission on Higher Education"],
+    [/^SEC /, "funder-logos/sec.png", "Southeastern Conference"],
+    [/AIMS EduData/, "funder-logos/aims.png", "AIMS Collaboratory"],
+    [/Microsoft Research/, "funder-logos/microsoft.svg", "Microsoft"],
+    [/National Academy of Education/, "funder-logos/naed.jpg", "National Academy of Education"],
+    [/Institute of Education Sciences/, "funder-logos/ies.png", "Institute of Education Sciences"],
+    [/\bAERA\b|American Educational Research Association/, "affiliation-logos/aera.png", "AERA"],
+    [/National Science Foundation/, "funder-logos/nsf.png", "National Science Foundation"],
+    [/Charles Koch Foundation/, "funder-logos/charles-koch.svg", "Charles Koch Foundation"],
+    [/Sony/, "funder-logos/sony.svg", "Sony"],
+    [/Asmodee/, "funder-logos/asmodee.png", "Asmodee"],
+    [/Spencer Foundation/, "funder-logos/spencer.png", "Spencer Foundation"],
+    [/Russell Sage/, "funder-logos/russell-sage.svg", "Russell Sage Foundation"],
+    [/RAAIS/, "funder-logos/raais.png", "RAAIS Foundation"],
+    [/Sentient Foundation/, "funder-logos/sentient.svg", "Sentient Foundation"],
+    [/William T\. Grant/, "academic-logos/wt-grant.webp", "William T. Grant Foundation"],
+    [/CIRCLS/, "academic-logos/circls.webp", "CIRCLS"],
+    [/iLRN|Immersive Learning Research Network/, "affiliation-logos/ilrn.png", "Immersive Learning Research Network"],
+    [/ICOLSEI/, "academic-logos/icolsei.webp", "ICOLSEI 2026"],
+    [/\bICER\b/, "academic-logos/icer.webp", "ICER"],
+    [/APSCE|\bICCE\b/, "academic-logos/apsce.webp", "Asia-Pacific Society for Computers in Education"],
+    [/Education Communications and Technology/, "affiliation-logos/aect.png", "AECT"],
+    [/Society of the Learning Sciences/, "affiliation-logos/isls.png", "ISLS"],
+    [/Behaviour & Information Technology/, "journal-covers/thumb/bit.webp", "Behaviour & Information Technology"],
+    [/Computer-Supported Collaborative Learning/, "academic-logos/ijcscl.webp", "ijCSCL"],
+    [/British Journal of Educational Technology/, "journal-covers/thumb/bjet.webp", "BJET"],
+    [/Artificial Intelligence in Language Education/, "academic-logos/aile.webp", "Artificial Intelligence in Language Education"],
+    [/Journal of Applied Instructional Design/, "journal-covers/thumb/jaid.webp", "Journal of Applied Instructional Design"],
+    [/Florida State University/, "institution-logos/fsu-wordmark-gold.svg", "Florida State University"],
+    [/University of Alabama|\bTide\b|Collaborative Arts Research Initiative/, "institution-logos/ua-capstone-a-crimson.svg", "The University of Alabama"],
+  ];
+  const logo = (text) => {
+    const l = LOGOS.find(([re]) => re.test(text));
+    return mark(l && `assets/${l[1]}`, l?.[2]);
+  };
+  const row = (k, main, extra = "", mark = "") => `<li>${mark}${k === null ? "" : `<span class="k">${k}</span>`}<div><strong>${main}</strong>${extra ? `<br><span class="d">${extra}</span>` : ""}</div></li>`;
   const link = (href, text) => href ? `<a href="${esc(href)}">${esc(text)}</a>` : esc(text);
   const stats = (list) => (list || []).map((s) => `<div><dt>${esc(s.label)}</dt><dd>${esc(s.value)}</dd></div>`).join("");
   const month = (iso) => new Date(`${iso}T12:00:00`).toLocaleDateString("en-US", { month: "short", year: "numeric" });
 
   put("fields", (data.focusAreas || []).map((f) => `<li>${esc(f)}</li>`).join(""));
-  put("education", (data.appointmentsEducation || []).map((a) => row(esc(a.year), esc(a.title), esc(a.detail))).join(""));
+  put("education", (data.appointmentsEducation || []).map((a) => row(esc(a.year), esc(a.title), esc(a.detail), mark(a.logo, a.logoAlt))).join(""));
   put("stats", stats(data.stats));
   put("mentoring", stats(data.mentoringMetrics));
-  put("editorial", (data.editorialRoles || []).map((r) => row(null, `${esc(r.role)}, ${link(r.url, r.title)}`, esc(r.years))).join(""));
-  put("leadership", (data.leadershipRoles || []).map((r) => row(null, `${esc(r.role)}, ${link(r.url, r.title)}`, esc(r.years))).join(""));
+  put("editorial", (data.editorialRoles || []).map((r) => row(null, `${esc(r.role)}, ${link(r.url, r.title)}`, esc(r.years), logo(r.title))).join(""));
+  put("leadership", (data.leadershipRoles || []).map((r) => row(null, `${esc(r.role)}, ${link(r.url, r.title)}`, esc(r.years), logo(r.title))).join(""));
   put("honors", (data.honors || []).map((h) => {
     const y = (h.match(/\((\d{4}(?:\s*[-–]\s*\d{4})?)\)/) || [])[1] || "";
-    return row(esc(y), esc(h.replace(/\s*\(\d{4}(?:\s*[-–]\s*\d{4})?\)/, "").replace(/\.$/, "")));
+    return row(esc(y), esc(h.replace(/\s*\(\d{4}(?:\s*[-–]\s*\d{4})?\)/, "").replace(/\.$/, "")), "", logo(h));
   }).join(""));
-  put("talks", (data.talks || []).map((t) => `<li style="grid-template-columns:1fr"><div><strong>${esc(t.title)}</strong><br><span class="d">${esc(t.meta)}</span></div></li>`).join(""));
-  put("affiliations", (data.affiliations || []).map((a) => `<li>${link(a.url, a.name)}</li>`).join(""));
+  put("talks", (data.talks || []).map((t) => `<li>${logo(t.meta)}<div><strong>${esc(t.title)}</strong><br><span class="d">${esc(t.meta)}</span></div></li>`).join(""));
+  put("affiliations", (data.affiliations || []).map((a) => row(null, link(a.url, a.name), "", logo(a.name))).join(""));
 
   /* Topics. A tag needs eight articles to count as a topic here. The scene reads this record too. */
   const TOPICS = { GenAI: ["Generative AI", "#2f7d6b"], "Teacher Ed": ["Teacher education", "#b8862f"], XR: ["Extended reality", "#3c6ea3"], STEM: ["STEM education", "#7b8f3a"], Review: ["Reviews and syntheses", "#6b7280"], "Game-Based": ["Game-based learning", "#b4533c"], Analytics: ["Learning analytics", "#2d8a9b"], Autism: ["Autism", "#8a5a94"], "Higher Ed": ["Higher education", "#a3683f"] };
@@ -176,7 +216,7 @@
   /* Funding */
   const grant = (g) => {
     const parts = String(g.meta || "").split(" | ");
-    return `<li><span class="t">${esc(g.title)}</span><span class="amt">${esc(g.amount || "")}</span><span class="m">${parts.map(esc).join("<br>")}</span></li>`;
+    return `<li>${logo(`${g.title} | ${g.meta || ""}`)}<span class="t">${esc(g.title)}</span><span class="amt">${esc(g.amount || "")}</span><span class="m">${parts.map(esc).join("<br>")}</span></li>`;
   };
   put("funded", (data.grants?.funded || []).map(grant).join(""));
   put("pending", (data.grants?.pending || []).map(grant).join(""));
@@ -189,7 +229,7 @@
   const developed = (data.teaching?.developedCourses || []).map((c) => ({ ...c, ...(design.universityCourses || []).find((u) => u.code === c.code), status: "Developed at Alabama", year: c.terms }));
   const course = (c) => `<li>${c.image ? `<img src="${esc(c.image)}" alt="${esc(c.imageAlt)}" width="960" height="600" loading="lazy" decoding="async">` : ""}<h3>${esc(c.title)}</h3><p>${esc([c.code !== "IN DEVELOPMENT" && c.code, c.status, c.year].filter(Boolean).join(", "))}</p><p>${esc(c.summary)}</p>${c.detail ? `<details><summary>Course details</summary><p>${esc(c.detail)}</p></details>` : ""}${url(c.url) ? `<p class="links"><a href="${esc(c.url)}" aria-label="Open the course ${esc(c.title)}">Open the course</a></p>` : c.access ? `<p>Access: ${esc(c.access)}</p>` : ""}</li>`;
   put("courses", [...(design.openCourses || []), ...developed, ...(design.plannedCourses || [])].map(course).join(""));
-  put("taught", (data.teaching?.courseHistory || []).map((c) => row(esc(c.code), esc(c.title), `${esc(focus[c.code] || "")}${focus[c.code] ? "<br>" : ""}${c.appointments.map((a) => esc(`${a.role}, ${a.terms}`)).join("; ")}. ${esc(c.institution)}`)).join(""));
+  put("taught", (data.teaching?.courseHistory || []).map((c) => row(esc(c.code), esc(c.title), `${esc(focus[c.code] || "")}${focus[c.code] ? "<br>" : ""}${c.appointments.map((a) => esc(`${a.role}, ${a.terms}`)).join("; ")}. ${esc(c.institution)}`, logo(c.institution))).join(""));
   if (data.generatedAt) put("updated", `CV data updated ${new Date(data.generatedAt).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}`);
 
   /* Citation figures load when the section is near. */
