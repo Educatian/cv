@@ -9,6 +9,7 @@ Static academic CV website that can now be regenerated from a CV `.docx`.
 - `app.js` - renders the generated data, search, stills viewer, theme and navigation
 - `assets/scene/` - the 3D scene behind the page. `record.js` prints one page per journal article from the CV data and arranges the pages for each section marked `data-view`. `stage.js` is the runtime (scroll, pointer, quality). `depth.js` adds the section and card movement. The `poster-*` stills stand in until the scene runs and when 3D is off. The scene loads after the page and is skipped for reduced motion, data saver or missing WebGL2. Visitors can turn it off with the button in the header. Add `?tier=low` or `?tier=high` to the address to test a quality level.
 - `assets/vendor/three/` - three.js r180 (MIT). `assets/fonts/` - Familjen Grotesk and Source Serif 4 (SIL Open Font License 1.1)
+- `assets/journal-metrics.js` - index and impact factor tag for each journal, shown in the article list. Updated by hand after each JCR release; the evidence is in `docs/cv-metrics-<date>.csv`
 - `publication.html` / `publication.js` - publication detail pages
 - `CV_<date>_MOON.docx` - dated CV source(s) in the repo root; the parser auto-selects the newest one (currently `CV_202605_MOON.docx`) and serves it as the download
 - `assets/site-data.generated.json` - parsed CV data for inspection
