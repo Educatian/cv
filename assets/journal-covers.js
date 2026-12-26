@@ -60,7 +60,20 @@ window.__journalCovers = {
  "australasianjournalofeducationaltechnology": "ajet.webp",
  "journaloflearninganalytics": "jla.webp",
  "theinternationalreviewofresearchinopenanddistributedlearning": "irrodl.webp",
- "researchinlearningtechnology": "rlt.webp",
  "knowledgemanagementandelearninginternationaljournal": "kmel.webp",
- "thekoreaeducationalreview": "korea-educational-review.webp"
+ "thekoreaeducationalreview": "korea-educational-review.webp",
+ "technologyknowledgeandlearning": "technology-knowledge-and-learning.webp",
+ "journalofautismanddevelopmentaldisorders": "jadd.webp",
+ "internationaljournalofeducationaltechnologyinhighereducation": "ijethe.webp"
+};
+// Book title (letters and digits only), or the DOI of the book when the CV entry has no parsed title, to cover thumbnail in the same folder.
+window.__bookCovers = {
+ "seriousgamesanalyticsintheageofai": "book-serious-games-analytics-ai.webp",
+ "innovationsinimmersivelearningforteachereducationinternationalperspectives": "book-immersive-learning-teacher-education.webp",
+ "metaversegenerativeaiandbraincomputerinterfacesshapingthefutureofthedigitallandscape": "book-metaverse-genai-bci.webp",
+ "handbookoftheoryandresearchindigitalmediaandeducation": "book-handbook-digital-media.webp",
+ "designingonlinecontinuingprofessionaldevelopmentforstemteachereducation": "book-online-cpd-stem.webp",
+ "10.1007/978-3-030-75142-5": "book-gbl-across-disciplines.webp",
+ "10.1007/978-981-15-3040-1": "book-oer-belt-and-road.webp",
+ "10.1007/978-981-32-9335-9": "book-data-analytics-games.webp"
 };

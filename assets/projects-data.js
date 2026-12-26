@@ -67,9 +67,9 @@ window.__cvProjects = {
       "repo": "https://github.com/Educatian/Swarm_ID",
       "live": "https://swarm-id-en.pages.dev/",
       "status": "Live bilingual design studio",
-      "thumb": "assets/project-images/design-tension-map-20260908.png",
-      "imageAlt": "Actual English Design Tension Studio sample workspace with an interactive issue map and teacher, student, IT systems, and administrator perspectives.",
-      "portfolioImage": "assets/project-images/design-tension-map-20260908.png"
+      "thumb": "assets/project-images/design-tension-studio-20261226.png",
+      "imageAlt": "Design Tension Studio start page, with a sample case map linking teacher, student, EdTech and administration perspectives.",
+      "portfolioImage": "assets/project-images/design-tension-studio-20261226.png"
     },
     {
       "name": "reboot-seoul-2050",
@@ -352,7 +352,7 @@ window.__cvProjects = {
       ],
       "repo": "https://github.com/Educatian/ethicsedullm",
       "live": "",
-      "thumb": "assets/project-images/ethicsedullm-thumbnail-20260908.png",
+      "thumb": "assets/project-images/ethicsedullm-thumbnail-20261226.png",
       "imageAlt": "Public README outlining the AI Ethics Education LLM development project.",
       "thumbnailCaption": "Project documentation · model development"
     },
@@ -594,7 +594,7 @@ window.__cvProjects = {
       ],
       "repo": "https://github.com/Educatian/nrf-sel-stage",
       "live": "https://educatian.github.io/nrf-sel-stage/",
-      "thumb": "assets/project-images/nrf-sel-stage-thumbnail-20260908.png",
+      "thumb": "assets/project-images/nrf-sel-stage-thumbnail-20261226.png",
       "imageAlt": "NRF SEL Stage running in Godot, showing the affect avatar and facial action controls.",
       "thumbnailCaption": "Local prototype · avatar test scene"
     },

@@ -6,7 +6,7 @@ import json
 import hashlib
 import re
 from pathlib import Path
-from typing import Dict, List, Optional, Sequence
+from typing import Dict, List, Optional, Sequence, Tuple
 
 from docx import Document
 
@@ -823,6 +823,21 @@ def parse_publications(paragraphs: Sequence[str]) -> Dict[str, object]:
     }
 
 
+def split_chapter_title(text: str) -> Tuple[str, str]:
+    """Split a chapter title from its source.
+
+    Some entries join the editors to the title with a comma ("Title, Aprea C. and
+    Ifenthaler, D.(eds.) in Book"), so the first ". " falls inside an editor's name.
+    """
+    joined = re.match(
+        r"((?:(?!\. ).)+?),\s+([A-Z][\w'’-]+,? [A-Z]\.[^()]*\([Ee]ds?\.\).*)", text, re.S
+    )
+    if joined:
+        return joined.group(1), joined.group(2)
+    title, _, context = text.partition(". ")
+    return title, context
+
+
 def parse_book_chapters(paragraphs: Sequence[str]) -> List[Dict[str, object]]:
     lines = section_between(
         paragraphs,
@@ -834,7 +849,7 @@ def parse_book_chapters(paragraphs: Sequence[str]) -> List[Dict[str, object]]:
     for citation in split_numbered_entries(lines):
         year_match = re.search(r"\([^)]*\d{4}[^)]*\)\.\s*", citation)
         after_year = citation[year_match.end() :] if year_match else citation
-        title, _, chapter_context = after_year.partition(". ")
+        title, chapter_context = split_chapter_title(after_year)
         chapter_context = clean_text(
             re.split(r"https?://|10\.\d{4,9}/", chapter_context, maxsplit=1)[0].strip(" .")
         )
