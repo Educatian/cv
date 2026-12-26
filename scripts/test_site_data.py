@@ -39,6 +39,11 @@ class CvDataTests(unittest.TestCase):
             citation = "Author, A. (2026). Article title. Example Journal" + suffix
             self.assertEqual(parser.parse_venue_from_citation(citation), "Example Journal")
 
+    def test_chapter_editors_stay_out_of_the_title(self):
+        for source in ["Aprea C. and Ifenthaler, D.(eds.) in Book. Springer, Cham.", "Huang, R., & Koper, R. (eds.) Book. Springer."]:
+            self.assertEqual(parser.split_chapter_title("Supports, Tools in STEM Education, " + source), ("Supports, Tools in STEM Education", source))
+            self.assertEqual(parser.split_chapter_title("Resources in Korea. " + source), ("Resources in Korea", source))
+
     def test_wrapped_teaching_rows_preserve_roles_and_terms(self):
         records = parser.parse_teaching_history([
             "Florida State University", "Assistant Instructor",

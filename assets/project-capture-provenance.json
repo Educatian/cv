@@ -37,9 +37,9 @@
     {
       "id": "design-tension",
       "title": "Design Tension Studio",
-      "image": "design-tension-map-20260908.png",
-      "imageAlt": "Actual English Design Tension Studio sample workspace with an interactive issue map and teacher, student, IT systems, and administrator perspectives.",
-      "imageCaption": "Actual English interface · Public sample data",
+      "image": "design-tension-studio-20261226.png",
+      "imageAlt": "Design Tension Studio start page, with a sample case map linking teacher, student, EdTech and administration perspectives.",
+      "imageCaption": "Actual English interface · Start page",
       "live": "https://swarm-id-en.pages.dev/",
       "gallery": []
     },

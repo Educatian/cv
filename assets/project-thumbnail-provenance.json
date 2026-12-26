@@ -43,23 +43,22 @@
     },
     {
       "project": "ethicsedullm",
-      "file": "ethicsedullm-thumbnail-20260908.png",
+      "file": "ethicsedullm-thumbnail-20261226.png",
       "sourceRepository": "https://github.com/Educatian/ethicsedullm",
-      "sourceRevision": "e321bea0c1628771a0c16c4568a953cf271ff5b0",
-      "captured": "2026-09-08",
+      "captured": "2026-12-26",
       "caption": "Project documentation · model development",
-      "notes": "Screenshot of the public repository README; documentation, not an inference result or working chat interface.",
-      "sha256": "7a22db14a548b2646f32591407b44dfec0f0400ab5ac0d2b5a1afe0d85dae484"
+      "notes": "Screenshot of the public repository README; documentation only, the repository has no app interface.",
+      "sha256": "fec434a8092f366172a83b34edd80f76307b9f57cf8149195dcbf847dfea22af"
     },
     {
       "project": "nrf-sel-stage",
-      "file": "nrf-sel-stage-thumbnail-20260908.png",
+      "file": "nrf-sel-stage-thumbnail-20261226.png",
       "sourceRepository": "https://github.com/Educatian/nrf-sel-stage",
-      "sourceRevision": null,
-      "captured": "2026-09-08",
+      "captured": "2026-12-26",
       "caption": "Local prototype · avatar test scene",
-      "notes": "Actual local Godot web build, default avatar test scene. No participant records.",
-      "sha256": "af1ea7bcc57a51800b3dc050cbe61050ab096d42eb5ef6ac5441bc57167af54e"
+      "notes": "Full frame of the live build.",
+      "sha256": "93b999e87c081f68c3e9c8705066d1751098a122e2e9593ff1b70687b8c638a8",
+      "sourceUrl": "https://educatian.github.io/nrf-sel-stage/"
     },
     {
       "project": "codex_collaboratione-learn",
@@ -100,6 +99,86 @@
       "caption": "Learning companion · demo interface",
       "notes": "Original built-in mock login and initial dashboard; no learner records or AI response generated.",
       "sha256": "735d672c1d0bbbfd929c027a45a680b9f604736f878e0a632cce8a6f4071891a"
+    },
+    {
+      "project": "sail",
+      "file": "sail.png",
+      "sourceRepository": "https://github.com/Educatian/sail",
+      "captured": "2026-12-26",
+      "notes": "Live start page.",
+      "sha256": "424fcfd4e2105361fe34d4469bf4b1ee3985f3c1a047793eea136def055fb2ce",
+      "sourceUrl": "https://sail-dia.pages.dev"
+    },
+    {
+      "project": "TeachPlay",
+      "file": "teachplay.webp",
+      "sourceRepository": "https://github.com/Educatian/TeachPlay",
+      "captured": "2026-12-26",
+      "notes": "Live start page.",
+      "sha256": "428f6d2204df7a1b5fa8d84567368c22f7a4a047c0009c06fcfc8c14b1925be8",
+      "sourceUrl": "https://teachplay.dev/"
+    },
+    {
+      "project": "spaceinvaders",
+      "file": "spaceinvaders.webp",
+      "sourceRepository": "https://github.com/Educatian/spaceinvaders",
+      "captured": "2026-12-26",
+      "notes": "Live ship selection screen.",
+      "sha256": "f3652ee048bbf34d7574aca2b41bea9db70a108c32311794c89363789aeee6bf",
+      "sourceUrl": "https://educatian.github.io/spaceinvaders/"
+    },
+    {
+      "project": "cipherfell",
+      "file": "cipherfell.webp",
+      "sourceRepository": "https://github.com/Educatian/cipherfell",
+      "captured": "2026-12-26",
+      "notes": "Gameplay, cropped at the bottom.",
+      "sha256": "c1efc6ad526b34a9b1b34e578191b7cf636f03bc784bbe09fccfb4bd5835f301",
+      "sourceUrl": "https://github.com/Educatian/cipherfell/blob/HEAD/docs/media/02_town.webp"
+    },
+    {
+      "project": "GeckoGripLabUnity",
+      "file": "geckogrip.webp",
+      "sourceRepository": "https://github.com/Educatian/GeckoGripLabUnity",
+      "captured": "2026-12-26",
+      "notes": "App capture from the project working copy: output/playwright/geckogrip-immersive-final-1600.png.",
+      "sha256": "8dbdf7954274d7497f58310dae594712b452d0a94e00fdfca5de10d4c1aa655e"
+    },
+    {
+      "project": "PineMorphLabUnity",
+      "file": "pinemorph.webp",
+      "sourceRepository": "https://github.com/Educatian/PineMorphLabUnity",
+      "captured": "2026-12-26",
+      "notes": "Full app frame.",
+      "sha256": "a66981a5062931ac4eb4394b3d2b8f4935902bce13b809001d4948451424e248",
+      "sourceUrl": "https://github.com/Educatian/PineMorphLabUnity/blob/HEAD/Documentation/Images/pinemorph-result.png"
+    },
+    {
+      "project": "korean-classroom-ai-teacher-training-sim",
+      "file": "korean-vr-teacher-sim.webp",
+      "sourceRepository": "https://github.com/Educatian/korean-classroom-ai-teacher-training-sim",
+      "captured": "2026-12-26",
+      "notes": "Full frame with bars above and below.",
+      "sha256": "73d519934fc4633959165bbed1b7c64a44157091d4e6c52ac307c0c6c09fb468",
+      "sourceUrl": "https://github.com/Educatian/korean-classroom-ai-teacher-training-sim/blob/HEAD/Docs/DevCaptures/advanced-classroom.png"
+    },
+    {
+      "project": "vr-safety-training",
+      "file": "vr-safety-training.webp",
+      "sourceRepository": "https://github.com/Educatian/vr-safety-training",
+      "captured": "2026-12-26",
+      "notes": "Window frame removed, bars above and below.",
+      "sha256": "d8e09bd107221f2f98ee912a2b9aff98c75fcb64db6192006beb5b02165d2e49",
+      "sourceUrl": "https://github.com/Educatian/vr-safety-training/blob/HEAD/docs/images/chemical-hands-on-ppe.png"
+    },
+    {
+      "project": "korea-compnlp-handson",
+      "file": "korea-compnlp.webp",
+      "sourceRepository": "https://github.com/Educatian/korea-compnlp-handson",
+      "captured": "2026-12-26",
+      "notes": "Full title slide with bars above and below.",
+      "sha256": "d9090cd846fe80a207c28cfabdcfef0fc90125a8668b067a30de93d10537cacf",
+      "sourceUrl": "https://github.com/Educatian/korea-compnlp-handson/blob/HEAD/slides/slide_01.png"
     }
   ]
 }
