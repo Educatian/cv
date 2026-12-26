@@ -22,7 +22,9 @@
   const journalKey = (venue) => String(venue).toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]/g, "");
   const cover = (venue) => window.__journalCovers?.[journalKey(venue)];
   const metrics = (venue) => { const m = window.__journalMetrics?.[journalKey(venue)]; return m ? ` <span class="ix">[${esc(m)}]</span>` : ""; };
-  const coverImg = (venue) => { const f = cover(venue); return f ? `<img class="cover" src="assets/journal-covers/thumb/${esc(f)}" alt="" width="51" height="69" loading="lazy">` : '<span class="blank" aria-hidden="true"></span>'; };
+  const coverTag = (f) => f ? `<img class="cover" src="assets/journal-covers/thumb/${esc(f)}" alt="" width="51" height="69" loading="lazy">` : '<span class="blank" aria-hidden="true"></span>';
+  const coverImg = (venue) => coverTag(cover(venue));
+  const bookCover = (c) => window.__bookCovers?.[journalKey(c.bookTitle.replace(/\(pp?\..*$/, ""))] || window.__bookCovers?.[doiOf(c.link).split("_")[0]];
   const me = (authors) => esc(authors).replace(/Moon, J\./g, "<b>Moon, J.</b>");
   const stop = (s) => /[.!?]$/.test(s) ? s : `${s}.`;
   const apa = (p) => `${p.authors} (${/in press/i.test(p.status) ? "in press" : p.year}). ${stop(p.title)} ${stop(p.venue)}${p.link ? ` ${p.link}` : ""}`;
@@ -126,7 +128,12 @@
   const chapters = data.bookChapters || [], working = data.workingPapers || [];
   $('[data-n="chapters"]').textContent = `(${chapters.length})`;
   $('[data-n="working"]').textContent = `(${working.length})`;
-  put("chapters", chapters.map((c) => row(esc(c.year), link(url(c.link), c.title), `${me(c.authors)} In <i>${esc(c.bookTitle)}</i>. ${esc(c.publisher)}${c.status ? `. ${esc(c.status)}` : ""}`)).join(""));
+  put("chapters", chapters.map((c) => `
+      <li>${coverTag(bookCover(c))}<div>
+        <p class="t">${link(url(c.link), c.title)}</p>
+        <p class="a">${me(c.authors)}</p>
+        <p class="v">${c.bookTitle ? `In <i>${esc(c.bookTitle)}</i>, ${esc(c.year)}. ${esc(c.publisher)}` : `${esc(c.venue)}, ${esc(c.year)}`}${c.status ? `. ${esc(c.status)}` : ""}</p>
+      </div></li>`).join(""));
   put("working", [...new Set(working.map((w) => w.bucket))].map((b) => `<h3 style="margin-top:1rem">${esc(b)}</h3><ul class="rows">${working.filter((w) => w.bucket === b).map((w) => `<li style="grid-template-columns:1fr"><div><strong>${esc(w.title)}</strong><br><span class="d">${me(w.authors)} ${[w.venue, w.type, w.status].filter(Boolean).map(esc).join(". ")}</span></div></li>`).join("")}</ul>`).join(""));
 
   /* Projects. These two are shown under Learning games, so this list leaves them out. */
