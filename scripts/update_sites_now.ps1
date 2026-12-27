@@ -17,7 +17,8 @@
           requests scraper). cv_autopush (Step 3) commits the refreshed file.
   Step 3  CV  (Educatian/cv): reuse the canonical cv_autopush.ps1 pipeline
           (Word-lock guard -> regenerate site-data from docx -> sanity check
-           -> commit [incl. refreshed analytics + abstracts] -> merge -s ours -> push).
+           -> commit [incl. refreshed analytics + abstracts] -> push; syncs with
+           origin/main first and stops on a conflict).
   Step 4  Lab (Educatian/adie): refresh the bundled fallback cv-site-data.{json,js}
           from CV's freshly generated json -> commit -> push. The live lab page
           already auto-syncs from CV's live data on load; this keeps the repo and
@@ -57,8 +58,15 @@ Write-Host "  $docx" -ForegroundColor DarkGray
 if (-not (Test-Path -LiteralPath $docx)) {
   Stop-Update "Canonical CV not found: $docx"
 }
+# Word can leave its `~$...` marker behind after Word exits or crashes. Treat
+# that marker as active only while WINWORD is actually running; the exclusive
+# file probe below remains the final authority if Word is mid-save.
+$wordRunning = @(Get-Process -Name WINWORD -ErrorAction SilentlyContinue).Count -gt 0
 if (Test-Path -LiteralPath $lockMarker) {
-  Stop-Update "The CV is open in Microsoft Word. Save and close Word, then run this updater again."
+  if ($wordRunning) {
+    Stop-Update "The CV is open in Microsoft Word. Save and close Word, then run this updater again."
+  }
+  Write-Host "  Ignoring stale Word lock marker; WINWORD is not running." -ForegroundColor Yellow
 }
 $docxProbe = $null
 try {

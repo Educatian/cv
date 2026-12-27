@@ -12,9 +12,10 @@ from docx import Document
 
 
 ROOT = Path(__file__).resolve().parents[1]
-# The CV source is auto-discovered: the parser scans the repo root for the
-# newest CV_<date>_MOON.docx and parses that. Drop a newer dated file in the
-# root and it becomes canonical automatically; no path edits needed.
+# The canonical CV is fixed for the website pipeline. Dated alternatives can
+# still be supplied deliberately with --cv.
+# The default CV source is fixed to the canonical website CV. An alternative
+# may be supplied deliberately with --cv.
 CV_GLOB = "CV_*_MOON.docx"
 CV_DATE_RE = re.compile(r"CV_(\d{4,8})_MOON\.docx$", re.I)
 DEFAULT_CV_PATH = ROOT / "CV_202605_MOON.docx"
@@ -1394,7 +1395,7 @@ def choose_cv_path(explicit_path: Optional[Path]) -> Path:
     if explicit_path:
         return explicit_path.resolve()
 
-    return find_latest_cv() or DEFAULT_CV_PATH
+    return DEFAULT_CV_PATH
 
 
 def build_site_data(cv_path: Path) -> Dict[str, object]:

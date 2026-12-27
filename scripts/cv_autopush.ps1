@@ -1,5 +1,7 @@
 param(
-  [string]$Root = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
+  [string]$Root = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path,
+  # Do everything except the final push (the commit stays local).
+  [switch]$NoPush
 )
 
 $ErrorActionPreference = "Continue"
@@ -19,10 +21,16 @@ L "[autopush] start"
 $docx = Join-Path $Root "CV_202605_MOON.docx"
 $lockMarker = Join-Path $Root "~`$_202605_MOON.docx"
 
-# Word's exclusive-edit marker — skip when user is actively editing.
+# Word can leave its `~$...` marker behind after Word exits or crashes. Treat
+# that marker as active only while WINWORD is actually running; the exclusive
+# file probe below remains the final authority if Word is mid-save.
+$wordRunning = @(Get-Process -Name WINWORD -ErrorAction SilentlyContinue).Count -gt 0
 if (Test-Path -LiteralPath $lockMarker) {
-  L "[autopush] Word lock marker present; skip"
-  return
+  if ($wordRunning) {
+    L "[autopush] Word lock marker present while WINWORD is running; skip"
+    return
+  }
+  L "[autopush] ignoring stale Word lock marker; WINWORD is not running"
 }
 
 # Probe file handle — Word may be mid-write right now.
@@ -34,7 +42,72 @@ try {
   return
 }
 
+# --- Bring local main up to origin/main BEFORE generating anything. --------
+# Remote work (merged PRs, the Actions regeneration commit) must never be
+# discarded. Fast-forward when possible, rebase unpushed local commits
+# otherwise, and stop without pushing if the two sides conflict.
+$branch = & git rev-parse --abbrev-ref HEAD
+if ($branch -ne 'main') {
+  L "[autopush] on branch '$branch', not main; stop"
+  return
+}
+
 & git fetch origin 2>&1 | Out-Null
+if ($LASTEXITCODE -ne 0) {
+  L "[autopush] fetch failed; stop without pushing"
+  return
+}
+
+# Leftovers from an earlier generator run (e.g. the biweekly refresh) would
+# block the sync. They are rebuilt below, so reset them: the data files always,
+# a page only when its data version stamp is the sole difference.
+& git checkout HEAD -- assets/site-data.generated.json assets/site-data.js 2>&1 | Out-Null
+foreach ($page in @('index.html', 'publication.html')) {
+  $edits = @(& git diff -U0 HEAD -- $page | Where-Object {
+    $_ -match '^[+-]' -and $_ -notmatch '^(\+\+\+|---) ' -and $_ -notmatch 'src="assets/site-data\.js'
+  })
+  if ($edits.Count -eq 0) { & git checkout HEAD -- $page 2>&1 | Out-Null }
+}
+
+$behind = (& git rev-list "HEAD..origin/main" --count) -as [int]
+$ahead = (& git rev-list "origin/main..HEAD" --count) -as [int]
+if ($behind -gt 0 -and $ahead -eq 0) {
+  # Uncommitted edits (e.g. the docx) are kept. Git refuses, changing nothing,
+  # if the remote also changed one of those files.
+  L "[autopush] $behind commit(s) behind origin/main; fast-forwarding"
+  & git merge --ff-only origin/main 2>&1 | ForEach-Object { L "[sync] $_" }
+  if ($LASTEXITCODE -ne 0) {
+    L "[autopush] CONFLICT: local edits overlap remote changes; stop without pushing"
+    return
+  }
+} elseif ($behind -gt 0) {
+  # Rebase needs a clean tree. Autostash is safe only when the uncommitted
+  # files are untouched by every commit on either side.
+  $base = & git merge-base HEAD origin/main
+  $moved = @(& git diff --name-only $base origin/main) + @(& git diff --name-only $base HEAD)
+  $overlap = @(& git diff --name-only HEAD | Where-Object { $moved -contains $_ })
+  if ($overlap.Count -gt 0) {
+    L "[autopush] CONFLICT: uncommitted edits overlap committed changes ($($overlap -join ', ')); stop without pushing"
+    return
+  }
+  L "[autopush] $behind behind, $ahead ahead of origin/main; rebasing"
+  & git rebase --autostash origin/main 2>&1 | ForEach-Object { L "[sync] $_" }
+  if ($LASTEXITCODE -ne 0) {
+    & git rebase --abort 2>&1 | ForEach-Object { L "[sync] $_" }
+    L "[autopush] CONFLICT: rebase onto origin/main failed and was undone; stop without pushing"
+    return
+  }
+}
+
+# The generator also stamps a data version into these pages. Commit that stamp
+# with the data, but never sweep up someone's unfinished page edits.
+$generated = @('assets/site-data.generated.json', 'assets/site-data.js')
+$dirtyPages = @(& git diff --name-only HEAD -- index.html publication.html)
+if ($dirtyPages.Count -eq 0) {
+  $generated += @('index.html', 'publication.html')
+} else {
+  L "[autopush] uncommitted page edits left alone: $($dirtyPages -join ', ')"
+}
 
 # --- Always regenerate site-data and sanity-check parser output. ----------
 # Rationale: docx mtime can lag actual edits (Word buffers saves) and the
@@ -45,7 +118,7 @@ try {
 L "[autopush] regenerating site-data"
 # Use the `py` launcher (-> Python311 with python-docx), not bare `python`:
 # the hermes-agent venv now shadows `python` on PATH and lacks python-docx.
-& py scripts/generate_site_data.py 2>&1 | ForEach-Object { L "[gen] $_" }
+& py scripts/generate_site_data.py --cv "$docx" 2>&1 | ForEach-Object { L "[gen] $_" }
 if ($LASTEXITCODE -ne 0) {
   L "[autopush] generate_site_data.py FAILED; abort"
   return
@@ -59,7 +132,7 @@ import json, re, sys
 from pathlib import Path
 from docx import Document
 
-doc = Document('CV_202605_MOON.docx')
+doc = Document(r'''$docx''')
 paras = [p.text for p in doc.paragraphs if p.text.strip()]
 
 def find_header_count(prefix):
@@ -90,7 +163,7 @@ L "[sanity] $sanity"
 if ($LASTEXITCODE -ne 0) {
   L "[autopush] SANITY CHECK FAILED -- parsed count != docx (n=N); not pushing"
   # Revert generated files so next run starts clean
-  & git checkout -- assets/site-data.generated.json assets/site-data.js 2>&1 | Out-Null
+  & git checkout -- $generated 2>&1 | Out-Null
   return
 }
 
@@ -100,7 +173,7 @@ if ($LASTEXITCODE -ne 0) {
 # publication abstracts were refreshed (Step 2 of update_sites_now / biweekly).
 # The analytics/abstract files only change when their refresh ran, so unattended
 # biweekly cycles stage nothing extra here.
-& git add CV_202605_MOON.docx assets/site-data.generated.json assets/site-data.js assets/research-analytics.json assets/research-analytics-scholar.json assets/publication-abstracts.json assets/publication-abstract-overrides.json 2>&1 | Out-Null
+& git add CV_202605_MOON.docx $generated assets/research-analytics.json assets/research-analytics-scholar.json assets/publication-abstracts.json assets/publication-abstract-overrides.json 2>&1 | Out-Null
 
 $staged = & git diff --cached --name-only
 if (-not $staged) {
@@ -117,20 +190,6 @@ if (-not $staged) {
   }
 }
 
-# --- Reconcile with remote without touching docx in working tree. ---------
-# `merge -s ours` records origin/main as a parent but keeps OUR content
-# verbatim (remote auto-regen commits are stale by construction).
-$behind = (& git rev-list "HEAD..origin/main" --count) -as [int]
-if ($behind -gt 0) {
-  L "[autopush] $behind commit(s) behind origin/main; merging with -s ours"
-  & git merge -s ours origin/main --no-edit 2>&1 | ForEach-Object { L "[merge] $_" }
-  if ($LASTEXITCODE -ne 0) {
-    L "[autopush] merge failed; aborting"
-    & git merge --abort 2>&1 | Out-Null
-    return
-  }
-}
-
 # --- Push if ahead. -------------------------------------------------------
 $ahead = (& git rev-list "origin/main..HEAD" --count) -as [int]
 if ($ahead -le 0) {
@@ -138,7 +197,14 @@ if ($ahead -le 0) {
   return
 }
 
-& git push 2>&1 | ForEach-Object { L "[push] $_" }
+if ($NoPush) {
+  L "[autopush] -NoPush: $ahead commit(s) ready, not pushed"
+  return
+}
+
+# A plain push: if origin/main moved since the fetch above, it is rejected and
+# the next cycle syncs first.
+& git push origin main 2>&1 | ForEach-Object { L "[push] $_" }
 if ($LASTEXITCODE -ne 0) {
   L "[autopush] push failed (will retry next cycle)"
   return

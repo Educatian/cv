@@ -10,7 +10,8 @@ from typing import Optional
 
 
 ROOT = Path(__file__).resolve().parents[1]
-# CV source is auto-discovered: newest CV_<date>_MOON.docx in the repo root.
+# The website pipeline defaults to the fixed canonical CV. A dated alternative
+# can still be supplied deliberately with --cv.
 CV_GLOB = "CV_*_MOON.docx"
 CV_DATE_RE = re.compile(r"CV_(\d{4,8})_MOON\.docx$", re.I)
 DEFAULT_CV_PATH = ROOT / "CV_202605_MOON.docx"
@@ -39,19 +40,16 @@ def resolve_source_cv(explicit_path: Path | None) -> Path:
     if explicit_path:
         return explicit_path.resolve()
 
-    latest = find_latest_cv()
-    if latest:
-        return latest
-    raise FileNotFoundError(
-        "No CV file (CV_<date>_MOON.docx) was found in the repo root. Provide one with --cv."
-    )
+    if DEFAULT_CV_PATH.exists():
+        return DEFAULT_CV_PATH
+    raise FileNotFoundError(f"Canonical CV not found: {DEFAULT_CV_PATH}. Provide one with --cv.")
 
 
 def sync_canonical_cv(source_path: Path) -> Path:
     """Ensure the source CV lives in the repo root and return that path.
 
     A CV supplied from outside the repo (via --cv) is copied in under its own
-    name so it joins the dated set the parser scans; an in-root CV is used as-is.
+    name; an in-root CV is used as-is.
     """
     source_path = source_path.resolve()
     if source_path.parent == ROOT:
