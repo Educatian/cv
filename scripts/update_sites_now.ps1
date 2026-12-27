@@ -19,8 +19,10 @@
           (Word-lock guard -> regenerate site-data from docx -> sanity check
            -> commit [incl. refreshed analytics + abstracts] -> push; syncs with
            origin/main first and stops on a conflict).
-  Step 4  Lab (Educatian/adie): refresh the bundled fallback cv-site-data.{json,js}
-          from CV's freshly generated json -> commit -> push. The live lab page
+  Step 4  Lab (Educatian/adie): sync with origin/main first (fast-forward or
+          rebase; stops without pushing on a conflict), then refresh the bundled
+          fallback cv-site-data.{json,js} from CV's freshly generated json
+          -> commit -> push. The live lab page
           already auto-syncs from CV's live data on load; this keeps the repo and
           the offline/file:// fallback current too.
 
@@ -191,6 +193,52 @@ if (-not (Test-Path -LiteralPath $genJson)) {
 } elseif (-not (Test-Path -LiteralPath $adieRoot)) {
   Stop-Update "Lab repository not found: $adieRoot"
 } else {
+  # Bring the Lab clone up to origin/main BEFORE writing anything, the same way
+  # cv_autopush.ps1 does. Newer Lab work on GitHub must never be discarded:
+  # fast-forward when possible, rebase unpushed local commits otherwise, and
+  # stop without pushing if the two sides conflict.
+  $labData = @('assets/data/cv-site-data.json', 'assets/data/cv-site-data.js')
+  Set-Location -LiteralPath $adieRoot
+  $branch = & git rev-parse --abbrev-ref HEAD
+  if ($branch -ne 'main') {
+    Stop-Update "The Lab repository is on '$branch', not main. Nothing was pushed. Switch $adieRoot to main, then run the updater again."
+  }
+  & git fetch origin 2>&1 | ForEach-Object { Write-Host "    $_" -ForegroundColor Gray }
+  if ($LASTEXITCODE -ne 0) {
+    Stop-Update "Could not fetch the Lab repository. Check the network or GitHub credentials, then run the updater again."
+  }
+
+  # Leftovers from an interrupted run would block the sync. Both files are
+  # rebuilt below, so reset them.
+  & git checkout HEAD -- $labData 2>&1 | Out-Null
+
+  $behind = (& git rev-list "HEAD..origin/main" --count) -as [int]
+  $ahead = (& git rev-list "origin/main..HEAD" --count) -as [int]
+  if ($behind -gt 0 -and $ahead -eq 0) {
+    # Uncommitted edits are kept. Git refuses, changing nothing, if the remote
+    # also changed one of those files.
+    Write-Host "  Lab clone is $behind commit(s) behind GitHub; fast-forwarding." -ForegroundColor DarkGray
+    & git merge --ff-only origin/main 2>&1 | ForEach-Object { Write-Host "    $_" -ForegroundColor Gray }
+    if ($LASTEXITCODE -ne 0) {
+      Stop-Update "Lab CONFLICT: uncommitted edits in $adieRoot overlap newer changes on GitHub. Nothing was changed or pushed. Commit or undo those edits, then run the updater again."
+    }
+  } elseif ($behind -gt 0) {
+    # Rebase needs a clean tree. Autostash is safe only when the uncommitted
+    # files are untouched by every commit on either side.
+    $base = & git merge-base HEAD origin/main
+    $moved = @(& git diff --name-only $base origin/main) + @(& git diff --name-only $base HEAD)
+    $overlap = @(& git diff --name-only HEAD | Where-Object { $moved -contains $_ })
+    if ($overlap.Count -gt 0) {
+      Stop-Update "Lab CONFLICT: uncommitted edits in $adieRoot overlap committed changes ($($overlap -join ', ')). Nothing was changed or pushed. Commit or undo those edits, then run the updater again."
+    }
+    Write-Host "  Lab clone is $behind behind and $ahead ahead of GitHub; rebasing." -ForegroundColor DarkGray
+    & git rebase --autostash origin/main 2>&1 | ForEach-Object { Write-Host "    $_" -ForegroundColor Gray }
+    if ($LASTEXITCODE -ne 0) {
+      & git rebase --abort 2>&1 | ForEach-Object { Write-Host "    $_" -ForegroundColor Gray }
+      Stop-Update "Lab CONFLICT: unpushed commits in $adieRoot conflict with newer changes on GitHub. The rebase was undone and nothing was pushed. Run 'git rebase origin/main' there, resolve the conflict, then run the updater again."
+    }
+  }
+
   $json   = [IO.File]::ReadAllText($genJson, [Text.Encoding]::UTF8)
   $dstJson = Join-Path $adieRoot 'assets\data\cv-site-data.json'
   $dstJs   = Join-Path $adieRoot 'assets\data\cv-site-data.js'
@@ -200,35 +248,30 @@ if (-not (Test-Path -LiteralPath $genJson)) {
   $js = "window.__cvSiteData = " + $json + "`r`n;`r`n"
   [IO.File]::WriteAllText($dstJs, $js, (New-Object Text.UTF8Encoding($true)))
 
-  Set-Location -LiteralPath $adieRoot
-  & git fetch origin 2>&1 | ForEach-Object { Write-Host "    $_" -ForegroundColor Gray }
-  if ($LASTEXITCODE -ne 0) {
-    Stop-Update "Could not fetch the Lab repository. Check the network or GitHub credentials, then run the updater again."
-  }
-  & git add assets/data/cv-site-data.json assets/data/cv-site-data.js 2>&1 | Out-Null
+  & git add $labData 2>&1 | Out-Null
   if ($LASTEXITCODE -ne 0) {
     Stop-Update "Could not stage the refreshed Lab fallback data."
   }
-  $staged = & git diff --cached --name-only
+  $staged = & git diff --cached --name-only -- $labData
   if (-not $staged) {
-    Write-Host "  Lab fallback already current; nothing to push." -ForegroundColor Green
+    Write-Host "  Lab fallback already current; nothing to commit." -ForegroundColor Green
   } else {
     $ts = Get-Date -Format 'yyyy-MM-dd HH:mm'
-    & git commit -m "Refresh bundled CV data fallback ($ts)" 2>&1 | ForEach-Object { Write-Host "    $_" -ForegroundColor Gray }
+    & git commit -m "Refresh bundled CV data fallback ($ts)" -- $labData 2>&1 | ForEach-Object { Write-Host "    $_" -ForegroundColor Gray }
     if ($LASTEXITCODE -ne 0) {
       Stop-Update "Could not commit the refreshed Lab fallback data."
     }
-    $behind = (& git rev-list "HEAD..origin/main" --count) -as [int]
-    if ($behind -gt 0) {
-      & git merge -s ours origin/main --no-edit 2>&1 | ForEach-Object { Write-Host "    $_" -ForegroundColor Gray }
-      if ($LASTEXITCODE -ne 0) {
-        & git merge --abort 2>&1 | Out-Null
-        Stop-Update "Could not reconcile the Lab repository with origin/main."
-      }
-    }
-    & git push 2>&1 | ForEach-Object { Write-Host "    $_" -ForegroundColor Gray }
-    if ($LASTEXITCODE -eq 0) { Write-Host "  Lab repo pushed." -ForegroundColor Green }
-    else { Stop-Update "Lab push failed. Check the network or GitHub credentials, then run the updater again." }
+  }
+
+  # A plain push: if origin/main moved since the fetch above, GitHub rejects it
+  # and the next run syncs first.
+  $ahead = (& git rev-list "origin/main..HEAD" --count) -as [int]
+  if ($ahead -gt 0) {
+    & git push origin main 2>&1 | ForEach-Object { Write-Host "    $_" -ForegroundColor Gray }
+    if ($LASTEXITCODE -eq 0) { Write-Host "  Lab repo pushed ($ahead commit(s))." -ForegroundColor Green }
+    else { Stop-Update "Lab push failed; the commit is kept locally. Check the network or GitHub credentials, then run the updater again." }
+  } else {
+    Write-Host "  Nothing to push to the Lab repo." -ForegroundColor Green
   }
 }
 
