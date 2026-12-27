@@ -677,13 +677,13 @@ def parse_grants(paragraphs: Sequence[str]) -> Dict[str, object]:
         # Commas inside project names are part of the title. Split only at
         # the start of a funding amount or an identifiable sponsor/program.
         boundary = re.search(
-            r"[,\.]\s+(?=(?:Total (?:award|requested|budget|Fellowship)|Sub-award|Requested amount|proposed total amount|\$|€|Institute of|National (?:Research Foundation|Science Foundation|Institutes)|Office for|COE RisingTide|Alabama Commission|Instructional Tide|The University of|OSP CREATE|College of Education|The Collaborative Arts|Charles Koch|Sony Research|Game in Lab|Spencer Foundation|Russell Sage|RAAIS Foundation|Sentient Foundation|AERA-NSF))",
+            r"[,\.]\s+(?=(?:Total (?:award|requested|budget|Fellowship)|Sub-award|Requested amount|proposed total amount|\$|€|Institute of|National (?:Research Foundation|Science Foundation|Institutes)|Office for|COE RisingTide|Alabama Commission|Instructional Tide|The University of|OSP CREATE|College of Education|The Collaborative Arts|Charles Koch|Sony Research|Amazon Research|Game in Lab|Spencer Foundation|Russell Sage|RAAIS Foundation|Sentient Foundation|AERA-NSF))",
             after_dates, re.I,
         )
         title = clean_text(after_dates[:boundary.start()].strip(" .,;")) if boundary else clean_text(after_dates)
         sponsor = clean_text(after_dates[boundary.end():].strip(" .,;")) if boundary else ""
-        title = re.sub(r"\.?\s*PENDING\.?$", "", title, flags=re.I).rstrip(" .,")
-        sponsor = re.sub(r"[,\.]?\s*PENDING\.?$", "", sponsor, flags=re.I).rstrip(" .,")
+        title = re.sub(r"\.?\s*(?:PENDING|SUBMITTED)\.?$", "", title, flags=re.I).rstrip(" .,")
+        sponsor = re.sub(r"[,\.]?\s*(?:PENDING|SUBMITTED)\.?$", "", sponsor, flags=re.I).rstrip(" .,")
 
         meta_parts = []
         if role_match:
