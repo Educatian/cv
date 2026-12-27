@@ -1,5 +1,5 @@
 window.__cvSiteData = {
-  "generatedAt": "2026-12-27T00:10:36.208709+00:00",
+  "generatedAt": "2026-12-27T01:26:57.036349+00:00",
   "sourceCv": "CV_202605_MOON.docx",
   "profile": {
     "name": "Dr. Jewoong Moon",
@@ -20,7 +20,7 @@ window.__cvSiteData = {
     "homepage": "https://educatian.github.io/cv",
     "researchgate": "https://www.researchgate.net/profile/Jewoong-Moon",
     "labWebsite": "https://educatian.github.io/adie",
-    "cvDownloadPath": "CV_202605_MOON.docx?v=67f606195d00",
+    "cvDownloadPath": "CV_202605_MOON.docx?v=460e727b7ac4",
     "cvDownloadFilename": "CV_20261111_MOON.docx"
   },
   "contact": {
@@ -287,7 +287,7 @@ window.__cvSiteData = {
       "title": "A systematic review of learning analytics for feedback support in K–12 settings",
       "authors": "Lim, J., Kim, C., & Moon, J.",
       "venue": "Educational Research Review",
-      "link": "",
+      "link": "https://doi.org/10.1016/j.edurev.2026.100889",
       "tags": [
         "Analytics",
         "STEM",
@@ -1139,8 +1139,8 @@ window.__cvSiteData = {
     {
       "year": "2026",
       "category": "International",
-      "citation": "Lim, J., Kim, C., & Moon, J. (In press, 2026). A systematic review of learning analytics for feedback support in K–12 settings. Educational Research Review. [SSCI, Scopus; IF 2025 = 10.3, IF5 = 16.7]",
-      "link": ""
+      "citation": "Lim, J., Kim, C., & Moon, J. (In press, 2026). A systematic review of learning analytics for feedback support in K–12 settings. Educational Research Review, 100889. https://doi.org/10.1016/j.edurev.2026.100889 [SSCI, Scopus; IF 2025 = 10.3, IF5 = 16.7]",
+      "link": "https://doi.org/10.1016/j.edurev.2026.100889"
     },
     {
       "year": "2026",
