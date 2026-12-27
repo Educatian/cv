@@ -1,5 +1,5 @@
 window.__cvSiteData = {
-  "generatedAt": "2026-12-27T01:28:37.887358+00:00",
+  "generatedAt": "2026-12-27T01:43:27.245287+00:00",
   "sourceCv": "CV_202605_MOON.docx",
   "profile": {
     "name": "Dr. Jewoong Moon",
@@ -161,7 +161,7 @@ window.__cvSiteData = {
     {
       "date": "2026-12-23",
       "type": "Accepted",
-      "text": "A systematic review of learning analytics for feedback support in K–12 settings, with Jieun Lim and Chaeyeon Kim, accepted by Educational Research Review; now in production."
+      "text": "A systematic review of learning analytics for feedback support in K–12 settings, with Jieun Lim and Chaeyeon Kim, accepted by Educational Research Review; in press, with the journal pre-proof online. DOI: https://doi.org/10.1016/j.edurev.2026.100889"
     },
     {
       "date": "2026-11-02",
