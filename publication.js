@@ -3,11 +3,13 @@
   "use strict";
   const { pubs, esc, me, coverImg, apa, $ } = window.__cv;
   const root = $("#publication");
-  const p = pubs.find((x) => x.id === new URLSearchParams(location.search).get("id"));
+  const id = new URLSearchParams(location.search).get("id") || "";
+  const p = pubs.find((x) => x.id === id) || pubs.find((x) => x.alias === id.replace(/^\d{4}-/, ""));
   if (!p) {
     root.innerHTML = '<h1>Publication not found</h1><p>This address does not match a record in the current CV. The record may have moved after its DOI was assigned.</p><p><a class="btn" href="index.html#publications">See all publications</a></p>';
     return;
   }
+  if (p.id !== id) history.replaceState(null, "", `?id=${encodeURIComponent(p.id)}${location.hash}`); // old title-based address
   document.title = `${p.title} | Dr. Jewoong Moon`;
   const waiting = /in press|accepted|revision|resubmit/i.test(p.status || "");
   const none = waiting ? "The abstract will be added after the article is published and indexed." : "No abstract is stored for this record.";

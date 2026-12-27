@@ -13,11 +13,12 @@
   const num = (v) => Number(v).toLocaleString("en-US");
   const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch { /* private mode */ } } };
 
-  /* Publications: the same ids as before, so old detail links keep working. */
+  /* Publications: the same ids as before, so old detail links keep working.
+     alias is the title-based id without its year. It finds a paper whose id changed when its DOI was added. */
   const unregistered = new Set(["10.7468/mathedu.2024.63.2.1"]); // TODO: doi.org does not know this DOI (2026-12-25). Shown as text until it resolves.
   const pubs = (data.publications || []).map((p) => {
     const doi = doiOf(url(p.link));
-    return { ...p, link: url(p.link), doi, dead: unregistered.has(doi), id: slug(doi || `${p.year}-${p.title}-${p.venue}`) };
+    return { ...p, link: url(p.link), doi, dead: unregistered.has(doi), id: slug(doi || `${p.year}-${p.title}-${p.venue}`), alias: slug(`${p.title}-${p.venue}`) };
   });
   const journalKey = (venue) => String(venue).toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]/g, "");
   const cover = (venue) => window.__journalCovers?.[journalKey(venue)];
@@ -145,7 +146,7 @@
   }
   function news() {
     const list = data.news || [];
-    put("news", (open.news ? list : list.slice(0, 5)).map((n) => row(esc(month(n.date)), `<span style="font-weight:400">${esc(n.text)}</span>`, esc(n.type))).join(""));
+    put("news", (open.news ? list : list.slice(0, 5)).map((n) => row(esc(month(n.date)), `<span style="font-weight:400">${esc(n.text).replace(/https:\/\/doi\.org\/[^\s<]*[^\s<.,;)]/g, '<a href="$&">$&</a>')}</span>`, esc(n.type))).join(""));
     more("news", list.length, 5, "updates");
   }
   function publications() {
