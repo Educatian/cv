@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "news": [
     {
       "date": "2026-12-23",
@@ -10,6 +10,11 @@
       "date": "2026-12-14",
       "type": "Accepted",
       "text": "RemixEd: Intentional teaching with AI-assisted interactive learning design accepted as a virtual presentation at the 2027 On-Site and Online Learning Innovation Summit (OLIS), March 4, 2027."
+    },
+    {
+      "date": "2026-12-09",
+      "type": "Published",
+      "text": "GAIDE: A guiding framework for K-12 teachers in creating AI-powered learning technologies through vibe coding, with Yukyeong Song, Seoyeon Choi, Jinhee Kim, Yeongje Kim and Lauren Weisberg, published online by the Journal of Research on Technology in Education. DOI: https://doi.org/10.1080/15391523.2026.2754727"
     },
     {
       "date": "2026-12-06",
@@ -30,11 +35,6 @@
       "date": "2026-10-27",
       "type": "Revised submission",
       "text": "Revised manuscript submitted to the Journal of Educational Computing Research: Interpreting game-based programming logs across levels of analysis."
-    },
-    {
-      "date": "2026-10-22",
-      "type": "Accepted",
-      "text": "GAIDE: A guiding framework for K-12 teachers in creating AI-powered learning technologies through vibe coding accepted by the Journal of Research on Technology in Education; now in production."
     },
     {
       "date": "2026-10-21",

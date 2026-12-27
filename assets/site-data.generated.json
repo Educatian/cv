@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T04:44:01.858252+00:00",
+  "generatedAt": "2026-12-27T09:04:13.472622+00:00",
   "sourceCv": "CV_202605_MOON.docx",
   "profile": {
     "name": "Dr. Jewoong Moon",
@@ -20,7 +20,7 @@
     "homepage": "https://educatian.github.io/cv",
     "researchgate": "https://www.researchgate.net/profile/Jewoong-Moon",
     "labWebsite": "https://educatian.github.io/adie",
-    "cvDownloadPath": "CV_202605_MOON.docx?v=8f5ba837454f",
+    "cvDownloadPath": "CV_202605_MOON.docx?v=cf4e5fcafc3b",
     "cvDownloadFilename": "CV_20261111_MOON.docx"
   },
   "contact": {
@@ -169,6 +169,11 @@
       "text": "RemixEd: Intentional teaching with AI-assisted interactive learning design accepted as a virtual presentation at the 2027 On-Site and Online Learning Innovation Summit (OLIS), March 4, 2027."
     },
     {
+      "date": "2026-12-09",
+      "type": "Published",
+      "text": "GAIDE: A guiding framework for K-12 teachers in creating AI-powered learning technologies through vibe coding, with Yukyeong Song, Seoyeon Choi, Jinhee Kim, Yeongje Kim and Lauren Weisberg, published online by the Journal of Research on Technology in Education. DOI: https://doi.org/10.1080/15391523.2026.2754727"
+    },
+    {
       "date": "2026-12-06",
       "type": "Submission",
       "text": "Submitted to the Journal of Learning Analytics with Joy Y. Lee: When do demanding probes pay off? Turn-level analysis of a generative AI tutor across ADHD symptom levels."
@@ -187,11 +192,6 @@
       "date": "2026-10-27",
       "type": "Revised submission",
       "text": "Revised manuscript submitted to the Journal of Educational Computing Research: Interpreting game-based programming logs across levels of analysis."
-    },
-    {
-      "date": "2026-10-22",
-      "type": "Accepted",
-      "text": "GAIDE: A guiding framework for K-12 teachers in creating AI-powered learning technologies through vibe coding accepted by the Journal of Research on Technology in Education; now in production."
     },
     {
       "date": "2026-10-21",
@@ -312,14 +312,14 @@
     {
       "year": "2026",
       "title": "GAIDE: A guiding framework for K-12 teachers in creating AI-powered learning technologies through vibe coding",
-      "authors": "Song, Y., Choi, S., Kim, J., Kim, Y., Weisberg, L. R., & Moon, J.",
+      "authors": "Song, Y., Choi, S., Kim, J., Kim, Y., Weisberg, L., & Moon, J.",
       "venue": "Journal of Research on Technology in Education",
-      "link": "",
+      "link": "https://doi.org/10.1080/15391523.2026.2754727",
       "tags": [
         "Teacher Ed"
       ],
       "note": "",
-      "status": "In press"
+      "status": ""
     },
     {
       "year": "2026",
@@ -1151,8 +1151,8 @@
     {
       "year": "2026",
       "category": "International",
-      "citation": "Song, Y., Choi, S., Kim, J., Kim, Y., Weisberg, L. R., & Moon, J. (In press, 2026). GAIDE: A guiding framework for K-12 teachers in creating AI-powered learning technologies through vibe coding. Journal of Research on Technology in Education. [SSCI, Scopus; IF 2025 = 3.5, IF5 = 6.2]",
-      "link": ""
+      "citation": "Song, Y., Choi, S., Kim, J., Kim, Y., Weisberg, L., & Moon, J. (2026). GAIDE: A guiding framework for K-12 teachers in creating AI-powered learning technologies through vibe coding. Journal of Research on Technology in Education. https://doi.org/10.1080/15391523.2026.2754727 [SSCI, Scopus; IF 2025 = 3.5, IF5 = 6.2]",
+      "link": "https://doi.org/10.1080/15391523.2026.2754727"
     },
     {
       "year": "2026",

@@ -1,4 +1,11 @@
 {
+  "10.1080/15391523.2026.2754727": {
+    "title": "GAIDE: A guiding framework for K-12 teachers in creating AI-powered learning technologies through vibe coding",
+    "citation": "Song, Y., Choi, S., Kim, J., Kim, Y., Weisberg, L., & Moon, J. (2026). GAIDE: A guiding framework for K-12 teachers in creating AI-powered learning technologies through vibe coding. Journal of Research on Technology in Education. https://doi.org/10.1080/15391523.2026.2754727 [SSCI, Scopus; IF 2025 = 3.5, IF5 = 6.2]",
+    "abstract": "Large language models generate code from natural language prompts, enabling “vibe coding,” which allows non-programmers to develop computational solutions. Vibe coding for teachers amplifies the value of teachers-as-designers, improving technology integration while fostering AI literacy. However, structured guidance on supporting this process is lacking. We propose GAIDE (A Guiding Framework for AI-Integrated Design for Educators), a framework that supports K-12 teachers in creating AI-powered learning technologies through vibe coding. The initial framework, built on Design Thinking and INTERACT, was validated through a CORDTRA interaction analysis of three teachers and four faculty mentors in an eight-week workshop to derive the final framework. Additionally, the qualitative analysis of pre- and post-interviews found an enhancement of teachers’ AI literacy. Findings highlight the potential of learning-by-creating for professional development.",
+    "source": "publisher",
+    "category": "International"
+  },
   "10.1080/10494820.2026.2730634": {
     "title": "Design affordance diagnostic framework: Screening construct-irrelevant variance in computational thinking assessment",
     "citation": "‡ Moon, J., Aldemir, T., & Byun, G. (2026). Design affordance diagnostic framework: Screening construct-irrelevant variance in computational thinking assessment. Interactive Learning Environments. https://doi.org/10.1080/10494820.2026.2730634 [SSCI-indexed, IF =6.7, IF5 = 7.1]",
