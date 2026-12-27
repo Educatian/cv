@@ -586,14 +586,16 @@ window.__cvProjects = {
       "title": "NRF SEL Simulation Stage",
       "category": "immersive-analytics",
       "language": "JavaScript / Godot",
-      "summary": "WebXR social-emotional-learning simulation stage for co-investigator testing, including facial Action Unit inspection and controlled scenario rehearsal.",
+      "summary": "NRF-funded three-year WebXR social-emotional-learning simulation project for teacher training. As overseas co-PI, Moon leads the AI/Web-VR prototype, U.S. data collection, and multimodal learning-analytics pipeline, including facial Action Unit inspection and controlled scenario rehearsal.",
       "tags": [
         "WebXR",
         "SEL",
-        "facial action units"
+        "facial action units",
+        "NRF funded",
+        "overseas co-PI"
       ],
       "repo": "https://github.com/Educatian/nrf-sel-stage",
-      "live": "https://educatian.github.io/nrf-sel-stage/",
+      "live": "https://nrf-sel-sim.pages.dev",
       "thumb": "assets/project-images/nrf-sel-stage-thumbnail-20260908.png",
       "imageAlt": "NRF SEL Stage running in Godot, showing the affect avatar and facial action controls.",
       "thumbnailCaption": "Local prototype · avatar test scene"

@@ -57,8 +57,15 @@ Write-Host "  $docx" -ForegroundColor DarkGray
 if (-not (Test-Path -LiteralPath $docx)) {
   Stop-Update "Canonical CV not found: $docx"
 }
+# Word can leave its `~$...` marker behind after Word exits or crashes. Treat
+# that marker as active only while WINWORD is actually running; the exclusive
+# file probe below remains the final authority if Word is mid-save.
+$wordRunning = @(Get-Process -Name WINWORD -ErrorAction SilentlyContinue).Count -gt 0
 if (Test-Path -LiteralPath $lockMarker) {
-  Stop-Update "The CV is open in Microsoft Word. Save and close Word, then run this updater again."
+  if ($wordRunning) {
+    Stop-Update "The CV is open in Microsoft Word. Save and close Word, then run this updater again."
+  }
+  Write-Host "  Ignoring stale Word lock marker; WINWORD is not running." -ForegroundColor Yellow
 }
 $docxProbe = $null
 try {

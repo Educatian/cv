@@ -19,10 +19,16 @@ L "[autopush] start"
 $docx = Join-Path $Root "CV_202605_MOON.docx"
 $lockMarker = Join-Path $Root "~`$_202605_MOON.docx"
 
-# Word's exclusive-edit marker — skip when user is actively editing.
+# Word can leave its `~$...` marker behind after Word exits or crashes. Treat
+# that marker as active only while WINWORD is actually running; the exclusive
+# file probe below remains the final authority if Word is mid-save.
+$wordRunning = @(Get-Process -Name WINWORD -ErrorAction SilentlyContinue).Count -gt 0
 if (Test-Path -LiteralPath $lockMarker) {
-  L "[autopush] Word lock marker present; skip"
-  return
+  if ($wordRunning) {
+    L "[autopush] Word lock marker present while WINWORD is running; skip"
+    return
+  }
+  L "[autopush] ignoring stale Word lock marker; WINWORD is not running"
 }
 
 # Probe file handle — Word may be mid-write right now.
@@ -45,7 +51,7 @@ try {
 L "[autopush] regenerating site-data"
 # Use the `py` launcher (-> Python311 with python-docx), not bare `python`:
 # the hermes-agent venv now shadows `python` on PATH and lacks python-docx.
-& py scripts/generate_site_data.py 2>&1 | ForEach-Object { L "[gen] $_" }
+& py scripts/generate_site_data.py --cv "$docx" 2>&1 | ForEach-Object { L "[gen] $_" }
 if ($LASTEXITCODE -ne 0) {
   L "[autopush] generate_site_data.py FAILED; abort"
   return
@@ -59,7 +65,7 @@ import json, re, sys
 from pathlib import Path
 from docx import Document
 
-doc = Document('CV_202605_MOON.docx')
+doc = Document(r'''$docx''')
 paras = [p.text for p in doc.paragraphs if p.text.strip()]
 
 def find_header_count(prefix):
