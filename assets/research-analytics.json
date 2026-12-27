@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T17:00:29.941068+00:00",
+  "generatedAt": "2026-12-27T01:12:58.716378+00:00",
   "source": {
     "provider": "Google Scholar + OpenAlex",
     "authorId": "https://openalex.org/A5079348611",
@@ -12,8 +12,8 @@
     "networkProvider": "OpenAlex",
     "topicProvider": "OpenAlex",
     "openAccessProvider": "OpenAlex",
-    "openalexGeneratedAt": "2026-12-02T17:00:29.941068+00:00",
-    "scholarGeneratedAt": "2026-12-02T17:00:09.319Z"
+    "openalexGeneratedAt": "2026-12-27T01:12:58.716378+00:00",
+    "scholarGeneratedAt": "2026-12-27T01:12:26.663Z"
   },
   "author": {
     "name": "Jewoong Moon",
@@ -30,40 +30,40 @@
   "scholar": {
     "available": true,
     "profileUrl": "https://scholar.google.com/citations?user=b-epW38AAAAJ&hl=en&oi=ao",
-    "worksCount": 113,
+    "worksCount": 115,
     "summary": {
-      "totalCitations": 3733,
-      "sinceYearCitations": 3659,
-      "hIndex": 28,
-      "sinceYearHIndex": 28,
+      "totalCitations": 3919,
+      "sinceYearCitations": 3842,
+      "hIndex": 29,
+      "sinceYearHIndex": 29,
       "i10Index": 52,
-      "sinceYearI10Index": 51,
+      "sinceYearI10Index": 52,
       "sinceLabel": "Since 2021"
     },
     "publicAccess": {
       "available": 1,
-      "notAvailable": 113
+      "notAvailable": 115
     }
   },
   "summary": {
-    "totalCitations": 3733,
-    "worksCount": 113,
-    "hIndex": 28,
+    "totalCitations": 3919,
+    "worksCount": 115,
+    "hIndex": 29,
     "i10Index": 52,
-    "twoYearMeanCitedness": 21.06,
-    "citationsPerWork": 33.04,
-    "meanCitationsPerWorkYear": 9.6,
-    "recent3YearCitations": 3136,
-    "previous3YearCitations": 460,
-    "recent5YearCitations": 3498,
+    "twoYearMeanCitedness": 20.73,
+    "citationsPerWork": 34.08,
+    "meanCitationsPerWorkYear": 10.07,
+    "recent3YearCitations": 3298,
+    "previous3YearCitations": 462,
+    "recent5YearCitations": 3662,
     "previous5YearCitations": 135,
-    "threeYearGrowthRate": 581.7,
+    "threeYearGrowthRate": 613.9,
     "fiveYearGrowthRate": null,
     "latestCitationYear": 2026,
     "sinceLabel": "Since 2021",
-    "sinceYearCitations": 3659,
-    "sinceYearHIndex": 28,
-    "sinceYearI10Index": 51
+    "sinceYearCitations": 3842,
+    "sinceYearHIndex": 29,
+    "sinceYearI10Index": 52
   },
   "annualCitations": [
     {
@@ -80,49 +80,53 @@
     },
     {
       "year": 2022,
-      "citations": 150,
+      "citations": 151,
       "works": 0,
       "oaWorks": 0
     },
     {
       "year": 2023,
-      "citations": 212,
+      "citations": 213,
       "works": 0,
       "oaWorks": 0
     },
     {
       "year": 2024,
-      "citations": 485,
+      "citations": 488,
       "works": 0,
       "oaWorks": 0
     },
     {
       "year": 2025,
-      "citations": 1136,
+      "citations": 1121,
       "works": 0,
       "oaWorks": 0
     },
     {
       "year": 2026,
-      "citations": 1515,
+      "citations": 1689,
       "works": 0,
       "oaWorks": 0
     }
   ],
   "openAccess": {
-    "totalWorks": 96,
-    "openAccessWorks": 37,
-    "closedWorks": 59,
-    "openAccessRate": 38.5,
+    "totalWorks": 101,
+    "openAccessWorks": 43,
+    "closedWorks": 58,
+    "openAccessRate": 42.6,
     "repositoryFulltextWorks": 13,
     "statusBreakdown": [
       {
         "status": "closed",
-        "count": 59
+        "count": 58
       },
       {
         "status": "diamond",
         "count": 11
+      },
+      {
+        "status": "bronze",
+        "count": 10
       },
       {
         "status": "hybrid",
@@ -135,10 +139,6 @@
       {
         "status": "green",
         "count": 5
-      },
-      {
-        "status": "bronze",
-        "count": 4
       }
     ]
   },
@@ -147,8 +147,8 @@
       "id": "https://openalex.org/W4394710139",
       "title": "Feedback sources in essay writing: Peer-generated or AI-generated feedback",
       "year": 2024,
-      "citations": 530,
-      "citationsPerYear": 176.67,
+      "citations": 566,
+      "citationsPerYear": 188.67,
       "source": "International Journal of Educational Technology in Higher Education",
       "sourceType": "Journal",
       "url": "https://doi.org/10.1186/s41239-024-00455-4",
@@ -164,8 +164,8 @@
       "id": "https://openalex.org/W4388046560",
       "title": "Few-shot is enough: Exploring ChatGPT prompt engineering method for automatic question generation in English education",
       "year": 2023,
-      "citations": 425,
-      "citationsPerYear": 106.25,
+      "citations": 435,
+      "citationsPerYear": 108.75,
       "source": "Education and Information Technologies",
       "sourceType": "Journal",
       "url": "https://doi.org/10.1007/s10639-023-12249-8",
@@ -181,8 +181,8 @@
       "id": "https://openalex.org/W3088459349",
       "title": "Virtual reality–based social skills training for children with autism spectrum disorder",
       "year": 2022,
-      "citations": 277,
-      "citationsPerYear": 55.4,
+      "citations": 279,
+      "citationsPerYear": 55.8,
       "source": "Journal of Special Education Technology",
       "sourceType": "Journal",
       "url": "https://doi.org/10.1177/0162643420945603",
@@ -198,8 +198,8 @@
       "id": "https://openalex.org/W4402118358",
       "title": "Pre-service teachers' dual perspectives on generative AI: Benefits, challenges, and integrating into teaching and learning",
       "year": 2024,
-      "citations": 215,
-      "citationsPerYear": 71.67,
+      "citations": 230,
+      "citationsPerYear": 76.67,
       "source": "Online Learning",
       "sourceType": "Journal",
       "url": "https://doi.org/10.24059/olj.v28i3.4543",
@@ -215,8 +215,8 @@
       "id": "https://openalex.org/W4396835345",
       "title": "Utilizing generative AI for instructional design: Exploring strengths, weaknesses, opportunities, and threats",
       "year": 2024,
-      "citations": 194,
-      "citationsPerYear": 64.67,
+      "citations": 217,
+      "citationsPerYear": 72.33,
       "source": "TechTrends",
       "sourceType": "Journal",
       "url": "https://doi.org/10.1007/s11528-024-00967-w",
@@ -232,8 +232,8 @@
       "id": "https://openalex.org/W4392356798",
       "title": "Effects of artificial intelligence-powered virtual agents on learning outcomes in computer-based simulations: A meta-analysis",
       "year": 2024,
-      "citations": 170,
-      "citationsPerYear": 56.67,
+      "citations": 178,
+      "citationsPerYear": 59.33,
       "source": "Educational Psychology Review",
       "sourceType": "Journal",
       "url": "https://hub.hku.hk/handle/10722/348509",
@@ -249,13 +249,13 @@
       "id": "https://openalex.org/W2801510016",
       "title": "Virtual collaborative gaming as social skills training for high‐functioning autistic children",
       "year": 2018,
-      "citations": 113,
-      "citationsPerYear": 12.56,
+      "citations": 115,
+      "citationsPerYear": 12.78,
       "source": "British Journal of Educational Technology",
       "sourceType": "Journal",
       "url": "https://doi.org/10.1111/bjet.12626",
-      "isOpenAccess": true,
-      "oaStatus": "bronze",
+      "isOpenAccess": false,
+      "oaStatus": "closed",
       "hasFulltext": false,
       "citationSource": "Google Scholar",
       "authors": "F Ke, J Moon",
@@ -266,8 +266,8 @@
       "id": "https://openalex.org/W3020063080",
       "title": "The effects of social and cognitive cues on learning comprehension, eye-gaze pattern, and cognitive load in video instruction",
       "year": 2020,
-      "citations": 107,
-      "citationsPerYear": 15.29,
+      "citations": 108,
+      "citationsPerYear": 15.43,
       "source": "Journal of Computing in Higher Education",
       "sourceType": "Journal",
       "url": "https://doi.org/10.1007/s12528-020-09255-x",
@@ -283,8 +283,8 @@
       "id": "https://openalex.org/W3039151610",
       "title": "Integrating adaptivity in educational games: a combined bibliometric analysis and meta-analysis review: Z. Liu et al.",
       "year": 2020,
-      "citations": 99,
-      "citationsPerYear": 14.14,
+      "citations": 103,
+      "citationsPerYear": 14.71,
       "source": "Educational Technology Research and Development",
       "sourceType": "Journal",
       "url": "https://doi.org/10.1007/s11423-020-09791-4",
@@ -297,21 +297,21 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1440977968826115334"
     },
     {
-      "id": "https://openalex.org/W3013212961",
-      "title": "A conceptual framework for teaching computational thinking in personalized OERs",
-      "year": 2020,
-      "citations": 82,
-      "citationsPerYear": 11.71,
-      "source": "Smart Learning Environments",
-      "sourceType": "Journal",
-      "url": "https://doi.org/10.1186/s40561-019-0108-z",
-      "isOpenAccess": true,
-      "oaStatus": "gold",
+      "id": "scholar-10",
+      "title": "Using multimodal learning analytics as a formative assessment tool: Exploring collaborative dynamics in mathematics teacher education",
+      "year": 2024,
+      "citations": 84,
+      "citationsPerYear": 28.0,
+      "source": "Journal of Computer Assisted Learning",
+      "sourceType": "Other",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&citation_for_view=b-epW38AAAAJ:CHSYGLWDkRkC",
+      "isOpenAccess": false,
+      "oaStatus": "unknown",
       "hasFulltext": false,
       "citationSource": "Google Scholar",
-      "authors": "J Moon, J Do, D Lee, GW Choi",
-      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&citation_for_view=b-epW38AAAAJ:qxL8FJ1GzNcC",
-      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8690488637492091185"
+      "authors": "J Moon, S Yeo, K Banihashem, O Noroozi",
+      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&citation_for_view=b-epW38AAAAJ:CHSYGLWDkRkC",
+      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11395474235301923670"
     }
   ],
   "works": [
@@ -319,8 +319,8 @@
       "id": "https://openalex.org/W4394710139",
       "title": "Feedback sources in essay writing: Peer-generated or AI-generated feedback",
       "year": 2024,
-      "citations": 530,
-      "citationsPerYear": 176.67,
+      "citations": 566,
+      "citationsPerYear": 188.67,
       "source": "International Journal of Educational Technology in Higher Education",
       "sourceType": "Journal",
       "url": "https://doi.org/10.1186/s41239-024-00455-4",
@@ -336,8 +336,8 @@
       "id": "https://openalex.org/W4388046560",
       "title": "Few-shot is enough: Exploring ChatGPT prompt engineering method for automatic question generation in English education",
       "year": 2023,
-      "citations": 425,
-      "citationsPerYear": 106.25,
+      "citations": 435,
+      "citationsPerYear": 108.75,
       "source": "Education and Information Technologies",
       "sourceType": "Journal",
       "url": "https://doi.org/10.1007/s10639-023-12249-8",
@@ -353,8 +353,8 @@
       "id": "https://openalex.org/W3088459349",
       "title": "Virtual reality–based social skills training for children with autism spectrum disorder",
       "year": 2022,
-      "citations": 277,
-      "citationsPerYear": 55.4,
+      "citations": 279,
+      "citationsPerYear": 55.8,
       "source": "Journal of Special Education Technology",
       "sourceType": "Journal",
       "url": "https://doi.org/10.1177/0162643420945603",
@@ -370,8 +370,8 @@
       "id": "https://openalex.org/W4402118358",
       "title": "Pre-service teachers' dual perspectives on generative AI: Benefits, challenges, and integrating into teaching and learning",
       "year": 2024,
-      "citations": 215,
-      "citationsPerYear": 71.67,
+      "citations": 230,
+      "citationsPerYear": 76.67,
       "source": "Online Learning",
       "sourceType": "Journal",
       "url": "https://doi.org/10.24059/olj.v28i3.4543",
@@ -387,8 +387,8 @@
       "id": "https://openalex.org/W4396835345",
       "title": "Utilizing generative AI for instructional design: Exploring strengths, weaknesses, opportunities, and threats",
       "year": 2024,
-      "citations": 194,
-      "citationsPerYear": 64.67,
+      "citations": 217,
+      "citationsPerYear": 72.33,
       "source": "TechTrends",
       "sourceType": "Journal",
       "url": "https://doi.org/10.1007/s11528-024-00967-w",
@@ -404,8 +404,8 @@
       "id": "https://openalex.org/W4392356798",
       "title": "Effects of artificial intelligence-powered virtual agents on learning outcomes in computer-based simulations: A meta-analysis",
       "year": 2024,
-      "citations": 170,
-      "citationsPerYear": 56.67,
+      "citations": 178,
+      "citationsPerYear": 59.33,
       "source": "Educational Psychology Review",
       "sourceType": "Journal",
       "url": "https://hub.hku.hk/handle/10722/348509",
@@ -421,13 +421,13 @@
       "id": "https://openalex.org/W2801510016",
       "title": "Virtual collaborative gaming as social skills training for high‐functioning autistic children",
       "year": 2018,
-      "citations": 113,
-      "citationsPerYear": 12.56,
+      "citations": 115,
+      "citationsPerYear": 12.78,
       "source": "British Journal of Educational Technology",
       "sourceType": "Journal",
       "url": "https://doi.org/10.1111/bjet.12626",
-      "isOpenAccess": true,
-      "oaStatus": "bronze",
+      "isOpenAccess": false,
+      "oaStatus": "closed",
       "hasFulltext": false,
       "citationSource": "Google Scholar",
       "authors": "F Ke, J Moon",
@@ -438,8 +438,8 @@
       "id": "https://openalex.org/W3020063080",
       "title": "The effects of social and cognitive cues on learning comprehension, eye-gaze pattern, and cognitive load in video instruction",
       "year": 2020,
-      "citations": 107,
-      "citationsPerYear": 15.29,
+      "citations": 108,
+      "citationsPerYear": 15.43,
       "source": "Journal of Computing in Higher Education",
       "sourceType": "Journal",
       "url": "https://doi.org/10.1007/s12528-020-09255-x",
@@ -455,8 +455,8 @@
       "id": "https://openalex.org/W3039151610",
       "title": "Integrating adaptivity in educational games: a combined bibliometric analysis and meta-analysis review: Z. Liu et al.",
       "year": 2020,
-      "citations": 99,
-      "citationsPerYear": 14.14,
+      "citations": 103,
+      "citationsPerYear": 14.71,
       "source": "Educational Technology Research and Development",
       "sourceType": "Journal",
       "url": "https://doi.org/10.1007/s11423-020-09791-4",
@@ -469,11 +469,28 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1440977968826115334"
     },
     {
+      "id": "scholar-10",
+      "title": "Using multimodal learning analytics as a formative assessment tool: Exploring collaborative dynamics in mathematics teacher education",
+      "year": 2024,
+      "citations": 84,
+      "citationsPerYear": 28.0,
+      "source": "Journal of Computer Assisted Learning",
+      "sourceType": "Other",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&citation_for_view=b-epW38AAAAJ:CHSYGLWDkRkC",
+      "isOpenAccess": false,
+      "oaStatus": "unknown",
+      "hasFulltext": false,
+      "citationSource": "Google Scholar",
+      "authors": "J Moon, S Yeo, K Banihashem, O Noroozi",
+      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&citation_for_view=b-epW38AAAAJ:CHSYGLWDkRkC",
+      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11395474235301923670"
+    },
+    {
       "id": "https://openalex.org/W3013212961",
       "title": "A conceptual framework for teaching computational thinking in personalized OERs",
       "year": 2020,
-      "citations": 82,
-      "citationsPerYear": 11.71,
+      "citations": 83,
+      "citationsPerYear": 11.86,
       "source": "Smart Learning Environments",
       "sourceType": "Journal",
       "url": "https://doi.org/10.1186/s40561-019-0108-z",
@@ -489,8 +506,8 @@
       "id": "https://openalex.org/W4400519869",
       "title": "Using learning analytics to explore peer learning patterns in asynchronous gamified environments",
       "year": 2024,
-      "citations": 80,
-      "citationsPerYear": 26.67,
+      "citations": 82,
+      "citationsPerYear": 27.33,
       "source": "International Journal of Educational Technology in Higher Education",
       "sourceType": "Journal",
       "url": "https://doi.org/10.1186/s41239-024-00476-z",
@@ -503,21 +520,38 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15593222529279821625"
     },
     {
-      "id": "scholar-12",
-      "title": "Using multimodal learning analytics as a formative assessment tool: Exploring collaborative dynamics in mathematics teacher education",
-      "year": 2024,
-      "citations": 76,
-      "citationsPerYear": 25.33,
-      "source": "Journal of Computer Assisted Learning",
-      "sourceType": "Other",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&citation_for_view=b-epW38AAAAJ:CHSYGLWDkRkC",
+      "id": "https://openalex.org/W4414724418",
+      "title": "Exploring emergent AI-TPACK competencies in a two-week AI literacy module for preservice teachers",
+      "year": 2025,
+      "citations": 79,
+      "citationsPerYear": 39.5,
+      "source": "Teaching and Teacher Education",
+      "sourceType": "Journal",
+      "url": "https://doi.org/10.1016/j.tate.2025.105231",
+      "isOpenAccess": true,
+      "oaStatus": "hybrid",
+      "hasFulltext": true,
+      "citationSource": "Google Scholar",
+      "authors": "T Aldemir, S Kilinc, A Bicer, J Moon, M Kwok",
+      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&citation_for_view=b-epW38AAAAJ:eJXPG6dFmWUC",
+      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2150621042482423072"
+    },
+    {
+      "id": "https://openalex.org/W4408866859",
+      "title": "Development and implementation of a generative artificial intelligence-enhanced simulation to enhance problem-solving skills for pre-service teachers",
+      "year": 2025,
+      "citations": 78,
+      "citationsPerYear": 39.0,
+      "source": "Computers & Education",
+      "sourceType": "Journal",
+      "url": "https://doi.org/10.1016/j.compedu.2025.105306",
       "isOpenAccess": false,
-      "oaStatus": "unknown",
+      "oaStatus": "closed",
       "hasFulltext": false,
       "citationSource": "Google Scholar",
-      "authors": "J Moon, S Yeo, K Banihashem, O Noroozi",
-      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&citation_for_view=b-epW38AAAAJ:CHSYGLWDkRkC",
-      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11395474235301923670"
+      "authors": "J Lim, U Lee, J Koh, Y Jeong, Y Lee, G Byun, H Jung, Y Jang, S Lee, ...",
+      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&citation_for_view=b-epW38AAAAJ:B3FOqHPlNUQC",
+      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10095469030290260562"
     },
     {
       "id": "https://openalex.org/W3042306547",
@@ -537,45 +571,11 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3254293965910775811"
     },
     {
-      "id": "https://openalex.org/W4414724418",
-      "title": "Exploring emergent AI-TPACK competencies in a two-week AI literacy module for preservice teachers",
-      "year": 2025,
-      "citations": 72,
-      "citationsPerYear": 36.0,
-      "source": "Teaching and Teacher Education",
-      "sourceType": "Journal",
-      "url": "https://doi.org/10.1016/j.tate.2025.105231",
-      "isOpenAccess": true,
-      "oaStatus": "hybrid",
-      "hasFulltext": true,
-      "citationSource": "Google Scholar",
-      "authors": "T Aldemir, S Kilinc, A Bicer, J Moon, M Kwok",
-      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&citation_for_view=b-epW38AAAAJ:eJXPG6dFmWUC",
-      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2150621042482423072"
-    },
-    {
-      "id": "https://openalex.org/W4408866859",
-      "title": "Development and implementation of a generative artificial intelligence-enhanced simulation to enhance problem-solving skills for pre-service teachers",
-      "year": 2025,
-      "citations": 68,
-      "citationsPerYear": 34.0,
-      "source": "Computers & Education",
-      "sourceType": "Journal",
-      "url": "https://doi.org/10.1016/j.compedu.2025.105306",
-      "isOpenAccess": false,
-      "oaStatus": "closed",
-      "hasFulltext": false,
-      "citationSource": "Google Scholar",
-      "authors": "J Lim, U Lee, J Koh, Y Jeong, Y Lee, G Byun, H Jung, Y Jang, S Lee, ...",
-      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&citation_for_view=b-epW38AAAAJ:B3FOqHPlNUQC",
-      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10095469030290260562"
-    },
-    {
       "id": "https://openalex.org/W3011069239",
       "title": "Exploring the relationships among middle school students’ peer Interactions, task efficiency, and learning engagement in game-based learning",
       "year": 2020,
-      "citations": 68,
-      "citationsPerYear": 9.71,
+      "citations": 70,
+      "citationsPerYear": 10.0,
       "source": "Simulation & Gaming",
       "sourceType": "Journal",
       "url": "https://doi.org/10.1177/1046878120907940",
@@ -625,8 +625,8 @@
       "id": "https://openalex.org/W4413133741",
       "title": "Generative AI-enhanced virtual reality simulation for pre-service teacher education: A mixed-methods analysis of usability and instructional utility for course integration",
       "year": 2025,
-      "citations": 57,
-      "citationsPerYear": 28.5,
+      "citations": 64,
+      "citationsPerYear": 32.0,
       "source": "Education Sciences",
       "sourceType": "Journal",
       "url": "https://doi.org/10.3390/educsci15080997",
@@ -642,9 +642,9 @@
       "id": "https://openalex.org/W4400921850",
       "title": "Generative artificial intelligence in educational game design: Nuanced challenges, design Implications, and future research",
       "year": 2024,
-      "citations": 51,
-      "citationsPerYear": 17.0,
-      "source": "Technology Knowledge and Learning",
+      "citations": 59,
+      "citationsPerYear": 19.67,
+      "source": "Technology, Knowledge and Learning",
       "sourceType": "Journal",
       "url": "https://doi.org/10.1007/s10758-024-09756-z",
       "isOpenAccess": false,
@@ -659,8 +659,8 @@
       "id": "https://openalex.org/W4321351406",
       "title": "Learning analytics in seamless learning environments: A systematic review",
       "year": 2023,
-      "citations": 51,
-      "citationsPerYear": 12.75,
+      "citations": 52,
+      "citationsPerYear": 13.0,
       "source": "Interactive Learning Environments",
       "sourceType": "Journal",
       "url": "https://doi.org/10.1080/10494820.2023.2170422",
@@ -727,8 +727,8 @@
       "id": "scholar-25",
       "title": "Generative agent for teacher training: Designing educational problem-solving simulations with large language model-based agents for pre-service teachers",
       "year": 2023,
-      "citations": 37,
-      "citationsPerYear": 9.25,
+      "citations": 39,
+      "citationsPerYear": 9.75,
       "source": "NeurIPS'23 Workshop: Generative AI for Education (GAIED)",
       "sourceType": "Other",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:yD5IFk8b50cC",
@@ -741,7 +741,41 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17961481661646429987"
     },
     {
-      "id": "scholar-26",
+      "id": "https://openalex.org/W4403476510",
+      "title": "I see you: Teacher analytics with GPT-4 vision-powered observational assessment",
+      "year": 2024,
+      "citations": 31,
+      "citationsPerYear": 10.33,
+      "source": "Smart Learning Environments",
+      "sourceType": "Journal",
+      "url": "https://doi.org/10.1186/s40561-024-00335-4",
+      "isOpenAccess": true,
+      "oaStatus": "gold",
+      "hasFulltext": true,
+      "citationSource": "Google Scholar",
+      "authors": "U Lee, Y Jeong, J Koh, G Byun, Y Lee, H Lee, S Eun, J Moon, C Lim, ...",
+      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:P5F9QuxV20EC",
+      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15942009038661219397"
+    },
+    {
+      "id": "https://openalex.org/W4396592727",
+      "title": "A scoping review of game-based learning on mathematics teacher education",
+      "year": 2024,
+      "citations": 30,
+      "citationsPerYear": 10.0,
+      "source": "International Journal of Mathematical Education in Science and Technology",
+      "sourceType": "Journal",
+      "url": "https://doi.org/10.1080/0020739x.2024.2337934",
+      "isOpenAccess": false,
+      "oaStatus": "closed",
+      "hasFulltext": false,
+      "citationSource": "Google Scholar",
+      "authors": "J Moon, S Yeo, Q Si, AS Ljeluola",
+      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:a0OBvERweLwC",
+      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13105662047661056284"
+    },
+    {
+      "id": "scholar-28",
       "title": "Applying multimodal data fusion to track autistic adolescents' representational flexibility development during virtual reality-based training",
       "year": 2024,
       "citations": 30,
@@ -758,21 +792,21 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10669905416194094960"
     },
     {
-      "id": "https://openalex.org/W4403476510",
-      "title": "I see you: Teacher analytics with GPT-4 vision-powered observational assessment",
-      "year": 2024,
+      "id": "scholar-29",
+      "title": "A framework for applying sequential data analytics to design personalized digital game-based learning for computing education",
+      "year": 2023,
       "citations": 29,
-      "citationsPerYear": 9.67,
-      "source": "Smart Learning Environments",
-      "sourceType": "Journal",
-      "url": "https://doi.org/10.1186/s40561-024-00335-4",
-      "isOpenAccess": true,
-      "oaStatus": "gold",
-      "hasFulltext": true,
+      "citationsPerYear": 7.25,
+      "source": "Journal of Educational Technology & Society",
+      "sourceType": "Other",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:vV6vV6tmYwMC",
+      "isOpenAccess": false,
+      "oaStatus": "unknown",
+      "hasFulltext": false,
       "citationSource": "Google Scholar",
-      "authors": "U Lee, Y Jeong, J Koh, G Byun, Y Lee, H Lee, S Eun, J Moon, C Lim, ...",
-      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:P5F9QuxV20EC",
-      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15942009038661219397"
+      "authors": "Z Liu, J Moon",
+      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:vV6vV6tmYwMC",
+      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2432273527933186284"
     },
     {
       "id": "https://openalex.org/W4309754339",
@@ -792,38 +826,21 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9653261600944735367"
     },
     {
-      "id": "https://openalex.org/W4396592727",
-      "title": "A scoping review of game-based learning on mathematics teacher education",
-      "year": 2024,
-      "citations": 28,
-      "citationsPerYear": 9.33,
-      "source": "International Journal of Mathematical Education in Science and Technology",
+      "id": "https://openalex.org/W4416028892",
+      "title": "Virtual reality simulation to foster authentic learning in pre-service teacher education: A systematic literature review",
+      "year": 2025,
+      "citations": 25,
+      "citationsPerYear": 12.5,
+      "source": "Educational Research Review",
       "sourceType": "Journal",
-      "url": "https://doi.org/10.1080/0020739x.2024.2337934",
+      "url": "https://doi.org/10.1016/j.edurev.2025.100743",
       "isOpenAccess": false,
       "oaStatus": "closed",
       "hasFulltext": false,
       "citationSource": "Google Scholar",
-      "authors": "J Moon, S Yeo, Q Si, AS Ljeluola",
-      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:a0OBvERweLwC",
-      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13105662047661056284"
-    },
-    {
-      "id": "scholar-30",
-      "title": "A framework for applying sequential data analytics to design personalized digital game-based learning for computing education",
-      "year": 2023,
-      "citations": 27,
-      "citationsPerYear": 6.75,
-      "source": "Journal of Educational Technology & Society",
-      "sourceType": "Other",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:vV6vV6tmYwMC",
-      "isOpenAccess": false,
-      "oaStatus": "unknown",
-      "hasFulltext": false,
-      "citationSource": "Google Scholar",
-      "authors": "Z Liu, J Moon",
-      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:vV6vV6tmYwMC",
-      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2432273527933186284"
+      "authors": "S Hong, T Eom, J Moon",
+      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:eflP2zaiRacC",
+      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5003689248833892215"
     },
     {
       "id": "https://openalex.org/W3152989714",
@@ -843,11 +860,11 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9455639377039628083"
     },
     {
-      "id": "scholar-32",
+      "id": "scholar-33",
       "title": "Transforming mathematics education with AI: Innovations, implementations, and insights",
       "year": 2024,
-      "citations": 23,
-      "citationsPerYear": 7.67,
+      "citations": 24,
+      "citationsPerYear": 8.0,
       "source": "Journal of Korean Mathematics Education 63 (2), 386-392",
       "sourceType": "Other",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:p2g8aNsByqUC",
@@ -860,12 +877,29 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14420603685464320164"
     },
     {
+      "id": "https://openalex.org/W4386567059",
+      "title": "Revisiting multimedia learning design principles in virtual reality-based learning environments for autistic individuals",
+      "year": 2023,
+      "citations": 21,
+      "citationsPerYear": 5.25,
+      "source": "Virtual Reality",
+      "sourceType": "Journal",
+      "url": "https://doi.org/10.1007/s10055-023-00856-2",
+      "isOpenAccess": false,
+      "oaStatus": "closed",
+      "hasFulltext": false,
+      "citationSource": "Google Scholar",
+      "authors": "J Moon, GW Choi, JY Seo",
+      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:3s1wT3WcHBgC",
+      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14194964446522954220"
+    },
+    {
       "id": "https://openalex.org/W4311664362",
       "title": "Designing and deploying a virtual social sandbox for autistic children",
       "year": 2022,
       "citations": 21,
       "citationsPerYear": 4.2,
-      "source": "Disability and Rehabilitation Assistive Technology",
+      "source": "Disability and Rehabilitation: Assistive Technology",
       "sourceType": "Journal",
       "url": "https://doi.org/10.1080/17483107.2022.2156630",
       "isOpenAccess": false,
@@ -877,21 +911,21 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4568573419983448723"
     },
     {
-      "id": "https://openalex.org/W4386567059",
-      "title": "Revisiting multimedia learning design principles in virtual reality-based learning environments for autistic individuals",
-      "year": 2023,
+      "id": "https://openalex.org/W4399339110",
+      "title": "Navigating the creation of immersive learning environments in roblox: Integrating generative AI for enhanced simulation-based learning",
+      "year": 2024,
       "citations": 20,
-      "citationsPerYear": 5.0,
-      "source": "Virtual Reality",
-      "sourceType": "Journal",
-      "url": "https://doi.org/10.1007/s10055-023-00856-2",
-      "isOpenAccess": false,
-      "oaStatus": "closed",
+      "citationsPerYear": 6.67,
+      "source": "International Conference of the Immersive Learning Research Network (iLRN)",
+      "sourceType": "Conference",
+      "url": "https://doi.org/10.56198/5m1rht9zj",
+      "isOpenAccess": true,
+      "oaStatus": "hybrid",
       "hasFulltext": false,
       "citationSource": "Google Scholar",
-      "authors": "J Moon, GW Choi, JY Seo",
-      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:3s1wT3WcHBgC",
-      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14194964446522954220"
+      "authors": "Y Jeong, Y Lee, G Byun, J Moon",
+      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:nb7KW1ujOQ8C",
+      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2391545382314589742"
     },
     {
       "id": "https://openalex.org/W4393158868",
@@ -911,23 +945,6 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12403755985978284104"
     },
     {
-      "id": "https://openalex.org/W4416028892",
-      "title": "Virtual reality simulation to foster authentic learning in pre-service teacher education: A systematic literature review",
-      "year": 2025,
-      "citations": 18,
-      "citationsPerYear": 9.0,
-      "source": "Educational Research Review",
-      "sourceType": "Journal",
-      "url": "https://doi.org/10.1016/j.edurev.2025.100743",
-      "isOpenAccess": false,
-      "oaStatus": "closed",
-      "hasFulltext": false,
-      "citationSource": "Google Scholar",
-      "authors": "S Hong, T Eom, J Moon",
-      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:eflP2zaiRacC",
-      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5003689248833892215"
-    },
-    {
       "id": "https://openalex.org/W4403617254",
       "title": "How to align large language models for teaching English? Designing and developing LLM based-chatbot for teaching English conversation in EFL, findings and limitations",
       "year": 2024,
@@ -945,29 +962,12 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8914877774050816147"
     },
     {
-      "id": "https://openalex.org/W4399339110",
-      "title": "Navigating the creation of immersive learning environments in roblox: Integrating generative AI for enhanced simulation-based learning",
-      "year": 2024,
-      "citations": 18,
-      "citationsPerYear": 6.0,
-      "source": "International Conference of the Immersive Learning Research Network (iLRN)",
-      "sourceType": "Conference",
-      "url": "https://doi.org/10.56198/5m1rht9zj",
-      "isOpenAccess": true,
-      "oaStatus": "hybrid",
-      "hasFulltext": false,
-      "citationSource": "Google Scholar",
-      "authors": "Y Jeong, Y Lee, G Byun, J Moon",
-      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:nb7KW1ujOQ8C",
-      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2391545382314589742"
-    },
-    {
       "id": "https://openalex.org/W4412906446",
       "title": "Echo-Teddy: Preliminary design and development of large language model-based social robot for autistic students",
       "year": 2025,
       "citations": 17,
       "citationsPerYear": 8.5,
-      "source": "Lecture notes in computer science",
+      "source": "Lecture Notes in Computer Science",
       "sourceType": "Book",
       "url": "http://arxiv.org/abs/2502.04029",
       "isOpenAccess": true,
@@ -996,16 +996,33 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15233051851565137067"
     },
     {
-      "id": "https://openalex.org/W3186722960",
+      "id": "https://openalex.org/W4410767605",
+      "title": "How non-CS preservice teachers conceptualize and engage with computational thinking through 3D game design: insights from an XR-enhanced maker experience",
+      "year": 2025,
+      "citations": 16,
+      "citationsPerYear": 8.0,
+      "source": "Computers & Education: X Reality",
+      "sourceType": "Journal",
+      "url": "https://doi.org/10.1016/j.cexr.2025.100099",
+      "isOpenAccess": true,
+      "oaStatus": "gold",
+      "hasFulltext": false,
+      "citationSource": "Google Scholar",
+      "authors": "T Aldemir, J Moon, A Bicer, G Byun, CM Perez, V Sabanwar",
+      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:geHnlv5EZngC",
+      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1482626028370124855"
+    },
+    {
+      "id": "scholar-42",
       "title": "의미연결망 분석을 활용한 코로나 19 상황에서의 중· 고등학교 실시간 쌍방향 원격수업 사례 분석",
       "year": 2020,
       "citations": 15,
       "citationsPerYear": 2.14,
-      "source": "Korean Association for Qualitative Inquiry",
-      "sourceType": "Journal",
-      "url": "http://dspace.kci.go.kr/handle/kci/479635?show=full",
+      "source": "질적탐구 6 (3), 637-681",
+      "sourceType": "Other",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:HDshCWvjkbEC",
       "isOpenAccess": false,
-      "oaStatus": "closed",
+      "oaStatus": "unknown",
       "hasFulltext": false,
       "citationSource": "Google Scholar",
       "authors": "도재우， 김수진， 문제웅",
@@ -1018,7 +1035,7 @@
       "year": 2019,
       "citations": 15,
       "citationsPerYear": 1.88,
-      "source": "Smart computing and intelligence",
+      "source": "Smart Computing and Intelligence",
       "sourceType": "Book",
       "url": "https://doi.org/10.1007/978-981-32-9335-9_2",
       "isOpenAccess": false,
@@ -1028,6 +1045,23 @@
       "authors": "J Moon, Z Liu",
       "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:KlAtU1dfN6UC",
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1304809532841281181"
+    },
+    {
+      "id": "https://openalex.org/W2889398842",
+      "title": "Reviews of social embodiment for design of non-player characters in virtual reality-based social skill training for autistic children",
+      "year": 2018,
+      "citations": 15,
+      "citationsPerYear": 1.67,
+      "source": "Multimodal Technologies and Interaction",
+      "sourceType": "Journal",
+      "url": "http://dx.doi.org/10.3390/mti2030053",
+      "isOpenAccess": true,
+      "oaStatus": "gold",
+      "hasFulltext": false,
+      "citationSource": "Google Scholar",
+      "authors": "J Moon",
+      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:W7OEmFMy1HYC",
+      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10261969687190428763"
     },
     {
       "id": "https://openalex.org/W4392542696",
@@ -1047,41 +1081,24 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11680839686389383546"
     },
     {
-      "id": "https://openalex.org/W2889398842",
-      "title": "Reviews of social embodiment for design of non-player characters in virtual reality-based social skill training for autistic children",
-      "year": 2018,
+      "id": "https://openalex.org/W3187753002",
+      "title": "Designing dynamic learning supports for game and simulation-based learning in STEM education",
+      "year": 2021,
       "citations": 14,
-      "citationsPerYear": 1.56,
-      "source": "Multimodal Technologies and Interaction",
-      "sourceType": "Journal",
-      "url": "http://dx.doi.org/10.3390/mti2030053",
-      "isOpenAccess": true,
-      "oaStatus": "gold",
+      "citationsPerYear": 2.33,
+      "source": "Advances in Game-Based Learning",
+      "sourceType": "Book",
+      "url": "https://doi.org/10.1007/978-3-030-75142-5_8",
+      "isOpenAccess": false,
+      "oaStatus": "closed",
       "hasFulltext": false,
       "citationSource": "Google Scholar",
-      "authors": "J Moon",
-      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:W7OEmFMy1HYC",
-      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10261969687190428763"
+      "authors": "BJ Kim, F Ke, J Moon, L West",
+      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:iH-uZ7U-co4C",
+      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3422114180339932906"
     },
     {
-      "id": "https://openalex.org/W4410767605",
-      "title": "How non-CS preservice teachers conceptualize and engage with computational thinking through 3D game design: insights from an XR-enhanced maker experience",
-      "year": 2025,
-      "citations": 13,
-      "citationsPerYear": 6.5,
-      "source": "Computers & Education X Reality",
-      "sourceType": "Journal",
-      "url": "https://doi.org/10.1016/j.cexr.2025.100099",
-      "isOpenAccess": true,
-      "oaStatus": "gold",
-      "hasFulltext": false,
-      "citationSource": "Google Scholar",
-      "authors": "T Aldemir, J Moon, A Bicer, G Byun, CM Perez, V Sabanwar",
-      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:geHnlv5EZngC",
-      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1482626028370124855"
-    },
-    {
-      "id": "scholar-46",
+      "id": "scholar-47",
       "title": "Learning experience design and unpacking sociocultural, technological, and pedagogical design considerations of spherical video-based virtual reality systems for autistic …",
       "year": 2024,
       "citations": 13,
@@ -1098,21 +1115,38 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17324893423017206568"
     },
     {
-      "id": "https://openalex.org/W3187753002",
-      "title": "Designing dynamic learning supports for game and simulation-based learning in STEM education",
-      "year": 2021,
-      "citations": 13,
-      "citationsPerYear": 2.17,
-      "source": "Advances in game-based learning",
-      "sourceType": "Book",
-      "url": "https://doi.org/10.1007/978-3-030-75142-5_8",
+      "id": "https://openalex.org/W4399339289",
+      "title": "Enhancing computational thinking through constructionist gaming in a Roblox-supported virtual makerspace",
+      "year": 2024,
+      "citations": 12,
+      "citationsPerYear": 4.0,
+      "source": "International Conference of the Immersive Learning Research Network (iLRN)",
+      "sourceType": "Conference",
+      "url": "https://doi.org/10.56198/5m1rhngtm",
+      "isOpenAccess": true,
+      "oaStatus": "hybrid",
+      "hasFulltext": false,
+      "citationSource": "Google Scholar",
+      "authors": "G Byun, J Moon, C Sun",
+      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:KxtntwgDAa4C",
+      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16695280395907389357"
+    },
+    {
+      "id": "https://openalex.org/W4413282041",
+      "title": "A systematic review of technology‐enhanced learning approaches to foster construction engineering and management competencies",
+      "year": 2025,
+      "citations": 11,
+      "citationsPerYear": 5.5,
+      "source": "Computer Applications in Engineering Education",
+      "sourceType": "Journal",
+      "url": "https://doi.org/10.1002/cae.70074",
       "isOpenAccess": false,
       "oaStatus": "closed",
       "hasFulltext": false,
       "citationSource": "Google Scholar",
-      "authors": "BJ Kim, F Ke, J Moon, L West",
-      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:iH-uZ7U-co4C",
-      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3422114180339932906"
+      "authors": "R Marchiori, S Song, J Moon, D Awoyemi, A Ghooreian, E Ramenzapour",
+      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:fQNAKQ3IYiAC",
+      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7636489812096730125"
     },
     {
       "id": "https://openalex.org/W4367674904",
@@ -1149,23 +1183,6 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5657580699247496271"
     },
     {
-      "id": "https://openalex.org/W4413282041",
-      "title": "A systematic review of technology‐enhanced learning approaches to foster construction engineering and management competencies",
-      "year": 2025,
-      "citations": 10,
-      "citationsPerYear": 5.0,
-      "source": "Computer Applications in Engineering Education",
-      "sourceType": "Journal",
-      "url": "https://doi.org/10.1002/cae.70074",
-      "isOpenAccess": false,
-      "oaStatus": "closed",
-      "hasFulltext": false,
-      "citationSource": "Google Scholar",
-      "authors": "R Marchiori, S Song, J Moon, D Awoyemi, A Ghooreian, E Ramenzapour",
-      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:fQNAKQ3IYiAC",
-      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7636489812096730125"
-    },
-    {
       "id": "https://openalex.org/W4408080619",
       "title": "Elementary STEM teachers' open educational resources and TPACK in a professional learning network: A case study",
       "year": 2025,
@@ -1181,23 +1198,6 @@
       "authors": "Y Park, J Moon, H Na",
       "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:u9iWguZQMMsC",
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8650171384080354475"
-    },
-    {
-      "id": "https://openalex.org/W4399339289",
-      "title": "Enhancing computational thinking through constructionist gaming in a Roblox-supported virtual makerspace",
-      "year": 2024,
-      "citations": 10,
-      "citationsPerYear": 3.33,
-      "source": "International Conference of the Immersive Learning Research Network (iLRN)",
-      "sourceType": "Conference",
-      "url": "https://doi.org/10.56198/5m1rhngtm",
-      "isOpenAccess": true,
-      "oaStatus": "hybrid",
-      "hasFulltext": false,
-      "citationSource": "Google Scholar",
-      "authors": "G Byun, J Moon, C Sun",
-      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:KxtntwgDAa4C",
-      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16695280395907389357"
     },
     {
       "id": "https://openalex.org/W4311937288",
@@ -1222,7 +1222,7 @@
       "year": 2019,
       "citations": 9,
       "citationsPerYear": 1.12,
-      "source": "Smart computing and intelligence",
+      "source": "Smart Computing and Intelligence",
       "sourceType": "Book",
       "url": "https://doi.org/10.1007/978-981-32-9335-9_1",
       "isOpenAccess": false,
@@ -1268,6 +1268,23 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12385157359318489420"
     },
     {
+      "id": "https://openalex.org/W4412420054",
+      "title": "Socio-material interactions: A multi-case study on AI chatbot integration in asynchronous online learning",
+      "year": 2025,
+      "citations": 7,
+      "citationsPerYear": 3.5,
+      "source": "Innovations in Education and Teaching International",
+      "sourceType": "Journal",
+      "url": "https://doi.org/10.1080/14703297.2025.2534189",
+      "isOpenAccess": false,
+      "oaStatus": "closed",
+      "hasFulltext": false,
+      "citationSource": "Google Scholar",
+      "authors": "J Moon, Y Jung, H Bae, U Lee, K Kim",
+      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:5Ul4iDaHHb8C",
+      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9958819653772567041"
+    },
+    {
       "id": "https://openalex.org/W4408511801",
       "title": "A narrative review on immersive virtual reality in enhancing high school students’ mathematics competence: From TPACK perspective",
       "year": 2024,
@@ -1302,16 +1319,33 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1938406909165808612"
     },
     {
-      "id": "scholar-59",
+      "id": "https://openalex.org/W7164162229",
+      "title": "Human-centered generative AI in education: Ethical challenges and equity-driven solutions",
+      "year": 2026,
+      "citations": 6,
+      "citationsPerYear": 6.0,
+      "source": "Ethics & Behavior",
+      "sourceType": "Journal",
+      "url": "https://doi.org/10.1080/10508422.2026.2685014",
+      "isOpenAccess": false,
+      "oaStatus": "closed",
+      "hasFulltext": false,
+      "citationSource": "Google Scholar",
+      "authors": "S Abu, M Uddin, J Moon, I Awoyemi, R Mintah, A Ghooreian",
+      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:wbdj-CoPYUoC",
+      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1614018085337056704"
+    },
+    {
+      "id": "https://openalex.org/W4399488614",
       "title": "Learning environments designed for and with learners with disabilities",
       "year": 2024,
       "citations": 6,
       "citationsPerYear": 2.0,
-      "source": "Annual Meeting of the International Society of the Learning Sciences",
-      "sourceType": "Other",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:SP6oXDckpogC",
-      "isOpenAccess": false,
-      "oaStatus": "unknown",
+      "source": "Proceedings of the International Conference of the Learning Sciences",
+      "sourceType": "Conference",
+      "url": "https://doi.org/10.22318/icls2024.384050",
+      "isOpenAccess": true,
+      "oaStatus": "bronze",
       "hasFulltext": false,
       "citationSource": "Google Scholar",
       "authors": "YJ Jung, Y Chang, J Moon, J Seo, R Bonnette, JY Lee, Z Alstad",
@@ -1319,21 +1353,38 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4449870878369281093"
     },
     {
-      "id": "https://openalex.org/W4412420054",
-      "title": "Socio-material interactions: A multi-case study on AI chatbot integration in asynchronous online learning",
-      "year": 2025,
+      "id": "https://openalex.org/W7137279862",
+      "title": "An ethical framework for conversational AI in higher education: toward an evidence-based ethical governance",
+      "year": 2026,
       "citations": 5,
-      "citationsPerYear": 2.5,
-      "source": "Innovations in Education and Teaching International",
+      "citationsPerYear": 5.0,
+      "source": "AI and Ethics",
       "sourceType": "Journal",
-      "url": "https://doi.org/10.1080/14703297.2025.2534189",
+      "url": "https://doi.org/10.1007/s43681-026-01056-9",
       "isOpenAccess": false,
       "oaStatus": "closed",
       "hasFulltext": false,
       "citationSource": "Google Scholar",
-      "authors": "J Moon, Y Jung, H Bae, U Lee, K Kim",
-      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:5Ul4iDaHHb8C",
-      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9958819653772567041"
+      "authors": "MM Uddin, J Moon, S Abu",
+      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:1qzjygNMrQYC",
+      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3124817389341085929"
+    },
+    {
+      "id": "scholar-63",
+      "title": "Leveraging learning analytics to enhance immersive teacher simulations: Challenges and opportunities",
+      "year": 2026,
+      "citations": 5,
+      "citationsPerYear": 5.0,
+      "source": "arXiv preprint arXiv:2601.08954",
+      "sourceType": "Other",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:kRWSkSYxWN8C",
+      "isOpenAccess": false,
+      "oaStatus": "unknown",
+      "hasFulltext": false,
+      "citationSource": "Google Scholar",
+      "authors": "S Hong, J Moon, T Eom, J Hwang, J Seo",
+      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:kRWSkSYxWN8C",
+      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7398703809547068838"
     },
     {
       "id": "https://openalex.org/W4294974911",
@@ -1353,7 +1404,7 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5849606211564969012"
     },
     {
-      "id": "scholar-62",
+      "id": "scholar-65",
       "title": "Needs analysis of distance education students for using e-textbooks on smartpads",
       "year": 2013,
       "citations": 5,
@@ -1368,57 +1419,6 @@
       "authors": "J Ryu, H Jung, J Moon",
       "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:UebtZRa9Y70C",
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9789116858927236715"
-    },
-    {
-      "id": "https://openalex.org/W7137279862",
-      "title": "An ethical framework for conversational AI in higher education: toward an evidence-based ethical governance",
-      "year": 2026,
-      "citations": 4,
-      "citationsPerYear": 4.0,
-      "source": "AI and Ethics",
-      "sourceType": "Journal",
-      "url": "https://doi.org/10.1007/s43681-026-01056-9",
-      "isOpenAccess": false,
-      "oaStatus": "closed",
-      "hasFulltext": false,
-      "citationSource": "Google Scholar",
-      "authors": "MM Uddin, J Moon, S Abu",
-      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:1qzjygNMrQYC",
-      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3124817389341085929"
-    },
-    {
-      "id": "https://openalex.org/W7164162229",
-      "title": "Human-centered generative AI in education: Ethical challenges and equity-driven solutions",
-      "year": 2026,
-      "citations": 4,
-      "citationsPerYear": 4.0,
-      "source": "Ethics & Behavior",
-      "sourceType": "Journal",
-      "url": "https://doi.org/10.1080/10508422.2026.2685014",
-      "isOpenAccess": false,
-      "oaStatus": "closed",
-      "hasFulltext": false,
-      "citationSource": "Google Scholar",
-      "authors": "S Abu, M Uddin, J Moon, I Awoyemi, R Mintah, A Ghooreian",
-      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:wbdj-CoPYUoC",
-      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1614018085337056704"
-    },
-    {
-      "id": "scholar-65",
-      "title": "Leveraging learning analytics to enhance immersive teacher simulations: Challenges and opportunities",
-      "year": 2026,
-      "citations": 4,
-      "citationsPerYear": 4.0,
-      "source": "arXiv preprint arXiv:2601.08954",
-      "sourceType": "Other",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:kRWSkSYxWN8C",
-      "isOpenAccess": false,
-      "oaStatus": "unknown",
-      "hasFulltext": false,
-      "citationSource": "Google Scholar",
-      "authors": "S Hong, J Moon, T Eom, J Hwang, J Seo",
-      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:kRWSkSYxWN8C",
-      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7398703809547068838"
     },
     {
       "id": "https://openalex.org/W4391615129",
@@ -1443,11 +1443,11 @@
       "year": 2020,
       "citations": 4,
       "citationsPerYear": 0.57,
-      "source": "International Conference of Learning Sciences",
+      "source": "Proceedings of the International Conference of the Learning Sciences",
       "sourceType": "Conference",
-      "url": "https://dblp.uni-trier.de/db/conf/icls/icls2020.html#MoonK20",
-      "isOpenAccess": false,
-      "oaStatus": "closed",
+      "url": "https://doi.org/10.22318/icls2020.779",
+      "isOpenAccess": true,
+      "oaStatus": "bronze",
       "hasFulltext": false,
       "citationSource": "Google Scholar",
       "authors": "J Moon, F Ke",
@@ -1455,16 +1455,16 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11708279092833924604"
     },
     {
-      "id": "https://openalex.org/W3165125438",
+      "id": "https://openalex.org/W7249522654",
       "title": "Examining virtual reality based learning design for children with autism via seasonal index analysis",
       "year": 2018,
       "citations": 4,
       "citationsPerYear": 0.44,
-      "source": "Proceedings.",
+      "source": "Proceedings of the International Conference of the Learning Sciences",
       "sourceType": "Conference",
-      "url": "https://repository.isls.org/handle/1/534",
-      "isOpenAccess": false,
-      "oaStatus": "closed",
+      "url": "https://doi.org/10.22318/cscl2018.973",
+      "isOpenAccess": true,
+      "oaStatus": "bronze",
       "hasFulltext": false,
       "citationSource": "Google Scholar",
       "authors": "F Ke, J Moon",
@@ -1472,7 +1472,24 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6187494383722023201"
     },
     {
-      "id": "scholar-69",
+      "id": "https://openalex.org/W7172427001",
+      "title": "How generative AI guided-professional development supports teachers’ engagement with mathematical creativity, content knowledge, and pedagogical content knowledge",
+      "year": 2026,
+      "citations": 3,
+      "citationsPerYear": 3.0,
+      "source": "ZDM",
+      "sourceType": "Journal",
+      "url": "https://doi.org/10.1007/s11858-026-01816-1",
+      "isOpenAccess": true,
+      "oaStatus": "hybrid",
+      "hasFulltext": false,
+      "citationSource": "Google Scholar",
+      "authors": "A Bicer, T Aldemir, U Lee, J Moon, R Hernandez, M Sanders",
+      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:t6usbXjVLHcC",
+      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7279913967878072248"
+    },
+    {
+      "id": "scholar-70",
       "title": "Teachers’ integration of immersive virtual reality in enhancing high school students’ mathematics competence in an online learning environment: A narrative review",
       "year": 2023,
       "citations": 3,
@@ -1494,7 +1511,7 @@
       "year": 2021,
       "citations": 3,
       "citationsPerYear": 0.5,
-      "source": "Lecture notes in computer science",
+      "source": "Lecture Notes in Computer Science",
       "sourceType": "Book",
       "url": "https://doi.org/10.1007/978-3-030-77414-1_15",
       "isOpenAccess": false,
@@ -1506,7 +1523,41 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=612102321467448495"
     },
     {
-      "id": "scholar-71",
+      "id": "scholar-73",
+      "title": "A Guiding Framework for K-12 Teachers in Creating AI-powered Learning Technologies through Vibe Coding",
+      "year": 2026,
+      "citations": 2,
+      "citationsPerYear": 2.0,
+      "source": "arXiv preprint arXiv:2607.05406",
+      "sourceType": "Other",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:WA5NYHcadZ8C",
+      "isOpenAccess": false,
+      "oaStatus": "unknown",
+      "hasFulltext": false,
+      "citationSource": "Google Scholar",
+      "authors": "Y Song, S Choi, J Kim, Y Kim, L Weisberg, J Moon",
+      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:WA5NYHcadZ8C",
+      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13287525885021761842"
+    },
+    {
+      "id": "https://openalex.org/W7166090300",
+      "title": "Supporting K-12 Teachers in the Presidential AI Challenge: A Case Study of a Faculty-Mentored Workshop for AI Tool Creation",
+      "year": 2026,
+      "citations": 2,
+      "citationsPerYear": 2.0,
+      "source": "Lecture Notes in Computer Science",
+      "sourceType": "Book",
+      "url": "https://doi.org/10.1007/978-3-032-29770-9_12",
+      "isOpenAccess": false,
+      "oaStatus": "closed",
+      "hasFulltext": false,
+      "citationSource": "Google Scholar",
+      "authors": "Y Song, R Wong, J Kim, J Moon, E Patton, V Phan, J McCullum, J Day",
+      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:HE397vMXCloC",
+      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1115799011859440880"
+    },
+    {
+      "id": "scholar-74",
       "title": "Fostering innovation at the intersection of maker education and extended reality (XR)",
       "year": 2025,
       "citations": 2,
@@ -1528,7 +1579,7 @@
       "year": 2024,
       "citations": 2,
       "citationsPerYear": 0.67,
-      "source": "Technology Knowledge and Learning",
+      "source": "Technology, Knowledge and Learning",
       "sourceType": "Journal",
       "url": "https://doi.org/10.1007/s10758-024-09806-6",
       "isOpenAccess": false,
@@ -1540,16 +1591,16 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9473483798691863742"
     },
     {
-      "id": "scholar-73",
+      "id": "https://openalex.org/W7249885491",
       "title": "Investigating children’s problem-solving patterns in digital game-based learning for computational thinking development",
       "year": 2021,
       "citations": 2,
       "citationsPerYear": 0.33,
-      "source": "Proceedings of the 15th International Conference of the Learning Sciences …",
-      "sourceType": "Other",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:blknAaTinKkC",
-      "isOpenAccess": false,
-      "oaStatus": "unknown",
+      "source": "Proceedings of the International Conference of the Learning Sciences",
+      "sourceType": "Conference",
+      "url": "https://doi.org/10.22318/icls2021.949",
+      "isOpenAccess": true,
+      "oaStatus": "bronze",
       "hasFulltext": false,
       "citationSource": "Google Scholar",
       "authors": "Z Liu, J Moon",
@@ -1557,7 +1608,7 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4695862491088293797"
     },
     {
-      "id": "scholar-74",
+      "id": "scholar-77",
       "title": "Exploring potential effectiveness of Jaccard index to measure treatment integrity in virtual reality-based social training program for children with high-functioning autism",
       "year": 2018,
       "citations": 2,
@@ -1591,7 +1642,7 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7493934119396418189"
     },
     {
-      "id": "scholar-76",
+      "id": "scholar-79",
       "title": "Classification of Cognitive Domains and Natural User Interface in Immersive Virtual Environments",
       "year": 2016,
       "citations": 2,
@@ -1608,7 +1659,7 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1821631230451451971"
     },
     {
-      "id": "scholar-77",
+      "id": "scholar-80",
       "title": "The effect of visual cueing and narration speed on the comprehension scores with types of task and overall cognitive load",
       "year": null,
       "citations": 2,
@@ -1659,38 +1710,21 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15346621859267691741"
     },
     {
-      "id": "https://openalex.org/W7172427001",
-      "title": "How generative AI guided-professional development supports teachers’ engagement with mathematical creativity, content knowledge, and pedagogical content knowledge",
+      "id": "https://openalex.org/W7165639972",
+      "title": "How teacher-practitioners shape generative AI implementation in educational simulation design: A collective autoethnography",
       "year": 2026,
       "citations": 1,
       "citationsPerYear": 1.0,
-      "source": "ZDM",
+      "source": "Simulation & Gaming",
       "sourceType": "Journal",
-      "url": "https://doi.org/10.1007/s11858-026-01816-1",
-      "isOpenAccess": true,
-      "oaStatus": "hybrid",
-      "hasFulltext": false,
-      "citationSource": "Google Scholar",
-      "authors": "A Bicer, T Aldemir, U Lee, J Moon, R Hernandez, M Sanders",
-      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:t6usbXjVLHcC",
-      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7279913967878072248"
-    },
-    {
-      "id": "https://openalex.org/W7166090300",
-      "title": "Supporting K-12 Teachers in the Presidential AI Challenge: A Case Study of a Faculty-Mentored Workshop for AI Tool Creation",
-      "year": 2026,
-      "citations": 1,
-      "citationsPerYear": 1.0,
-      "source": "Lecture notes in computer science",
-      "sourceType": "Book",
-      "url": "https://doi.org/10.1007/978-3-032-29770-9_12",
+      "url": "https://doi.org/10.1177/10468781261464242",
       "isOpenAccess": false,
       "oaStatus": "closed",
       "hasFulltext": false,
       "citationSource": "Google Scholar",
-      "authors": "Y Song, R Wong, J Kim, J Moon, E Patton, V Phan, J McCullum, J Day",
-      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:HE397vMXCloC",
-      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1115799011859440880"
+      "authors": "Y Jeong, Y Lee, G Byun, J Moon",
+      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:olpn-zPbct0C",
+      "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6654381593073797010"
     },
     {
       "id": "https://openalex.org/W4411270474",
@@ -1710,7 +1744,7 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7947727295165870514"
     },
     {
-      "id": "scholar-84",
+      "id": "scholar-86",
       "title": "Effects of a metaverse-based learning activity on elementary students’ enjoyment and information retention",
       "year": 2024,
       "citations": 1,
@@ -1732,7 +1766,7 @@
       "year": 2024,
       "citations": 1,
       "citationsPerYear": 0.33,
-      "source": "Lecture notes in computer science",
+      "source": "Lecture Notes in Computer Science",
       "sourceType": "Book",
       "url": "https://doi.org/10.1007/978-3-031-74138-8_34",
       "isOpenAccess": false,
@@ -1761,16 +1795,16 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2877962308859297673"
     },
     {
-      "id": "scholar-86",
+      "id": "https://openalex.org/W7249398102",
       "title": "Multimodal Data Fusion to Track Representational Flexibility of Adolescents With Autism Spectrum Disorder During Virtual Reality-Based Training",
       "year": 2022,
       "citations": 1,
       "citationsPerYear": 0.2,
-      "source": "Proceedings of the 16th International Conference of the Learning Sciences …",
-      "sourceType": "Other",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:70eg2SAEIzsC",
-      "isOpenAccess": false,
-      "oaStatus": "unknown",
+      "source": "Proceedings of the International Conference of the Learning Sciences",
+      "sourceType": "Conference",
+      "url": "https://doi.org/10.22318/icls2022.889",
+      "isOpenAccess": true,
+      "oaStatus": "bronze",
       "hasFulltext": false,
       "citationSource": "Google Scholar",
       "authors": "J Moon, F Ke, Z Sokolikj, S Chakraborty",
@@ -1783,11 +1817,11 @@
       "year": 2020,
       "citations": 1,
       "citationsPerYear": 0.14,
-      "source": "International Conference of Learning Sciences",
+      "source": "Proceedings of the International Conference of the Learning Sciences",
       "sourceType": "Conference",
-      "url": "https://dblp.uni-trier.de/db/conf/icls/icls2020.html#MoonK20a",
-      "isOpenAccess": false,
-      "oaStatus": "closed",
+      "url": "https://doi.org/10.22318/icls2020.1729",
+      "isOpenAccess": true,
+      "oaStatus": "bronze",
       "hasFulltext": false,
       "citationSource": "Google Scholar",
       "authors": "J Moon, F Ke",
@@ -1800,7 +1834,7 @@
       "year": 2020,
       "citations": 1,
       "citationsPerYear": 0.14,
-      "source": "Lecture notes in educational technology",
+      "source": "Lecture Notes in Educational Technology",
       "sourceType": "Book",
       "url": "https://doi.org/10.1007/978-981-15-3040-1_5",
       "isOpenAccess": false,
@@ -1812,7 +1846,7 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3398905896905254527"
     },
     {
-      "id": "scholar-89",
+      "id": "scholar-91",
       "title": "Exploring learning-facilitating game actions via sequential analysis",
       "year": 2018,
       "citations": 1,
@@ -1829,7 +1863,7 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10858800004525452486"
     },
     {
-      "id": "scholar-90",
+      "id": "scholar-92",
       "title": "The effect of peer interaction on task efficiency and learning engagement in digital game-based learning",
       "year": 2017,
       "citations": 1,
@@ -1846,23 +1880,6 @@
       "scholarCitedByUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15078520704015583490"
     },
     {
-      "id": "scholar-96",
-      "title": "A Guiding Framework for K-12 Teachers in Creating AI-powered Learning Technologies through Vibe Coding",
-      "year": 2026,
-      "citations": 0,
-      "citationsPerYear": 0.0,
-      "source": "arXiv preprint arXiv:2607.05406",
-      "sourceType": "Other",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:WA5NYHcadZ8C",
-      "isOpenAccess": false,
-      "oaStatus": "unknown",
-      "hasFulltext": false,
-      "citationSource": "Google Scholar",
-      "authors": "Y Song, S Choi, J Kim, Y Kim, L Weisberg, J Moon",
-      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:WA5NYHcadZ8C",
-      "scholarCitedByUrl": ""
-    },
-    {
       "id": "https://openalex.org/W7213226422",
       "title": "Design affordance diagnostic framework: Screening construct-irrelevant variance in computational thinking assessment",
       "year": 2026,
@@ -1877,6 +1894,23 @@
       "citationSource": "Google Scholar",
       "authors": "J Moon, T Aldemir, G Byun",
       "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:tkaPQYYpVKoC",
+      "scholarCitedByUrl": ""
+    },
+    {
+      "id": "https://openalex.org/W7237211477",
+      "title": "Designing Feedback-Supported Immersive Virtual Reality for Safety Training",
+      "year": 2026,
+      "citations": 0,
+      "citationsPerYear": 0.0,
+      "source": "Research Square",
+      "sourceType": "Repository",
+      "url": "https://doi.org/10.21203/rs.3.rs-11724809/v1",
+      "isOpenAccess": true,
+      "oaStatus": "green",
+      "hasFulltext": true,
+      "citationSource": "Google Scholar",
+      "authors": "I Awoyemi, J Moon, S Song",
+      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:PELIpwtuRlgC",
       "scholarCitedByUrl": ""
     },
     {
@@ -1897,12 +1931,29 @@
       "scholarCitedByUrl": ""
     },
     {
+      "id": "scholar-95",
+      "title": "GAIDE: a guiding framework for K-12 teachers in creating AI-powered learning technologies through vibe coding",
+      "year": 2026,
+      "citations": 0,
+      "citationsPerYear": 0.0,
+      "source": "Journal of Research on Technology in Education, 1-24",
+      "sourceType": "Other",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:_B80troHkn4C",
+      "isOpenAccess": false,
+      "oaStatus": "unknown",
+      "hasFulltext": false,
+      "citationSource": "Google Scholar",
+      "authors": "Y Song, S Choi, J Kim, Y Kim, L Weisberg, J Moon",
+      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:_B80troHkn4C",
+      "scholarCitedByUrl": ""
+    },
+    {
       "id": "https://openalex.org/W7204898825",
       "title": "Game-based learning for social change",
       "year": 2026,
       "citations": 0,
       "citationsPerYear": 0.0,
-      "source": "Springer international handbooks of education",
+      "source": "Springer International Handbooks of Education",
       "sourceType": "Book",
       "url": "https://doi.org/10.1007/978-3-032-04596-6_29-1",
       "isOpenAccess": false,
@@ -1914,29 +1965,12 @@
       "scholarCitedByUrl": ""
     },
     {
-      "id": "https://openalex.org/W7165639972",
-      "title": "How teacher-practitioners shape generative AI implementation in educational simulation design: A collective autoethnography",
-      "year": 2026,
-      "citations": 0,
-      "citationsPerYear": 0.0,
-      "source": "Simulation & Gaming",
-      "sourceType": "Journal",
-      "url": "https://doi.org/10.1177/10468781261464242",
-      "isOpenAccess": false,
-      "oaStatus": "closed",
-      "hasFulltext": false,
-      "citationSource": "Google Scholar",
-      "authors": "Y Jeong, Y Lee, G Byun, J Moon",
-      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:olpn-zPbct0C",
-      "scholarCitedByUrl": ""
-    },
-    {
       "id": "https://openalex.org/W7204958498",
       "title": "Immersive and engaging design for teacher simulation: Theoretical foundations and innovative approaches",
       "year": 2026,
       "citations": 0,
       "citationsPerYear": 0.0,
-      "source": "Springer international handbooks of education",
+      "source": "Springer International Handbooks of Education",
       "sourceType": "Book",
       "url": "https://doi.org/10.1007/978-3-032-04596-6_22-1",
       "isOpenAccess": false,
@@ -1982,7 +2016,7 @@
       "scholarCitedByUrl": ""
     },
     {
-      "id": "scholar-102",
+      "id": "scholar-104",
       "title": "AI와 가상현실",
       "year": 2025,
       "citations": 0,
@@ -1999,24 +2033,24 @@
       "scholarCitedByUrl": ""
     },
     {
-      "id": "scholar-99",
+      "id": "scholar-101",
       "title": "AI와 몰입형 디지털 학습환경",
       "year": 2025,
       "citations": 0,
       "citationsPerYear": 0.0,
       "source": "커뮤니케이션북스, https://www.yes24.com/product/goods/1591",
       "sourceType": "Other",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:D_sINldO8mEC",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=100&pagesize=100&citation_for_view=b-epW38AAAAJ:D_sINldO8mEC",
       "isOpenAccess": false,
       "oaStatus": "unknown",
       "hasFulltext": false,
       "citationSource": "Google Scholar",
       "authors": "J Moon",
-      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:D_sINldO8mEC",
+      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=100&pagesize=100&citation_for_view=b-epW38AAAAJ:D_sINldO8mEC",
       "scholarCitedByUrl": ""
     },
     {
-      "id": "scholar-101",
+      "id": "scholar-103",
       "title": "Advancing Pedagogical and Instructional Design through Artificial Intelligence (AI) in Education and Training Contexts",
       "year": 2025,
       "citations": 0,
@@ -2033,20 +2067,20 @@
       "scholarCitedByUrl": ""
     },
     {
-      "id": "scholar-100",
+      "id": "scholar-102",
       "title": "Key Stakeholder Voices on Designing and Developing Social Robots for Autistic Students",
       "year": 2025,
       "citations": 0,
       "citationsPerYear": 0.0,
       "source": "INSAR 2025",
       "sourceType": "Other",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:VOx2b1Wkg3QC",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=100&pagesize=100&citation_for_view=b-epW38AAAAJ:VOx2b1Wkg3QC",
       "isOpenAccess": false,
       "oaStatus": "unknown",
       "hasFulltext": false,
       "citationSource": "Google Scholar",
       "authors": "GY Kim, U Lee, H Kim, J Eom, H Jeong, S Lee, G Byun, Y Lee, M Kang, ...",
-      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=20&pagesize=80&citation_for_view=b-epW38AAAAJ:VOx2b1Wkg3QC",
+      "scholarRecordUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=100&pagesize=100&citation_for_view=b-epW38AAAAJ:VOx2b1Wkg3QC",
       "scholarCitedByUrl": ""
     },
     {
@@ -2055,7 +2089,7 @@
       "year": 2024,
       "citations": 0,
       "citationsPerYear": 0.0,
-      "source": "Proceedings.",
+      "source": "Proceedings of the International Conference of the Learning Sciences",
       "sourceType": "Conference",
       "url": "http://dx.doi.org/10.22318/icls2024.784207",
       "isOpenAccess": true,
@@ -2067,7 +2101,7 @@
       "scholarCitedByUrl": ""
     },
     {
-      "id": "scholar-104",
+      "id": "scholar-106",
       "title": "Educational/Instructional Technology and Learning Sciences: Korean Open Access Guide",
       "year": 2023,
       "citations": 0,
@@ -2101,7 +2135,7 @@
       "scholarCitedByUrl": ""
     },
     {
-      "id": "scholar-106",
+      "id": "scholar-108",
       "title": "Examining the Effects of Adaptive Prompts in Virtual Reality-Based Social Skills Training for Children with Autism Spectrum Disorder",
       "year": 2021,
       "citations": 0,
@@ -2118,16 +2152,16 @@
       "scholarCitedByUrl": ""
     },
     {
-      "id": "scholar-107",
+      "id": "https://openalex.org/W7249731599",
       "title": "Using sequence mining to explore the representational flexibility development of adolescents with autism spectrum disorder in virtual reality-based flexibility training",
       "year": 2021,
       "citations": 0,
       "citationsPerYear": 0.0,
-      "source": "Proceedings of the 15th International Conference of the Learning Sciences …",
-      "sourceType": "Other",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=b-epW38AAAAJ&cstart=100&pagesize=100&citation_for_view=b-epW38AAAAJ:isC4tDSrTZIC",
-      "isOpenAccess": false,
-      "oaStatus": "unknown",
+      "source": "Proceedings of the International Conference of the Learning Sciences",
+      "sourceType": "Conference",
+      "url": "https://doi.org/10.22318/icls2021.919",
+      "isOpenAccess": true,
+      "oaStatus": "bronze",
       "hasFulltext": false,
       "citationSource": "Google Scholar",
       "authors": "J Moon, F Ke, Z Sokolikj, S Chakraborty",
@@ -2135,7 +2169,7 @@
       "scholarCitedByUrl": ""
     },
     {
-      "id": "scholar-108",
+      "id": "scholar-110",
       "title": "How Can We Help? Examining Learning Behavior Patterns in A Mathematic Game",
       "year": 2017,
       "citations": 0,
@@ -2152,7 +2186,7 @@
       "scholarCitedByUrl": ""
     },
     {
-      "id": "scholar-110",
+      "id": "scholar-112",
       "title": "Call For Chapters",
       "year": null,
       "citations": 0,
@@ -2169,7 +2203,7 @@
       "scholarCitedByUrl": ""
     },
     {
-      "id": "scholar-112",
+      "id": "scholar-114",
       "title": "Developing Computational Thinking Competencies of Learners with Autism through 3D Block Design during Minecraft Gameplay",
       "year": null,
       "citations": 0,
@@ -2203,7 +2237,7 @@
       "scholarCitedByUrl": ""
     },
     {
-      "id": "scholar-111",
+      "id": "scholar-113",
       "title": "Ethics approval and consent to participate: This study design and implementation were",
       "year": null,
       "citations": 0,
@@ -2220,7 +2254,7 @@
       "scholarCitedByUrl": ""
     },
     {
-      "id": "scholar-109",
+      "id": "scholar-111",
       "title": "Fostering Innovation at the Intersection of Maker Education and Extended Reality (XR) Last update 26 May 2025",
       "year": null,
       "citations": 0,
@@ -2240,74 +2274,74 @@
   "sourceDistribution": {
     "topSources": [
       {
+        "name": "Proceedings of the International Conference of the Learning Sciences",
+        "count": 9,
+        "citations": 11,
+        "type": "Conference"
+      },
+      {
         "name": "Interactive Learning Environments",
         "count": 6,
-        "citations": 107,
+        "citations": 108,
         "type": "Journal"
       },
       {
         "name": "International Conference of the Immersive Learning Research Network (iLRN)",
         "count": 6,
-        "citations": 30,
+        "citations": 31,
         "type": "Conference"
       },
       {
-        "name": "Lecture notes in computer science",
-        "count": 4,
-        "citations": 20,
-        "type": "Book"
-      },
-      {
         "name": "American Educational Research Association Annual Meeting (AERA)",
-        "count": 4,
+        "count": 5,
         "citations": 0,
         "type": "Conference"
       },
       {
+        "name": "Lecture Notes in Computer Science",
+        "count": 4,
+        "citations": 26,
+        "type": "Book"
+      },
+      {
         "name": "International Journal of Educational Technology in Higher Education",
         "count": 2,
-        "citations": 555,
+        "citations": 599,
         "type": "Journal"
       },
       {
         "name": "Education and Information Technologies",
         "count": 2,
-        "citations": 368,
+        "citations": 384,
         "type": "Journal"
       },
       {
         "name": "Online Learning",
         "count": 2,
-        "citations": 188,
+        "citations": 213,
         "type": "Journal"
       },
       {
         "name": "TechTrends",
         "count": 2,
-        "citations": 159,
+        "citations": 167,
         "type": "Journal"
       },
       {
         "name": "British Journal of Educational Technology",
         "count": 2,
-        "citations": 157,
-        "type": "Journal"
-      },
-      {
-        "name": "Educational Psychology Review",
-        "count": 2,
-        "citations": 142,
+        "citations": 159,
         "type": "Journal"
       }
     ],
     "typeBreakdown": [
       {
         "type": "Journal",
-        "count": 59
+        "count": 58
       },
       {
         "type": "Conference",
-        "count": 20
+        "count": 26
       },
       {
         "type": "Book",
@@ -2329,8 +2363,8 @@
         "id": "__self__",
         "label": "Jewoong Moon",
         "group": "self",
-        "works": 96,
-        "citations": 3006,
+        "works": 101,
+        "citations": 3198,
         "institution": "The University of Alabama"
       },
       {
@@ -2338,7 +2372,7 @@
         "label": "Ali Biçer",
         "group": "coauthor",
         "works": 4,
-        "citations": 78,
+        "citations": 86,
         "institution": "Texas A&M University",
         "orcid": "https://orcid.org/0000-0002-2147-5393",
         "authorId": "https://openalex.org/A5062671496"
@@ -2348,7 +2382,7 @@
         "label": "Arezoo Ghooreian",
         "group": "coauthor",
         "works": 4,
-        "citations": 20,
+        "citations": 21,
         "institution": "University of Alabama",
         "orcid": "https://orcid.org/0009-0005-8805-7726",
         "authorId": "https://openalex.org/A5114461691"
@@ -2358,7 +2392,7 @@
         "label": "Daeyeoul Lee",
         "group": "coauthor",
         "works": 5,
-        "citations": 290,
+        "citations": 299,
         "institution": "New York University",
         "orcid": "https://orcid.org/0000-0003-1111-9691",
         "authorId": "https://openalex.org/A5026352838"
@@ -2367,8 +2401,8 @@
         "id": "Fengfeng Ke",
         "label": "Fengfeng Ke",
         "group": "coauthor",
-        "works": 21,
-        "citations": 821,
+        "works": 26,
+        "citations": 857,
         "institution": "University of Maryland, College Park",
         "orcid": "https://orcid.org/0000-0003-4203-1203",
         "authorId": "https://openalex.org/A5034097062"
@@ -2378,7 +2412,7 @@
         "label": "Gi Woong Choi",
         "group": "coauthor",
         "works": 9,
-        "citations": 489,
+        "citations": 522,
         "institution": "University of Cincinnati",
         "orcid": "https://orcid.org/0000-0002-9631-3727",
         "authorId": "https://openalex.org/A5007605558"
@@ -2388,27 +2422,17 @@
         "label": "Gyuri Byun",
         "group": "coauthor",
         "works": 10,
-        "citations": 188,
+        "citations": 209,
         "institution": "Seoul National University",
         "orcid": "https://orcid.org/0009-0008-6044-4750",
         "authorId": "https://openalex.org/A5093917325"
-      },
-      {
-        "id": "Haesol Bae",
-        "label": "Haesol Bae",
-        "group": "coauthor",
-        "works": 3,
-        "citations": 190,
-        "institution": "University at Albany, State University of New York",
-        "orcid": "https://orcid.org/0000-0002-7876-2991",
-        "authorId": "https://openalex.org/A5028583473"
       },
       {
         "id": "Hyeoncheol Kim",
         "label": "Hyeoncheol Kim",
         "group": "coauthor",
         "works": 4,
-        "citations": 412,
+        "citations": 437,
         "institution": "Korea University",
         "orcid": "https://orcid.org/0000-0003-0555-8591",
         "authorId": "https://openalex.org/A5021651278"
@@ -2417,8 +2441,8 @@
         "id": "Idowu David Awoyemi",
         "label": "Idowu David Awoyemi",
         "group": "coauthor",
-        "works": 8,
-        "citations": 65,
+        "works": 9,
+        "citations": 77,
         "institution": "University of Alabama",
         "orcid": "https://orcid.org/0009-0001-3112-7712",
         "authorId": "https://openalex.org/A5092193382"
@@ -2427,8 +2451,8 @@
         "id": "Jaewoo Do",
         "label": "Jaewoo Do",
         "group": "coauthor",
-        "works": 6,
-        "citations": 136,
+        "works": 5,
+        "citations": 137,
         "institution": "Korean Educational Development Institute",
         "orcid": "https://orcid.org/0000-0003-1797-1682",
         "authorId": "https://openalex.org/A5045775079"
@@ -2438,7 +2462,7 @@
         "label": "Jieun Lim",
         "group": "coauthor",
         "works": 4,
-        "citations": 111,
+        "citations": 124,
         "institution": "Daegu National University of Education",
         "orcid": "https://orcid.org/0000-0002-8985-1957",
         "authorId": "https://openalex.org/A5068625256"
@@ -2447,8 +2471,8 @@
         "id": "JooYoung Seo",
         "label": "JooYoung Seo",
         "group": "coauthor",
-        "works": 4,
-        "citations": 72,
+        "works": 5,
+        "citations": 79,
         "institution": "University of Illinois Urbana-Champaign",
         "orcid": "https://orcid.org/0000-0002-4064-6012",
         "authorId": "https://openalex.org/A5101467241"
@@ -2458,7 +2482,7 @@
         "label": "Laura McNeill",
         "group": "coauthor",
         "works": 4,
-        "citations": 78,
+        "citations": 84,
         "institution": "University of Alabama",
         "orcid": "https://orcid.org/0000-0001-5865-7628",
         "authorId": "https://openalex.org/A5029357979"
@@ -2468,17 +2492,27 @@
         "label": "Raissa Seichi Marchiori",
         "group": "coauthor",
         "works": 5,
-        "citations": 31,
+        "citations": 33,
         "institution": "Florida Gulf Coast University",
         "orcid": "https://orcid.org/0000-0002-1561-4625",
         "authorId": "https://openalex.org/A5092193383"
+      },
+      {
+        "id": "Shayok Chakraborty",
+        "label": "Shayok Chakraborty",
+        "group": "coauthor",
+        "works": 4,
+        "citations": 12,
+        "institution": "Florida State University",
+        "orcid": "https://orcid.org/0000-0001-6378-8286",
+        "authorId": "https://openalex.org/A5101153180"
       },
       {
         "id": "Siyuan Song",
         "label": "Siyuan Song",
         "group": "coauthor",
         "works": 6,
-        "citations": 31,
+        "citations": 33,
         "institution": "Arizona State University",
         "orcid": "https://orcid.org/0000-0002-6444-3914",
         "authorId": "https://openalex.org/A5032190715"
@@ -2488,7 +2522,7 @@
         "label": "Stephen Abu",
         "group": "coauthor",
         "works": 5,
-        "citations": 15,
+        "citations": 17,
         "institution": "University of Alabama",
         "orcid": "https://orcid.org/0009-0004-8294-0879",
         "authorId": "https://openalex.org/A5099346307"
@@ -2498,7 +2532,7 @@
         "label": "Tugce Aldemir",
         "group": "coauthor",
         "works": 5,
-        "citations": 78,
+        "citations": 86,
         "institution": "Texas A&M University",
         "orcid": "https://orcid.org/0000-0001-5532-7770",
         "authorId": "https://openalex.org/A5065786559"
@@ -2508,7 +2542,7 @@
         "label": "Unggi Lee",
         "group": "coauthor",
         "works": 8,
-        "citations": 526,
+        "citations": 565,
         "institution": "Korea University",
         "orcid": "https://orcid.org/0000-0002-0883-4128",
         "authorId": "https://openalex.org/A5066209480"
@@ -2518,7 +2552,7 @@
         "label": "Yeil Jeong",
         "group": "coauthor",
         "works": 6,
-        "citations": 171,
+        "citations": 189,
         "institution": "Indiana University Bloomington",
         "orcid": "https://orcid.org/0009-0003-4524-7197",
         "authorId": "https://openalex.org/A5112070639"
@@ -2528,7 +2562,7 @@
         "label": "Yunseo Lee",
         "group": "coauthor",
         "works": 6,
-        "citations": 169,
+        "citations": 190,
         "institution": "University of Wisconsin–Madison",
         "orcid": "https://orcid.org/0009-0005-8651-5690",
         "authorId": "https://openalex.org/A5032863223"
@@ -2537,8 +2571,8 @@
         "id": "Zhichun Liu",
         "label": "Zhichun Liu",
         "group": "coauthor",
-        "works": 4,
-        "citations": 267,
+        "works": 5,
+        "citations": 278,
         "institution": "University of Hong Kong",
         "orcid": "https://orcid.org/0000-0002-6402-9174",
         "authorId": "https://openalex.org/A5101615116"
@@ -2547,8 +2581,8 @@
         "id": "Zlatko Sokolikj",
         "label": "Zlatko Sokolikj",
         "group": "coauthor",
-        "works": 9,
-        "citations": 369,
+        "works": 13,
+        "citations": 391,
         "institution": "Florida State University",
         "orcid": "",
         "authorId": "https://openalex.org/A5038256668"
@@ -2558,7 +2592,17 @@
       {
         "source": "Fengfeng Ke",
         "target": "__self__",
-        "weight": 21
+        "weight": 26
+      },
+      {
+        "source": "Fengfeng Ke",
+        "target": "Zlatko Sokolikj",
+        "weight": 13
+      },
+      {
+        "source": "Zlatko Sokolikj",
+        "target": "__self__",
+        "weight": 13
       },
       {
         "source": "Gyuri Byun",
@@ -2566,24 +2610,14 @@
         "weight": 10
       },
       {
-        "source": "Fengfeng Ke",
-        "target": "Zlatko Sokolikj",
-        "weight": 9
-      },
-      {
         "source": "Gi Woong Choi",
-        "target": "__self__",
-        "weight": 9
-      },
-      {
-        "source": "Zlatko Sokolikj",
         "target": "__self__",
         "weight": 9
       },
       {
         "source": "Idowu David Awoyemi",
         "target": "__self__",
-        "weight": 8
+        "weight": 9
       },
       {
         "source": "Unggi Lee",
@@ -2593,11 +2627,6 @@
       {
         "source": "Gyuri Byun",
         "target": "Yunseo Lee",
-        "weight": 6
-      },
-      {
-        "source": "Jaewoo Do",
-        "target": "__self__",
         "weight": 6
       },
       {
@@ -2626,6 +2655,16 @@
         "weight": 5
       },
       {
+        "source": "Jaewoo Do",
+        "target": "__self__",
+        "weight": 5
+      },
+      {
+        "source": "JooYoung Seo",
+        "target": "__self__",
+        "weight": 5
+      },
+      {
         "source": "Raissa Seichi Marchiori",
         "target": "Siyuan Song",
         "weight": 5
@@ -2651,6 +2690,11 @@
         "weight": 5
       },
       {
+        "source": "Zhichun Liu",
+        "target": "__self__",
+        "weight": 5
+      },
+      {
         "source": "Ali Biçer",
         "target": "Tugce Aldemir",
         "weight": 4
@@ -2668,6 +2712,11 @@
       {
         "source": "Daeyeoul Lee",
         "target": "Gi Woong Choi",
+        "weight": 4
+      },
+      {
+        "source": "Fengfeng Ke",
+        "target": "Shayok Chakraborty",
         "weight": 4
       },
       {
@@ -2691,17 +2740,27 @@
         "weight": 4
       },
       {
+        "source": "Idowu David Awoyemi",
+        "target": "Stephen Abu",
+        "weight": 4
+      },
+      {
         "source": "Jieun Lim",
         "target": "__self__",
         "weight": 4
       },
       {
-        "source": "JooYoung Seo",
+        "source": "Laura McNeill",
         "target": "__self__",
         "weight": 4
       },
       {
-        "source": "Laura McNeill",
+        "source": "Shayok Chakraborty",
+        "target": "Zlatko Sokolikj",
+        "weight": 4
+      },
+      {
+        "source": "Shayok Chakraborty",
         "target": "__self__",
         "weight": 4
       },
@@ -2716,11 +2775,6 @@
         "weight": 4
       },
       {
-        "source": "Zhichun Liu",
-        "target": "__self__",
-        "weight": 4
-      },
-      {
         "source": "Daeyeoul Lee",
         "target": "Jaewoo Do",
         "weight": 3
@@ -2731,28 +2785,18 @@
         "weight": 3
       },
       {
-        "source": "Haesol Bae",
-        "target": "__self__",
-        "weight": 3
-      },
-      {
         "source": "Idowu David Awoyemi",
         "target": "Siyuan Song",
         "weight": 3
       },
       {
-        "source": "Idowu David Awoyemi",
-        "target": "Stephen Abu",
-        "weight": 3
+        "source": "Arezoo Ghooreian",
+        "target": "Idowu David Awoyemi",
+        "weight": 2
       },
       {
         "source": "Arezoo Ghooreian",
         "target": "Stephen Abu",
-        "weight": 2
-      },
-      {
-        "source": "Gi Woong Choi",
-        "target": "Haesol Bae",
         "weight": 2
       },
       {
@@ -2827,11 +2871,6 @@
       },
       {
         "source": "Arezoo Ghooreian",
-        "target": "Idowu David Awoyemi",
-        "weight": 1
-      },
-      {
-        "source": "Arezoo Ghooreian",
         "target": "Raissa Seichi Marchiori",
         "weight": 1
       },
@@ -2847,6 +2886,11 @@
       },
       {
         "source": "Fengfeng Ke",
+        "target": "JooYoung Seo",
+        "weight": 1
+      },
+      {
+        "source": "Fengfeng Ke",
         "target": "Zhichun Liu",
         "weight": 1
       },
@@ -2856,8 +2900,8 @@
         "weight": 1
       },
       {
-        "source": "Haesol Bae",
-        "target": "Unggi Lee",
+        "source": "JooYoung Seo",
+        "target": "Zlatko Sokolikj",
         "weight": 1
       },
       {
@@ -2876,57 +2920,57 @@
     {
       "id": "intelligent-tutoring-systems-and-adaptive-learning",
       "label": "Intelligent Tutoring Systems and Adaptive Learning",
-      "count": 61,
-      "weight": 37.957,
+      "count": 63,
+      "weight": 38.975,
       "type": "topic"
     },
     {
       "id": "virtual-reality-applications-and-impacts",
       "label": "Virtual Reality Applications and Impacts",
-      "count": 53,
-      "weight": 35.994,
+      "count": 59,
+      "weight": 38.983,
       "type": "topic"
     },
     {
       "id": "educational-games-and-gamification",
       "label": "Educational Games and Gamification",
-      "count": 52,
-      "weight": 40.62,
+      "count": 54,
+      "weight": 41.345,
       "type": "topic"
     },
     {
       "id": "artificial-intelligence-in-education",
       "label": "Artificial Intelligence in Education",
       "count": 49,
-      "weight": 36.049,
+      "weight": 35.986,
       "type": "topic"
     },
     {
       "id": "online-learning-and-analytics",
       "label": "Online Learning and Analytics",
-      "count": 49,
-      "weight": 32.202,
+      "count": 47,
+      "weight": 31.103,
+      "type": "topic"
+    },
+    {
+      "id": "autism-spectrum-disorder-research",
+      "label": "Autism Spectrum Disorder Research",
+      "count": 21,
+      "weight": 12.586,
       "type": "topic"
     },
     {
       "id": "autism-spectrum-disorder",
       "label": "autism spectrum disorder",
-      "count": 18,
-      "weight": 15.202,
+      "count": 20,
+      "weight": 17.338,
       "type": "keyword"
-    },
-    {
-      "id": "autism-spectrum-disorder-research",
-      "label": "Autism Spectrum Disorder Research",
-      "count": 18,
-      "weight": 8.788,
-      "type": "topic"
     },
     {
       "id": "virtual-reality",
       "label": "virtual reality",
-      "count": 17,
-      "weight": 14.919,
+      "count": 19,
+      "weight": 16.573,
       "type": "keyword"
     },
     {
@@ -2937,6 +2981,20 @@
       "type": "keyword"
     },
     {
+      "id": "social-robot-interaction-and-hri",
+      "label": "Social Robot Interaction and HRI",
+      "count": 13,
+      "weight": 1.304,
+      "type": "topic"
+    },
+    {
+      "id": "teaching-and-learning-programming",
+      "label": "Teaching and Learning Programming",
+      "count": 11,
+      "weight": 8.78,
+      "type": "topic"
+    },
+    {
       "id": "teacher-professional-development",
       "label": "teacher professional development",
       "count": 11,
@@ -2944,17 +3002,17 @@
       "type": "keyword"
     },
     {
-      "id": "social-robot-interaction-and-hri",
-      "label": "Social Robot Interaction and HRI",
-      "count": 11,
-      "weight": 1.298,
-      "type": "topic"
-    },
-    {
       "id": "generative-ai",
       "label": "generative AI",
       "count": 10,
       "weight": 8.949,
+      "type": "keyword"
+    },
+    {
+      "id": "computational-thinking",
+      "label": "computational thinking",
+      "count": 9,
+      "weight": 8.577,
       "type": "keyword"
     },
     {
@@ -2965,11 +3023,11 @@
       "type": "keyword"
     },
     {
-      "id": "teaching-and-learning-programming",
-      "label": "Teaching and Learning Programming",
+      "id": "social-skills-training",
+      "label": "social skills training",
       "count": 9,
-      "weight": 6.784,
-      "type": "topic"
+      "weight": 8.084,
+      "type": "keyword"
     },
     {
       "id": "augmented-reality-applications",
@@ -2979,39 +3037,25 @@
       "type": "topic"
     },
     {
-      "id": "social-skills-training",
-      "label": "social skills training",
+      "id": "representational-flexibility",
+      "label": "representational flexibility",
       "count": 8,
-      "weight": 7.362,
-      "type": "keyword"
-    },
-    {
-      "id": "computational-thinking",
-      "label": "computational thinking",
-      "count": 7,
-      "weight": 6.677,
-      "type": "keyword"
-    },
-    {
-      "id": "student-engagement",
-      "label": "student engagement",
-      "count": 7,
-      "weight": 5.813,
+      "weight": 7.503,
       "type": "keyword"
     },
     {
       "id": "children-with-autism",
       "label": "children with autism",
-      "count": 7,
-      "weight": 5.797,
+      "count": 8,
+      "weight": 6.734,
       "type": "keyword"
     },
     {
-      "id": "innovative-teaching-and-learning-methods",
-      "label": "Innovative Teaching and Learning Methods",
-      "count": 7,
-      "weight": 0.422,
-      "type": "topic"
+      "id": "adolescents",
+      "label": "adolescents",
+      "count": 8,
+      "weight": 5.664,
+      "type": "keyword"
     }
   ],
   "fieldBenchmark": {
@@ -3019,9 +3063,9 @@
     "activeMinWorks": 10,
     "self": {
       "hIndex": 26,
-      "i10Index": 43,
-      "citedByCount": 2994,
-      "worksCount": 96
+      "i10Index": 44,
+      "citedByCount": 3198,
+      "worksCount": 101
     },
     "populations": [
       {
@@ -3029,39 +3073,39 @@
         "topic": "Intelligent Tutoring Systems and Adaptive Learning",
         "subfield": "Artificial Intelligence",
         "field": "Computer Science",
-        "activeCount": 11126,
+        "activeCount": 11275,
         "metrics": [
           {
             "key": "hIndex",
             "label": "h-index",
             "me": 26,
             "median": 7,
-            "percentile": 94.8,
-            "topPercent": 5.2
+            "percentile": 94.6,
+            "topPercent": 5.4
           },
           {
             "key": "i10Index",
             "label": "i10-index",
-            "me": 43,
+            "me": 44,
             "median": 6,
-            "percentile": 93.8,
-            "topPercent": 6.2
+            "percentile": 93.9,
+            "topPercent": 6.1
           },
           {
             "key": "citedByCount",
             "label": "Total citations",
-            "me": 2994,
-            "median": 189,
-            "percentile": 94.3,
-            "topPercent": 5.7
+            "me": 3198,
+            "median": 195,
+            "percentile": 94.5,
+            "topPercent": 5.5
           },
           {
             "key": "worksCount",
             "label": "Works",
-            "me": 96,
+            "me": 101,
             "median": 22,
-            "percentile": 90.3,
-            "topPercent": 9.7
+            "percentile": 90.9,
+            "topPercent": 9.1
           }
         ]
       },
@@ -3070,39 +3114,39 @@
         "topic": "Virtual Reality Applications and Impacts",
         "subfield": "Human-Computer Interaction",
         "field": "Computer Science",
-        "activeCount": 21333,
+        "activeCount": 21422,
         "metrics": [
           {
             "key": "hIndex",
             "label": "h-index",
             "me": 26,
             "median": 7,
-            "percentile": 95.8,
-            "topPercent": 4.2
+            "percentile": 95.7,
+            "topPercent": 4.3
           },
           {
             "key": "i10Index",
             "label": "i10-index",
-            "me": 43,
+            "me": 44,
             "median": 6,
-            "percentile": 95.2,
-            "topPercent": 4.8
+            "percentile": 95.3,
+            "topPercent": 4.7
           },
           {
             "key": "citedByCount",
             "label": "Total citations",
-            "me": 2994,
-            "median": 183,
-            "percentile": 95.8,
-            "topPercent": 4.2
+            "me": 3198,
+            "median": 190,
+            "percentile": 96.0,
+            "topPercent": 4.0
           },
           {
             "key": "worksCount",
             "label": "Works",
-            "me": 96,
+            "me": 101,
             "median": 21,
-            "percentile": 92.4,
-            "topPercent": 7.6
+            "percentile": 93.0,
+            "topPercent": 7.0
           }
         ]
       }
