@@ -39,6 +39,11 @@ class CvDataTests(unittest.TestCase):
             citation = "Author, A. (2026). Article title. Example Journal" + suffix
             self.assertEqual(parser.parse_venue_from_citation(citation), "Example Journal")
 
+    def test_title_ending_in_a_question_mark_keeps_its_journal(self):
+        citation = "Author, A. (2024). Peer or AI feedback? Example Journal, 21, 23. https://doi.org/10.1000/x"
+        self.assertEqual(parser.parse_title_from_citation(citation), "Peer or AI feedback?")
+        self.assertEqual(parser.parse_venue_from_citation(citation), "Example Journal")
+
     def test_chapter_editors_stay_out_of_the_title(self):
         for source in ["Aprea C. and Ifenthaler, D.(eds.) in Book. Springer, Cham.", "Huang, R., & Koper, R. (eds.) Book. Springer."]:
             self.assertEqual(parser.split_chapter_title("Supports, Tools in STEM Education, " + source), ("Supports, Tools in STEM Education", source))
