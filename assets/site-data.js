@@ -1,5 +1,5 @@
 window.__cvSiteData = {
-  "generatedAt": "2026-12-27T02:26:15.490232+00:00",
+  "generatedAt": "2026-12-27T04:35:52.755078+00:00",
   "sourceCv": "CV_202605_MOON.docx",
   "profile": {
     "name": "Dr. Jewoong Moon",
@@ -20,7 +20,7 @@ window.__cvSiteData = {
     "homepage": "https://educatian.github.io/cv",
     "researchgate": "https://www.researchgate.net/profile/Jewoong-Moon",
     "labWebsite": "https://educatian.github.io/adie",
-    "cvDownloadPath": "CV_202605_MOON.docx?v=50dc3fd3af90",
+    "cvDownloadPath": "CV_202605_MOON.docx?v=70a61ec7a84c",
     "cvDownloadFilename": "CV_20261111_MOON.docx"
   },
   "contact": {
@@ -51,7 +51,7 @@ window.__cvSiteData = {
       "label": "Book chapters"
     },
     {
-      "value": "40",
+      "value": "41",
       "label": "Working papers"
     },
     {
@@ -164,19 +164,19 @@ window.__cvSiteData = {
       "text": "A systematic review of learning analytics for feedback support in K–12 settings, with Jieun Lim and Chaeyeon Kim, accepted by Educational Research Review; in press, with the journal pre-proof online. DOI: https://doi.org/10.1016/j.edurev.2026.100889"
     },
     {
-      "date": "2026-11-02",
+      "date": "2026-12-06",
       "type": "Submission",
-      "text": "Submitted to Computers and Education: Artificial Intelligence with Joy Y. Lee: Evaluating generative AI tutors across learners’ cognitive profiles through post hoc log analysis."
+      "text": "Submitted to the Journal of Learning Analytics with Joy Y. Lee: When do demanding probes pay off? Turn-level analysis of a generative AI tutor across ADHD symptom levels."
+    },
+    {
+      "date": "2026-11-30",
+      "type": "Submission",
+      "text": "Submitted to the American Journal of Education with Jina Kim and Minseok Yang: How K-12 school districts define AI governance: Shared policy language, local variation, and unequal public visibility."
     },
     {
       "date": "2026-11-02",
       "type": "Conference proposal",
       "text": "Submitted to the Online Learning Innovation Summit 2027: RemixEd: Intentional teaching with AI-assisted interactive learning design."
-    },
-    {
-      "date": "2026-11-01",
-      "type": "Abstract submission",
-      "text": "Abstract submitted to the Journal of Educational Administration special issue on AI disruption: Leading through technological uncertainty: How U.S. school districts configure AI governance."
     },
     {
       "date": "2026-10-27",
@@ -257,7 +257,7 @@ window.__cvSiteData = {
       "tags": [
         "$5,700",
         "$5,700",
-        "June 2027-August 2027"
+        "June 2026-August 2026"
       ]
     },
     {
@@ -1743,25 +1743,25 @@ window.__cvSiteData = {
     {
       "bucket": "Submitted or Under Review",
       "type": "Journal Manuscript",
-      "status": "Submitted",
+      "status": "Under review",
       "year": "Pipeline",
-      "title": "Evaluating generative AI tutors across learners’ cognitive profiles through post hoc log analysis",
+      "title": "When do demanding probes pay off? Turn-level analysis of a generative AI tutor across ADHD symptom levels",
       "authors": "Moon, J., & Lee, J. Y.",
       "note": "",
-      "venue": "Computers and Education: Artificial Intelligence",
-      "citation": "Moon, J., & Lee, J. Y. (Submitted). Evaluating generative AI tutors across learners’ cognitive profiles through post hoc log analysis. Computers and Education: Artificial Intelligence.",
+      "venue": "Journal of Learning Analytics",
+      "citation": "Moon, J., & Lee, J. Y. (Under review). When do demanding probes pay off? Turn-level analysis of a generative AI tutor across ADHD symptom levels. Journal of Learning Analytics.",
       "link": ""
     },
     {
       "bucket": "Submitted or Under Review",
       "type": "Journal Manuscript",
-      "status": "Abstract submitted",
+      "status": "Submitted",
       "year": "Pipeline",
-      "title": "Leading through technological uncertainty: How U.S. school districts configure AI governance",
+      "title": "How K-12 school districts define AI governance: Shared policy language, local variation, and unequal public visibility",
       "authors": "Kim, J., Moon, J., & Yang, M.",
       "note": "",
-      "venue": "Journal of Educational Administration",
-      "citation": "Kim, J., Moon, J., & Yang, M. (Abstract submitted). Leading through technological uncertainty: How U.S. school districts configure AI governance. Journal of Educational Administration.",
+      "venue": "American Journal of Education",
+      "citation": "Kim, J., Moon, J., & Yang, M. (Submitted). How K-12 school districts define AI governance: Shared policy language, local variation, and unequal public visibility. American Journal of Education.",
       "link": ""
     },
     {
@@ -2129,6 +2129,18 @@ window.__cvSiteData = {
       "type": "Journal Manuscript",
       "status": "In preparation",
       "year": "Pipeline",
+      "title": "Leading through technological uncertainty: How U.S. school districts configure AI governance",
+      "authors": "Kim, J., Moon, J., & Yang, M.",
+      "note": "",
+      "venue": "EdWorkingPapers, Annenberg Institute at Brown University",
+      "citation": "Kim, J., Moon, J., & Yang, M. (In preparation). Leading through technological uncertainty: How U.S. school districts configure AI governance. EdWorkingPapers, Annenberg Institute at Brown University.",
+      "link": ""
+    },
+    {
+      "bucket": "In Preparation",
+      "type": "Journal Manuscript",
+      "status": "In preparation",
+      "year": "Pipeline",
       "title": "Students’ judgements of embodied agent feedback and dialogue in immersive safety training",
       "authors": "Awoyemi, I. D., Moon, J., Abu, S., & Song, S.",
       "note": "mentored collaboration",
@@ -2198,10 +2210,10 @@ window.__cvSiteData = {
     }
   ],
   "workingPaperSummary": {
-    "total": 40,
+    "total": 41,
     "submittedOrUnderReview": 34,
-    "inPreparation": 6,
-    "journalManuscripts": 31,
+    "inPreparation": 7,
+    "journalManuscripts": 32,
     "bookChapters": 5,
     "conferenceProposals": 4
   },
@@ -2221,7 +2233,7 @@ window.__cvSiteData = {
       },
       {
         "title": "University of Alabama COE Dean's Summer Doctoral Student Stipend Program",
-        "meta": "$5,700 | June 2027-August 2027",
+        "meta": "$5,700 | June 2026-August 2026",
         "amount": "$5,700",
         "amountValue": 5700.0
       },
