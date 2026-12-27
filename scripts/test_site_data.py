@@ -22,6 +22,19 @@ class CvDataTests(unittest.TestCase):
         ])
         self.assertEqual(data["grants"]["pending"][0]["title"], title)
 
+    def test_status_labels_and_program_stay_out_of_grant_titles(self):
+        for label in ("PENDING", "SUBMITTED"):
+            data = parser.parse_grants([
+                parser.HEADERS["grants"], "Submitted/Pending ($100)",
+                f"Moon, J. (Lead PI) (2027). A research project. Amazon Research Awards, Total requested $100, {label}.",
+                f"Moon, J. (Key Personnel) (2027). A second project, {label}.",
+                parser.HEADERS["journal_articles"],
+            ])
+            first, second = data["grants"]["pending"]
+            self.assertEqual((first["title"], second["title"]), ("A research project", "A second project"))
+            self.assertIn("Amazon Research Awards", first["meta"])
+            self.assertNotIn(label, first["meta"])
+
     def test_former_advisees_are_not_counted_as_current(self):
         metrics = parser.parse_mentoring_metrics([
             parser.HEADERS["advising"], "Course Advising",
