@@ -94,9 +94,9 @@ AFFILIATION_META = {
         "url": "https://www.aera.net/",
         "theme": "sand",
     },
-    "Association for Education Communications and Technology (AECT)": {
+    "Association for Educational Communications and Technology (AECT)": {
         "acronym": "AECT",
-        "name": "Association for Education Communications and Technology",
+        "name": "Association for Educational Communications and Technology",
         "label": "Professional Association",
         "logo": "assets/affiliation-logos/aect.png",
         "alt": "AECT logo",
@@ -317,13 +317,22 @@ def extract_url(text: str) -> str:
     return match.group(0).rstrip(").,;]") if match else ""
 
 
+def split_title_and_source(text: str) -> Tuple[str, str]:
+    """Split "Title. Source" and also "Title? Source", where no period ends the title."""
+    title, _, source = text.partition(". ")
+    if "? " in title and not re.split(r"https?://", source, maxsplit=1)[0].strip():
+        title, _, venue = title.rpartition("? ")
+        return title + "?", f"{venue}. {source}"
+    return title, source
+
+
 def parse_title_from_citation(citation: str) -> str:
     year_match = re.search(r"\([^)]*\d{4}[^)]*\)\.\s*", citation)
     if not year_match:
         return citation[:120]
 
     after_year = citation[year_match.end() :]
-    title, _, _ = after_year.partition(". ")
+    title, _ = split_title_and_source(after_year)
     return clean_text(title)
 
 
@@ -365,7 +374,7 @@ def parse_venue_from_citation(citation: str) -> str:
     if ". " not in after_year:
         return ""
 
-    _, _, venue_part = after_year.partition(". ")
+    _, venue_part = split_title_and_source(after_year)
     if not venue_part:
         return ""
 
@@ -855,7 +864,7 @@ def parse_book_chapters(paragraphs: Sequence[str]) -> List[Dict[str, object]]:
             re.split(r"https?://|10\.\d{4,9}/", chapter_context, maxsplit=1)[0].strip(" .")
         )
         book_match = re.search(
-            r"\(Eds?\.\),\s*(.+?)\.\s*(Springer|Routledge|EdtechBooks|EdTechBooks)(?:[,.]|$)",
+            r"\(Eds?\.\),\s*(.+?)\.\s*(Springer Nature|Springer|Routledge|Cambridge University Press|EdtechBooks|EdTechBooks)(?:[,.]|$)",
             chapter_context,
             re.I,
         )

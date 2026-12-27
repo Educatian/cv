@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T01:46:44.691960+00:00",
+  "generatedAt": "2026-12-27T02:04:10.909222+00:00",
   "sourceCv": "CV_202605_MOON.docx",
   "profile": {
     "name": "Dr. Jewoong Moon",
@@ -20,7 +20,7 @@
     "homepage": "https://educatian.github.io/cv",
     "researchgate": "https://www.researchgate.net/profile/Jewoong-Moon",
     "labWebsite": "https://educatian.github.io/adie",
-    "cvDownloadPath": "CV_202605_MOON.docx?v=460e727b7ac4",
+    "cvDownloadPath": "CV_202605_MOON.docx?v=5c3316a9acb2",
     "cvDownloadFilename": "CV_20261111_MOON.docx"
   },
   "contact": {
@@ -83,7 +83,7 @@
     },
     {
       "acronym": "AECT",
-      "name": "Association for Education Communications and Technology",
+      "name": "Association for Educational Communications and Technology",
       "label": "Professional Association",
       "logo": "assets/affiliation-logos/aect.png",
       "alt": "AECT logo",
@@ -335,8 +335,8 @@
     },
     {
       "year": "2026",
-      "title": "Challenges, safeguards, and professional learning needs for AI integration: insights from a two-week AI literacy module with preservice teachers",
-      "authors": "Aldemir, T., Bicer, Al., Kilinc, S., Moon, J., & Kwok, M.",
+      "title": "Challenges, safeguards, and professional learning needs for AI integration: Insights from a two-week AI literacy module with preservice teachers",
+      "authors": "Aldemir, T., Bicer, A., Kilinc, S., Moon, J., & Kwok, M.",
       "venue": "Cogent Education",
       "link": "https://doi.org/10.1080/2331186X.2026.2721038",
       "tags": [
@@ -349,7 +349,7 @@
     {
       "year": "2026",
       "title": "From experience to action: Sequential dynamics of experiential learning in immersive virtual reality-supported safety training",
-      "authors": "Awoyemi, I., Moon, J., Abu, S., & Song, S.",
+      "authors": "Awoyemi, I. D., Moon, J., Abu, S., & Song, S.",
       "venue": "Interactive Learning Environments",
       "link": "https://doi.org/10.1080/10494820.2026.2709674",
       "tags": [
@@ -361,7 +361,7 @@
     {
       "year": "2026",
       "title": "How generative AI guided-professional development supports teachers’ engagement with mathematical creativity, content knowledge, and pedagogical content knowledge",
-      "authors": "Bicer, A., Aldemir, T., Lee, U., Moon, J., Rambo Hernandez, K., & Sanders, M.",
+      "authors": "Bicer, A., Aldemir, T., Lee, U., Moon, J., Rambo-Hernandez, K., & Sanders, M.",
       "venue": "ZDM – International Journal on Mathematics Education",
       "link": "https://doi.org/10.1007/s11858-026-01816-1",
       "tags": [
@@ -375,7 +375,7 @@
     {
       "year": "2026",
       "title": "How teacher-practitioners shape generative AI implementation in educational simulation design: A collective autoethnography",
-      "authors": "Jung, Y., Lee, Y., Byun, G., & Moon, J.",
+      "authors": "Jeong, Y., Lee, Y., Byun, G., & Moon, J.",
       "venue": "Simulation & Gaming",
       "link": "https://doi.org/10.1177/10468781261464242",
       "tags": [
@@ -388,8 +388,8 @@
     },
     {
       "year": "2026",
-      "title": "Validity of Eye-Tracking Measures in Immersive Virtual Reality: Using Cognitive Theories of Learning",
-      "authors": "Lee, Y. J., Moon, J., Paas, F., Cho, M., Darejeh, A., Holmer, S., & Ayres, P.",
+      "title": "Validity of eye-tracking measures in immersive virtual reality: Using cognitive theories of learning",
+      "authors": "Lee, J. Y., Moon, J., Paas, F., Cho, M., Darejeh, A., Holmer, S., & Ayres, P.",
       "venue": "Educational Psychology Review",
       "link": "https://doi.org/10.1007/s10648-026-10186-9",
       "tags": [
@@ -402,9 +402,9 @@
     {
       "year": "2026",
       "title": "Human-centered generative AI in education: Ethical challenges and equity-driven solutions",
-      "authors": "Abu, S., Uddin, M., Moon, J., Awoyemi, I., Baah-Mintah, R., & Ghooreian, A.",
+      "authors": "Abu, S., Uddin, M. M., Moon, J., Awoyemi, I. D., Baah-Mintah, R., & Ghooreian, A.",
       "venue": "Ethics and Behavior",
-      "link": "http://dx.doi.org/10.1080/10508422.2026.2685014",
+      "link": "https://doi.org/10.1080/10508422.2026.2685014",
       "tags": [
         "GenAI",
         "Ethics"
@@ -415,7 +415,7 @@
     {
       "year": "2026",
       "title": "Artificial intelligence for engaging neurodiverse learners in K-12 education: A systematic review",
-      "authors": "Uddin, M., Luo, F., & Moon, J.",
+      "authors": "Uddin, M. M., Luo, F., & Moon, J.",
       "venue": "Interactive Learning Environments",
       "link": "https://doi.org/10.1080/10494820.2026.2679063",
       "tags": [
@@ -429,7 +429,7 @@
     {
       "year": "2026",
       "title": "An ethical framework for conversational AI in higher education: Toward an evidence-based ethical governance",
-      "authors": "Uddin, M., Moon, J., & Abu, S.",
+      "authors": "Uddin, M. M., Moon, J., & Abu, S.",
       "venue": "AI & Ethics",
       "link": "https://doi.org/10.1007/s43681-026-01056-9",
       "tags": [
@@ -442,7 +442,7 @@
     {
       "year": "2026",
       "title": "Fostering innovation at the intersection of maker education and extended reality (XR)",
-      "authors": "Moon, J., Jung, Y., Kim, S., Bae, Y., & Schneider, B.",
+      "authors": "Moon, J., Jung, Y. J., Kim, S. H., Bae, Y., & Schneider, B.",
       "venue": "Computers & Education: X Reality",
       "link": "https://doi.org/10.1016/j.cexr.2025.100124",
       "tags": [
@@ -482,7 +482,7 @@
     {
       "year": "2025",
       "title": "A systematic review of technology-enhanced learning approaches to foster construction engineering and management competencies",
-      "authors": "Marchiori, R., Song, S., Moon, J., Awoyemi, I., Ghooreian, A., & Ramenzapour, E.",
+      "authors": "Marchiori, R., Song, S., Moon, J., Awoyemi, D., Ghooreian, A., & Ramenzapour, E.",
       "venue": "Computer Applications in Engineering Education",
       "link": "https://doi.org/10.1002/cae.70074",
       "tags": [
@@ -494,8 +494,8 @@
     },
     {
       "year": "2025",
-      "title": "Generative AI-Enhanced Virtual Reality Simulation for Pre-Service Teacher Education: A Mixed-Methods Analysis of Usability and Instructional Utility for Course Integration",
-      "authors": "Hong, S., Moon, J., Eom, T., Awoyemi, I., & Hwang, J.",
+      "title": "Generative AI-enhanced virtual reality simulation for pre-service teacher education: A mixed-methods analysis of usability and instructional utility for course integration",
+      "authors": "Hong, S., Moon, J., Eom, T., Awoyemi, I. D., & Hwang, J.",
       "venue": "Education Sciences",
       "link": "https://doi.org/10.3390/educsci15080997",
       "tags": [
@@ -512,7 +512,7 @@
       "title": "Socio-material interactions: A multi-case study on AI chatbot integration in asynchronous online learning",
       "authors": "Moon, J., Jung, Y., Bae, H., Lee, U., & Kim, K.",
       "venue": "Innovations in Education and Teaching International",
-      "link": "http://dx.doi.org/10.1080/14703297.2025.2534189",
+      "link": "https://doi.org/10.1080/14703297.2025.2534189",
       "tags": [
         "GenAI",
         "Higher Ed"
@@ -523,7 +523,7 @@
     {
       "year": "2025",
       "title": "How Non-CS preservice teachers conceptualize and engage with computational thinking through 3D game design: Insights from an extended reality (XR)-enhanced maker experience",
-      "authors": "Aldemir, T., Moon, J., Bicer, A., Byun, G., Carlos Manrique, P., & Vivek, S.",
+      "authors": "Aldemir, T., Moon, J., Bicer, A., Byun, G., Perez, C. M., & Sabanwar, V.",
       "venue": "Computers & Education: X Reality",
       "link": "https://doi.org/10.1016/j.cexr.2025.100099",
       "tags": [
@@ -537,7 +537,7 @@
     {
       "year": "2025",
       "title": "Development and implementation of a generative artificial intelligence-enhanced simulation to enhance problem-solving skills for pre-service teachers",
-      "authors": "Lim, J., Lee, U., Koh, J., Jung, Y., Jung, H., Lee, Y., Byun, G., Jang, Y., Lee, S., & Moon, J.",
+      "authors": "Lim, J., Lee, U., Koh, J., Jeong, Y., Lee, Y., Byun, G., Jung, H., Jang, Y., Lee, S., & Moon, J.",
       "venue": "Computers & Education",
       "link": "https://doi.org/10.1016/j.compedu.2025.105306",
       "tags": [
@@ -589,7 +589,7 @@
     {
       "year": "2024",
       "title": "I see you: Teacher analytics with GPT-4 vision-powered observational assessment",
-      "authors": "Lee, U., Jung, Y., Koh, J., Lee, Y., Byun, G., Lee, H., Eun, S., Moon, J., Lim, C., & Kim, H.",
+      "authors": "Lee, U., Jeong, Y., Koh, J., Byun, G., Lee, Y., Lee, H., Eun, S., Moon, J., Lim, C., & Kim, H.",
       "venue": "Smart Learning Environments",
       "link": "https://doi.org/10.1186/s40561-024-00335-4",
       "tags": [
@@ -617,7 +617,7 @@
     {
       "year": "2024",
       "title": "Generative artificial intelligence in educational game design: Nuanced challenges, design implications, and future research",
-      "authors": "Moon, J., Lee, U., Koh, J., Jeong, Y., Byun, G., Lee, Y., & Lim, J.",
+      "authors": "Moon, J., Lee, U., Koh, J., Jeong, Y., Lee, Y., Byun, G., & Lim, J.",
       "venue": "Technology, Knowledge, and Learning",
       "link": "https://doi.org/10.1007/s10758-024-09756-z",
       "tags": [
@@ -630,7 +630,7 @@
     {
       "year": "2024",
       "title": "Using learning analytics to explore peer learning patterns in asynchronous gamified environments",
-      "authors": "Moon, J., McNeill, L., Edmonds, C., Banihashem, K., & Noroozi, O.",
+      "authors": "Moon, J., McNeill, L., Edmonds, C. T., Banihashem, S. K., & Noroozi, O.",
       "venue": "International Journal of Educational Technology in Higher Education",
       "link": "https://doi.org/10.1186/s41239-024-00476-z",
       "tags": [
@@ -644,7 +644,7 @@
     {
       "year": "2024",
       "title": "Using multimodal learning analytics as a formative assessment tool: Exploring collaborative dynamics in mathematics teacher education",
-      "authors": "Moon, J., Yeo, S., Banihashem, K., & Noroozi, O.",
+      "authors": "Moon, J., Yeo, S., Banihashem, S. K., & Noroozi, O.",
       "venue": "Journal of Computer Assisted Learning",
       "link": "https://doi.org/10.1111/jcal.13028",
       "tags": [
@@ -684,7 +684,7 @@
     {
       "year": "2024",
       "title": "A case study of South Korean elementary school teachers’ emergence remote teaching",
-      "authors": "Choi, G. W., Lim, J., Kim, S., Moon, J., & Jung, Y.",
+      "authors": "Choi, G. W., Lim, J., Kim, S. H., Moon, J., & Jung, Y. J.",
       "venue": "Knowledge Management & e-learning: International Journal",
       "link": "https://doi.org/10.34105/j.kmel.2024.16.013",
       "tags": [
@@ -696,7 +696,7 @@
     {
       "year": "2024",
       "title": "Student engagement in a gamified online learning environment: A data mining approach",
-      "authors": "McNeill, L., Moon, J., Edmonds, C.",
+      "authors": "McNeill, L., Moon, J., & Edmonds, C.",
       "venue": "Journal of Applied Instructional Design",
       "link": "https://doi.org/10.59668/1269.15624",
       "tags": [
@@ -750,8 +750,8 @@
     },
     {
       "year": "2024",
-      "title": "Feedback sources in essay writing: peer-generated or AI-generated feedback?",
-      "authors": "Banihashem, K., Kerman, N. T., Noroozi, O., Moon, J., & Drachsler, H.",
+      "title": "Feedback sources in essay writing: Peer-generated or AI-generated feedback?",
+      "authors": "Banihashem, S. K., Kerman, N. T., Noroozi, O., Moon, J., & Drachsler, H.",
       "venue": "International Journal of Educational Technology in Higher Education",
       "link": "https://doi.org/10.1186/s41239-024-00455-4",
       "tags": [
@@ -775,7 +775,7 @@
     {
       "year": "2024",
       "title": "Effects of artificial intelligence-powered virtual agents on learning outcomes in simulation-based learning: A meta-analysis",
-      "authors": "Dai, C., Ke, F., Pan, Y., Moon, J., & Liu, Z.",
+      "authors": "Dai, C.-P., Ke, F., Pan, Y., Moon, J., & Liu, Z.",
       "venue": "Educational Psychology Review",
       "link": "https://doi.org/10.1007/s10648-024-09855-4",
       "tags": [
@@ -790,7 +790,7 @@
       "title": "Learning experience design of verbal prompts in virtual reality-based training for autistic children",
       "authors": "Moon, J.",
       "venue": "Research in Learning Technology",
-      "link": "https://dx.doi.org/10.25304/rlt.v32.3129",
+      "link": "https://doi.org/10.25304/rlt.v32.3129",
       "tags": [
         "XR",
         "Autism"
@@ -816,7 +816,7 @@
     {
       "year": "2023",
       "title": "Few-shot is enough: Exploring ChatGPT prompt engineering method for automatic question generation in English education",
-      "authors": "Lee, U., Jung, H., Jeon, Y., Soh, Y., Hwang, W., Moon, J., Kim, H.",
+      "authors": "Lee, U., Jung, H., Jeon, Y., Sohn, Y., Hwang, W., Moon, J., & Kim, H.",
       "venue": "Education and Information Technologies",
       "link": "https://doi.org/10.1007/s10639-023-12249-8",
       "tags": [
@@ -829,7 +829,7 @@
     {
       "year": "2023",
       "title": "Revisiting multimedia learning design principles in virtual reality-based learning environments for autistic individuals",
-      "authors": "Moon, J., Choi, G. W., & Seo, J.",
+      "authors": "Moon, J., Choi, G. W., & Seo, J. Y.",
       "venue": "Virtual Reality",
       "link": "https://doi.org/10.1007/s10055-023-00856-2",
       "tags": [
@@ -868,7 +868,7 @@
     {
       "year": "2023",
       "title": "Learning analytics in seamless learning environments: A systematic review",
-      "authors": "Moon, J., Lee, D., Choi, G.W., Seo, J., Do, J., & Lim, T.",
+      "authors": "Moon, J., Lee, D., Choi, G. W., Seo, J., Do, J., & Lim, T.",
       "venue": "Interactive Learning Environments",
       "link": "https://doi.org/10.1080/10494820.2023.2170422",
       "tags": [
@@ -920,7 +920,7 @@
     {
       "year": "2022",
       "title": "A scoping review of three computational approaches to ethnographic research in digital learning environments",
-      "authors": "Seo, J., Moon, J., Choi, G.W., & Do, J.",
+      "authors": "Seo, J., Moon, J., Choi, G. W., & Do, J.",
       "venue": "TechTrends",
       "link": "https://doi.org/10.1007/s11528-021-00689-3",
       "tags": [
@@ -969,9 +969,9 @@
     {
       "year": "2021",
       "title": "A systematic literature review of empirical studies on learning analytics in educational games",
-      "authors": "Tlili, A., Chang, M., Moon, J., Liu, Z., Burgos, D., Chen, N. S., & Kinshuk",
+      "authors": "Tlili, A., Chang, M., Moon, J., Liu, Z., Burgos, D., Chen, N.-S., & Kinshuk",
       "venue": "International Journal of Interactive Multimedia and Artificial Intelligence",
-      "link": "http://dx.doi.org/10.9781/ijimai.2021.03.003",
+      "link": "https://doi.org/10.9781/ijimai.2021.03.003",
       "tags": [
         "GenAI",
         "Analytics",
@@ -987,7 +987,7 @@
       "title": "Automatic assessment of cognitive and emotional states in virtual reality-based flexibility training for adolescents with autism",
       "authors": "Moon, J., Ke, F., & Sokolikj, Z.",
       "venue": "British Journal of Educational Technology",
-      "link": "https://dx.doi.org/10.1111/bjet.13005",
+      "link": "https://doi.org/10.1111/bjet.13005",
       "tags": [
         "XR",
         "Autism"
@@ -998,7 +998,7 @@
     {
       "year": "2020",
       "title": "Integrating adaptivity to educational games: A combination of bibliometric and meta-analytic review",
-      "authors": "Liu, Z., Moon, J., Kim, B., & Dai, C.",
+      "authors": "Liu, Z., Moon, J., Kim, B., & Dai, C.-P.",
       "venue": "Educational Technology Research and Development",
       "link": "https://doi.org/10.1007/s11423-020-09791-4",
       "tags": [
@@ -1035,7 +1035,7 @@
     {
       "year": "2020",
       "title": "A conceptual framework for teaching computational thinking in personalized OERs",
-      "authors": "Moon, J., Do, J., Lee, D., & Choi, G.",
+      "authors": "Moon, J., Do, J., Lee, D., & Choi, G. W.",
       "venue": "Smart Learning Environments",
       "link": "https://doi.org/10.1186/s40561-019-0108-z",
       "tags": [
@@ -1061,7 +1061,7 @@
       "title": "Exploring the treatment integrity of virtual reality-based social skills training for children with high-functioning autism",
       "authors": "Moon, J., & Ke, F.",
       "venue": "Interactive Learning Environments",
-      "link": "http://dx.doi.org/10.1080/10494820.2019.1613665",
+      "link": "https://doi.org/10.1080/10494820.2019.1613665",
       "tags": [
         "XR",
         "Autism"
@@ -1100,7 +1100,7 @@
     {
       "year": "2020",
       "title": "Exploring synchronous online course cases on secondary schools via semantic network analysis",
-      "authors": "Do, J., Kim. S., & Moon, J.",
+      "authors": "Do, J., Kim, S., & Moon, J.",
       "venue": "Journal of Qualitative Inquiry",
       "link": "http://www.riss.kr/link?id=A107079753",
       "tags": [
@@ -1127,7 +1127,7 @@
       "title": "Needs analysis of distance education students for using e-textbooks on smart pads",
       "authors": "Ryu, J., Jung, H., & Moon, J.",
       "venue": "The Journal of the Korea Content",
-      "link": "http://doi.org/10.5392/JKCA.2013.13.10.594",
+      "link": "https://doi.org/10.5392/JKCA.2013.13.10.594",
       "tags": [
         "Korean"
       ],
@@ -1163,169 +1163,169 @@
     {
       "year": "2026",
       "category": "International",
-      "citation": "Aldemir, T., Bicer, Al., Kilinc, S., Moon, J., & Kwok, M. (2026). Challenges, safeguards, and professional learning needs for AI integration: insights from a two-week AI literacy module with preservice teachers. Cogent Education https://doi.org/10.1080/2331186X.2026.2721038 [ESCI, Scopus; IF 2025 = 2.7, IF5 = 2.7]",
+      "citation": "Aldemir, T., Bicer, A., Kilinc, S., Moon, J., & Kwok, M. (2026). Challenges, safeguards, and professional learning needs for AI integration: Insights from a two-week AI literacy module with preservice teachers. Cogent Education, 13(1), 2721038. https://doi.org/10.1080/2331186X.2026.2721038 [ESCI, Scopus; IF 2025 = 2.7, IF5 = 2.7]",
       "link": "https://doi.org/10.1080/2331186X.2026.2721038"
     },
     {
       "year": "2026",
       "category": "International",
-      "citation": "* Awoyemi, I., Moon, J., Abu, S., & Song, S. (2026). From experience to action: Sequential dynamics of experiential learning in immersive virtual reality-supported safety training. Interactive Learning Environments https://doi.org/10.1080/10494820.2026.2709674 [SSCI, Scopus; IF 2025 = 6.7, IF5 = 7.1]",
+      "citation": "* Awoyemi, I. D., Moon, J., Abu, S., & Song, S. (2026). From experience to action: Sequential dynamics of experiential learning in immersive virtual reality-supported safety training. Interactive Learning Environments. https://doi.org/10.1080/10494820.2026.2709674 [SSCI, Scopus; IF 2025 = 6.7, IF5 = 7.1]",
       "link": "https://doi.org/10.1080/10494820.2026.2709674"
     },
     {
       "year": "2026",
       "category": "International",
-      "citation": "Bicer, A., Aldemir, T., Lee, U., Moon, J., Rambo Hernandez, K., & Sanders, M. (2026). How generative AI guided-professional development supports teachers’ engagement with mathematical creativity, content knowledge, and pedagogical content knowledge. ZDM – International Journal on Mathematics Education. https://doi.org/10.1007/s11858-026-01816-1 [SSCI, Scopus; IF 2025 = 3.8, IF5 = 4.0]",
+      "citation": "Bicer, A., Aldemir, T., Lee, U., Moon, J., Rambo-Hernandez, K., & Sanders, M. (2026). How generative AI guided-professional development supports teachers’ engagement with mathematical creativity, content knowledge, and pedagogical content knowledge. ZDM – International Journal on Mathematics Education, 58(5), 1027–1039. https://doi.org/10.1007/s11858-026-01816-1 [SSCI, Scopus; IF 2025 = 3.8, IF5 = 4.0]",
       "link": "https://doi.org/10.1007/s11858-026-01816-1"
     },
     {
       "year": "2026",
       "category": "International",
-      "citation": "* Jung, Y., Lee, Y., Byun, G., & Moon, J. (2026). How teacher-practitioners shape generative AI implementation in educational simulation design: A collective autoethnography. Simulation & Gaming. https://doi.org/10.1177/10468781261464242 [ESCI, Scopus; IF 2025 = 2.2, IF5 = 3.2]",
+      "citation": "* Jeong, Y., Lee, Y., Byun, G., & Moon, J. (2026). How teacher-practitioners shape generative AI implementation in educational simulation design: A collective autoethnography. Simulation & Gaming. https://doi.org/10.1177/10468781261464242 [ESCI, Scopus; IF 2025 = 2.2, IF5 = 3.2]",
       "link": "https://doi.org/10.1177/10468781261464242"
     },
     {
       "year": "2026",
       "category": "International",
-      "citation": "Lee, Y. J., Moon, J., Paas, F., Cho, M., Darejeh, A., Holmer, S., & Ayres, P. (2026). Validity of Eye-Tracking Measures in Immersive Virtual Reality: Using Cognitive Theories of Learning. Educational Psychology Review. https://doi.org/10.1007/s10648-026-10186-9 [SSCI, Scopus; IF 2025 = 11.9, IF5 = 16.4]",
+      "citation": "Lee, J. Y., Moon, J., Paas, F., Cho, M., Darejeh, A., Holmer, S., & Ayres, P. (2026). Validity of eye-tracking measures in immersive virtual reality: Using cognitive theories of learning. Educational Psychology Review, 38(1), 100. https://doi.org/10.1007/s10648-026-10186-9 [SSCI, Scopus; IF 2025 = 11.9, IF5 = 16.4]",
       "link": "https://doi.org/10.1007/s10648-026-10186-9"
     },
     {
       "year": "2026",
       "category": "International",
-      "citation": "* Abu, S., Uddin, M., Moon, J., Awoyemi, I., Baah-Mintah, R., & Ghooreian, A. (2026). Human-centered generative AI in education: Ethical challenges and equity-driven solutions. Ethics and Behavior. http://dx.doi.org/10.1080/10508422.2026.2685014 [SSCI, Scopus; IF 2025 = 2.3, IF5 = 2.5]",
-      "link": "http://dx.doi.org/10.1080/10508422.2026.2685014"
+      "citation": "* Abu, S., Uddin, M. M., Moon, J., Awoyemi, I. D., Baah-Mintah, R., & Ghooreian, A. (2026). Human-centered generative AI in education: Ethical challenges and equity-driven solutions. Ethics and Behavior. https://doi.org/10.1080/10508422.2026.2685014 [SSCI, Scopus; IF 2025 = 2.3, IF5 = 2.5]",
+      "link": "https://doi.org/10.1080/10508422.2026.2685014"
     },
     {
       "year": "2026",
       "category": "International",
-      "citation": "* Uddin, M., Luo, F., & Moon, J. (2026). Artificial intelligence for engaging neurodiverse learners in K-12 education: A systematic review. Interactive Learning Environments. https://doi.org/10.1080/10494820.2026.2679063 [SSCI, Scopus; IF 2025 = 6.7, IF5 = 7.1]",
+      "citation": "* Uddin, M. M., Luo, F., & Moon, J. (2026). Artificial intelligence for engaging neurodiverse learners in K-12 education: A systematic review. Interactive Learning Environments, 34(9), 6891–6916. https://doi.org/10.1080/10494820.2026.2679063 [SSCI, Scopus; IF 2025 = 6.7, IF5 = 7.1]",
       "link": "https://doi.org/10.1080/10494820.2026.2679063"
     },
     {
       "year": "2026",
       "category": "International",
-      "citation": "* Uddin, M., Moon, J., & Abu, S. (2026). An ethical framework for conversational AI in higher education: Toward an evidence-based ethical governance. AI & Ethics. https://doi.org/10.1007/s43681-026-01056-9",
+      "citation": "* Uddin, M. M., Moon, J., & Abu, S. (2026). An ethical framework for conversational AI in higher education: Toward an evidence-based ethical governance. AI & Ethics, 6(2), 202. https://doi.org/10.1007/s43681-026-01056-9",
       "link": "https://doi.org/10.1007/s43681-026-01056-9"
     },
     {
       "year": "2026",
       "category": "International",
-      "citation": "Moon, J., Jung, Y., Kim, S., Bae, Y., & Schneider, B. (2026). Fostering innovation at the intersection of maker education and extended reality (XR). Computers & Education: X Reality. https://doi.org/10.1016/j.cexr.2025.100124 [ESCI, Scopus; IF 2025 = 5.9, IF5 = 5.8]",
+      "citation": "Moon, J., Jung, Y. J., Kim, S. H., Bae, Y., & Schneider, B. (2026). Fostering innovation at the intersection of maker education and extended reality (XR). Computers & Education: X Reality, 8, 100124. https://doi.org/10.1016/j.cexr.2025.100124 [ESCI, Scopus; IF 2025 = 5.9, IF5 = 5.8]",
       "link": "https://doi.org/10.1016/j.cexr.2025.100124"
     },
     {
       "year": "2025",
       "category": "International",
-      "citation": "Hong, S., Eom, T., & Moon, J. (2025). Virtual reality simulation to foster authentic learning in pre-service teacher education: A systematic literature review. Educational Research Review https://doi.org/10.1016/j.edurev.2025.100743 [SSCI, Scopus; IF 2025 = 10.3, IF5 = 16.7]",
+      "citation": "Hong, S., Eom, T., & Moon, J. (2025). Virtual reality simulation to foster authentic learning in pre-service teacher education: A systematic literature review. Educational Research Review, 49, 100743. https://doi.org/10.1016/j.edurev.2025.100743 [SSCI, Scopus; IF 2025 = 10.3, IF5 = 16.7]",
       "link": "https://doi.org/10.1016/j.edurev.2025.100743"
     },
     {
       "year": "2025",
       "category": "International",
-      "citation": "Aldemir, T., Kilinc, S., Bicer, A., Moon, J., & Kwok, M. (2025). Exploring emergent AI-TPACK competencies in a two-week AI literacy module for preservice teachers. Teaching and Teacher Education https://doi.org/10.1016/j.tate.2025.105231 [SSCI, Scopus; IF 2025 = 4.3, IF5 = 5.5]",
+      "citation": "Aldemir, T., Kilinc, S., Bicer, A., Moon, J., & Kwok, M. (2025). Exploring emergent AI-TPACK competencies in a two-week AI literacy module for preservice teachers. Teaching and Teacher Education, 168, 105231. https://doi.org/10.1016/j.tate.2025.105231 [SSCI, Scopus; IF 2025 = 4.3, IF5 = 5.5]",
       "link": "https://doi.org/10.1016/j.tate.2025.105231"
     },
     {
       "year": "2025",
       "category": "International",
-      "citation": "*Marchiori, R., Song, S., Moon, J., Awoyemi, I., Ghooreian, A., & Ramenzapour, E. (2025). A systematic review of technology-enhanced learning approaches to foster construction engineering and management competencies. Computer Applications in Engineering Education https://doi.org/10.1002/cae.70074 [SCIE, Scopus; IF 2025 = 2.7, IF5 = 3.0]",
+      "citation": "* Marchiori, R., Song, S., Moon, J., Awoyemi, D., Ghooreian, A., & Ramenzapour, E. (2025). A systematic review of technology-enhanced learning approaches to foster construction engineering and management competencies. Computer Applications in Engineering Education, 33(5). https://doi.org/10.1002/cae.70074 [SCIE, Scopus; IF 2025 = 2.7, IF5 = 3.0]",
       "link": "https://doi.org/10.1002/cae.70074"
     },
     {
       "year": "2025",
       "category": "International",
-      "citation": "*‡ Hong, S., Moon, J., Eom, T., Awoyemi, I., & Hwang, J. (2025). Generative AI-Enhanced Virtual Reality Simulation for Pre-Service Teacher Education: A Mixed-Methods Analysis of Usability and Instructional Utility for Course Integration. Education Sciences https://doi.org/10.3390/educsci15080997 [ESCI, Scopus; IF 2025 = 3.5, IF5 = 3.3]",
+      "citation": "*‡ Hong, S., Moon, J., Eom, T., Awoyemi, I. D., & Hwang, J. (2025). Generative AI-enhanced virtual reality simulation for pre-service teacher education: A mixed-methods analysis of usability and instructional utility for course integration. Education Sciences, 15(8), 997. https://doi.org/10.3390/educsci15080997 [ESCI, Scopus; IF 2025 = 3.5, IF5 = 3.3]",
       "link": "https://doi.org/10.3390/educsci15080997"
     },
     {
       "year": "2025",
       "category": "International",
-      "citation": "‡ Moon, J., Jung, Y., Bae, H., Lee, U., & Kim, K. (2025). Socio-material interactions: A multi-case study on AI chatbot integration in asynchronous online learning. Innovations in Education and Teaching International http://dx.doi.org/10.1080/14703297.2025.2534189 [SSCI, Scopus; IF 2025 = 6.2, IF5 = 4.2]",
-      "link": "http://dx.doi.org/10.1080/14703297.2025.2534189"
+      "citation": "‡ Moon, J., Jung, Y., Bae, H., Lee, U., & Kim, K. (2025). Socio-material interactions: A multi-case study on AI chatbot integration in asynchronous online learning. Innovations in Education and Teaching International, 62(5), 1614–1631. https://doi.org/10.1080/14703297.2025.2534189 [SSCI, Scopus; IF 2025 = 6.2, IF5 = 4.2]",
+      "link": "https://doi.org/10.1080/14703297.2025.2534189"
     },
     {
       "year": "2025",
       "category": "International",
-      "citation": "Aldemir, T., Moon, J., Bicer, A., Byun, G., Carlos Manrique, P., & Vivek, S. (2025). How Non-CS preservice teachers conceptualize and engage with computational thinking through 3D game design: Insights from an extended reality (XR)-enhanced maker experience. Computers & Education: X Reality https://doi.org/10.1016/j.cexr.2025.100099 [ESCI, Scopus; IF 2025 = 5.9, IF5 = 5.8]",
+      "citation": "Aldemir, T., Moon, J., Bicer, A., Byun, G., Perez, C. M., & Sabanwar, V. (2025). How Non-CS preservice teachers conceptualize and engage with computational thinking through 3D game design: Insights from an extended reality (XR)-enhanced maker experience. Computers & Education: X Reality, 6, 100099. https://doi.org/10.1016/j.cexr.2025.100099 [ESCI, Scopus; IF 2025 = 5.9, IF5 = 5.8]",
       "link": "https://doi.org/10.1016/j.cexr.2025.100099"
     },
     {
       "year": "2025",
       "category": "International",
-      "citation": "‡ Lim, J., Lee, U., Koh, J., Jung, Y., Jung, H., Lee, Y., Byun, G., Jang, Y., Lee, S., & Moon, J. (2025). Development and implementation of a generative artificial intelligence-enhanced simulation to enhance problem-solving skills for pre-service teachers. Computers & Education https://doi.org/10.1016/j.compedu.2025.105306 [SSCI, SCIE, Scopus; IF 2025 = 13.2, IF5 = 14.6]",
+      "citation": "‡ Lim, J., Lee, U., Koh, J., Jeong, Y., Lee, Y., Byun, G., Jung, H., Jang, Y., Lee, S., & Moon, J. (2025). Development and implementation of a generative artificial intelligence-enhanced simulation to enhance problem-solving skills for pre-service teachers. Computers & Education, 232, 105306. https://doi.org/10.1016/j.compedu.2025.105306 [SSCI, SCIE, Scopus; IF 2025 = 13.2, IF5 = 14.6]",
       "link": "https://doi.org/10.1016/j.compedu.2025.105306"
     },
     {
       "year": "2025",
       "category": "International",
-      "citation": "Park, Y., Moon, J., & Na, H. (2025). Elementary STEM teachers' open educational resources and TPACK in a professional learning network: A case study. Online Learning Journal. 29(1), 192-215. https://doi.org/10.24059/olj.v29i1.4102 [ESCI, Scopus; IF 2025 = 3.1, IF5 = 3.2]",
+      "citation": "Park, Y., Moon, J., & Na, H. (2025). Elementary STEM teachers' open educational resources and TPACK in a professional learning network: A case study. Online Learning Journal, 29(1), 192–215. https://doi.org/10.24059/olj.v29i1.4102 [ESCI, Scopus; IF 2025 = 3.1, IF5 = 3.2]",
       "link": "https://doi.org/10.24059/olj.v29i1.4102"
     },
     {
       "year": "2025",
       "category": "International",
-      "citation": "Marchiori, R., Song, S., & Moon, J. (2025). Developing heat stress training assessments: A training-driven methodology approach to enhance safety in the construction industry. Journal of Safety Research. 92, 262-271 https://doi.org/10.1016/j.jsr.2024.11.027 [SSCI, Scopus; IF 2025 = 4.3, IF5 = 4.8]",
+      "citation": "Marchiori, R., Song, S., & Moon, J. (2025). Developing heat stress training assessments: A training-driven methodology approach to enhance safety in the construction industry. Journal of Safety Research, 92, 262–271. https://doi.org/10.1016/j.jsr.2024.11.027 [SSCI, Scopus; IF 2025 = 4.3, IF5 = 4.8]",
       "link": "https://doi.org/10.1016/j.jsr.2024.11.027"
     },
     {
       "year": "2024",
       "category": "International",
-      "citation": "‡ Moon, J., Ke, F., & Sokolikj, Z. (2024). Game-based performance tasks for assessing representational flexibility of autistic adolescents in a virtual world. Technology, Knowledge, and Learning https://doi.org/10.1007/s10758-024-09806-6 [ESCI, Scopus; IF 2025 = 4.2, IF5 = 4.7]",
+      "citation": "‡ Moon, J., Ke, F., & Sokolikj, Z. (2024). Game-based performance tasks for assessing representational flexibility of autistic adolescents in a virtual world. Technology, Knowledge, and Learning, 30(1), 539–560. https://doi.org/10.1007/s10758-024-09806-6 [ESCI, Scopus; IF 2025 = 4.2, IF5 = 4.7]",
       "link": "https://doi.org/10.1007/s10758-024-09806-6"
     },
     {
       "year": "2024",
       "category": "International",
-      "citation": "Lee, U., Jung, Y., Koh, J., Lee, Y., Byun, G., Lee, H., Eun, S., Moon, J., Lim, C., & Kim, H. (2024). I see you: Teacher analytics with GPT-4 vision-powered observational assessment. Smart Learning Environments https://doi.org/10.1186/s40561-024-00335-4 [SSCI, Scopus; IF 2025 = 17.9, IF5 = 14.5]",
+      "citation": "Lee, U., Jeong, Y., Koh, J., Byun, G., Lee, Y., Lee, H., Eun, S., Moon, J., Lim, C., & Kim, H. (2024). I see you: Teacher analytics with GPT-4 vision-powered observational assessment. Smart Learning Environments, 11, 48. https://doi.org/10.1186/s40561-024-00335-4 [SSCI, Scopus; IF 2025 = 17.9, IF5 = 14.5]",
       "link": "https://doi.org/10.1186/s40561-024-00335-4"
     },
     {
       "year": "2024",
       "category": "International",
-      "citation": "Bae, H., Hur, J., Park, J., Choi, G. W., & Moon, J. (2024). Pre-service teachers' dual perspectives on generative AI: Benefits, challenges, and integrating into teaching and learning. Online Learning https://doi.org/10.24059/olj.v28i3.4543 [ESCI, Scopus; IF 2025 = 3.1, IF5 = 3.2]",
+      "citation": "Bae, H., Hur, J., Park, J., Choi, G. W., & Moon, J. (2024). Pre-service teachers' dual perspectives on generative AI: Benefits, challenges, and integrating into teaching and learning. Online Learning, 28(3). https://doi.org/10.24059/olj.v28i3.4543 [ESCI, Scopus; IF 2025 = 3.1, IF5 = 3.2]",
       "link": "https://doi.org/10.24059/olj.v28i3.4543"
     },
     {
       "year": "2024",
       "category": "International",
-      "citation": "‡ Moon, J., Lee, U., Koh, J., Jeong, Y., Byun, G., Lee, Y., & Lim, J. (2024). Generative artificial intelligence in educational game design: Nuanced challenges, design implications, and future research. Technology, Knowledge, and Learning https://doi.org/10.1007/s10758-024-09756-z [ESCI, Scopus; IF 2025 = 4.2, IF5 = 4.7]",
+      "citation": "‡ Moon, J., Lee, U., Koh, J., Jeong, Y., Lee, Y., Byun, G., & Lim, J. (2024). Generative artificial intelligence in educational game design: Nuanced challenges, design implications, and future research. Technology, Knowledge, and Learning, 30(1), 447–459. https://doi.org/10.1007/s10758-024-09756-z [ESCI, Scopus; IF 2025 = 4.2, IF5 = 4.7]",
       "link": "https://doi.org/10.1007/s10758-024-09756-z"
     },
     {
       "year": "2024",
       "category": "International",
-      "citation": "‡ Moon, J., McNeill, L., Edmonds, C., Banihashem, K., & Noroozi, O. (2024). Using learning analytics to explore peer learning patterns in asynchronous gamified environments. International Journal of Educational Technology in Higher Education https://doi.org/10.1186/s41239-024-00476-z [SSCI, Scopus; IF 2025 = 38.7, IF5 = 24.5]",
+      "citation": "‡ Moon, J., McNeill, L., Edmonds, C. T., Banihashem, S. K., & Noroozi, O. (2024). Using learning analytics to explore peer learning patterns in asynchronous gamified environments. International Journal of Educational Technology in Higher Education, 21, 45. https://doi.org/10.1186/s41239-024-00476-z [SSCI, Scopus; IF 2025 = 38.7, IF5 = 24.5]",
       "link": "https://doi.org/10.1186/s41239-024-00476-z"
     },
     {
       "year": "2024",
       "category": "International",
-      "citation": "‡ Moon, J., Yeo, S., Banihashem, K., & Noroozi, O. (2024). Using multimodal learning analytics as a formative assessment tool: Exploring collaborative dynamics in mathematics teacher education. Journal of Computer Assisted Learning https://doi.org/10.1111/jcal.13028 [SSCI, Scopus; IF 2025 = 5.7, IF5 = 6.8]",
+      "citation": "‡ Moon, J., Yeo, S., Banihashem, S. K., & Noroozi, O. (2024). Using multimodal learning analytics as a formative assessment tool: Exploring collaborative dynamics in mathematics teacher education. Journal of Computer Assisted Learning, 40(6), 2753–2771. https://doi.org/10.1111/jcal.13028 [SSCI, Scopus; IF 2025 = 5.7, IF5 = 6.8]",
       "link": "https://doi.org/10.1111/jcal.13028"
     },
     {
       "year": "2024",
       "category": "International",
-      "citation": "Yeo, S., Moon, J., & Kim, D. J. (2024). Transforming mathematics education with AI: Innovations, implementations, and insights. The Mathematical Education https://doi.org/10.7468/mathedu.2024.63.2.387 [KCI-indexed, IF5 =1.28]",
+      "citation": "Yeo, S., Moon, J., & Kim, D. J. (2024). Transforming mathematics education with AI: Innovations, implementations, and insights. The Mathematical Education. https://doi.org/10.7468/mathedu.2024.63.2.387 [KCI-indexed, IF5 =1.28]",
       "link": "https://doi.org/10.7468/mathedu.2024.63.2.387"
     },
     {
       "year": "2024",
       "category": "International",
-      "citation": "‡ * Awoyemi, I. D., Mercado, F., & Moon, J. (2024). A narrative review on immersive virtual reality in enhancing high school students’ mathematics competence: From TPACK perspective. The Mathematical Education https://doi.org/10.7468/mathedu.2024.63.2.1 [KCI-indexed, IF5 = 1.28]",
+      "citation": "*‡ Awoyemi, I. D., Mercado, F., & Moon, J. (2024). A narrative review on immersive virtual reality in enhancing high school students’ mathematics competence: From TPACK perspective. The Mathematical Education. https://doi.org/10.7468/mathedu.2024.63.2.1 [KCI-indexed, IF5 = 1.28]",
       "link": "https://doi.org/10.7468/mathedu.2024.63.2.1"
     },
     {
       "year": "2024",
       "category": "International",
-      "citation": "Choi, G. W., Lim, J., Kim, S., Moon, J., & Jung, Y. (2024). A case study of South Korean elementary school teachers’ emergence remote teaching. Knowledge Management & e-learning: International Journal. 16(2). 259-285. https://doi.org/10.34105/j.kmel.2024.16.013 [ESCI, Scopus; IF 2025 = 2.5, IF5 = 2.6]",
+      "citation": "Choi, G. W., Lim, J., Kim, S. H., Moon, J., & Jung, Y. J. (2024). A case study of South Korean elementary school teachers’ emergence remote teaching. Knowledge Management & e-learning: International Journal, 16(2), 259–285. https://doi.org/10.34105/j.kmel.2024.16.013 [ESCI, Scopus; IF 2025 = 2.5, IF5 = 2.6]",
       "link": "https://doi.org/10.34105/j.kmel.2024.16.013"
     },
     {
       "year": "2024",
       "category": "International",
-      "citation": "McNeill, L., Moon, J., Edmonds, C. (2024). Student engagement in a gamified online learning environment: A data mining approach. Journal of Applied Instructional Design https://doi.org/10.59668/1269.15624",
+      "citation": "McNeill, L., Moon, J., & Edmonds, C. (2024). Student engagement in a gamified online learning environment: A data mining approach. Journal of Applied Instructional Design. https://doi.org/10.59668/1269.15624",
       "link": "https://doi.org/10.59668/1269.15624"
     },
     {
@@ -1337,103 +1337,103 @@
     {
       "year": "2025",
       "category": "International",
-      "citation": "‡ * Moon, J., Yeo, S., Si, Q., & Ijeluola, A. S. (2025). A scoping review of game-based learning for mathematics teacher education. International Journal of Mathematical Education in Science and Technology https://doi.org/10.1080/0020739X.2024.2337934 [ESCI, Scopus; IF 2025 = 0.9, IF5 = 1.0]",
+      "citation": "*‡ Moon, J., Yeo, S., Si, Q., & Ijeluola, A. S. (2025). A scoping review of game-based learning for mathematics teacher education. International Journal of Mathematical Education in Science and Technology, 56(7), 1280–1308. https://doi.org/10.1080/0020739X.2024.2337934 [ESCI, Scopus; IF 2025 = 0.9, IF5 = 1.0]",
       "link": "https://doi.org/10.1080/0020739X.2024.2337934"
     },
     {
       "year": "2024",
       "category": "International",
-      "citation": "‡ Moon, J., Ke, F., Sokolikj, Z., & Chakraborty, S. (2024). Applying multimodal data fusion to track autistic adolescents’ representational flexibility development during virtual reality-based training . Computers & Education: X Reality, 4, 100063. https://doi.org/10.1016/j.cexr.2024.100063 [ESCI, Scopus; IF 2025 = 5.9, IF5 = 5.8]",
+      "citation": "‡ Moon, J., Ke, F., Sokolikj, Z., & Chakraborty, S. (2024). Applying multimodal data fusion to track autistic adolescents’ representational flexibility development during virtual reality-based training. Computers & Education: X Reality, 4, 100063. https://doi.org/10.1016/j.cexr.2024.100063 [ESCI, Scopus; IF 2025 = 5.9, IF5 = 5.8]",
       "link": "https://doi.org/10.1016/j.cexr.2024.100063"
     },
     {
       "year": "2024",
       "category": "International",
-      "citation": "Banihashem, K., Kerman, N. T., Noroozi, O., Moon, J., & Drachsler, H. (2024). Feedback sources in essay writing: peer-generated or AI-generated feedback?. International Journal of Educational Technology in Higher Education, 21, 23. https://doi.org/10.1186/s41239-024-00455-4 [SSCI, Scopus; IF 2025 = 38.7, IF5 = 24.5]",
+      "citation": "Banihashem, S. K., Kerman, N. T., Noroozi, O., Moon, J., & Drachsler, H. (2024). Feedback sources in essay writing: Peer-generated or AI-generated feedback? International Journal of Educational Technology in Higher Education, 21, 23. https://doi.org/10.1186/s41239-024-00455-4 [SSCI, Scopus; IF 2025 = 38.7, IF5 = 24.5]",
       "link": "https://doi.org/10.1186/s41239-024-00455-4"
     },
     {
       "year": "2024",
       "category": "International",
-      "citation": "* Na, C., Lee, D., Moon, J., & Shin, Y. (2024). Modeling undergraduate students’ learning dynamics between self-regulated learning patterns and community of inquiry. Education and Information Technologies https://doi.org/10.1007/s10639-024-12527-z [SSCI, Scopus; IF 2025 = 7.2, IF5 = 7.3]",
+      "citation": "* Na, C., Lee, D., Moon, J., & Shin, Y. (2024). Modeling undergraduate students’ learning dynamics between self-regulated learning patterns and community of inquiry. Education and Information Technologies, 29(15), 19621–19648. https://doi.org/10.1007/s10639-024-12527-z [SSCI, Scopus; IF 2025 = 7.2, IF5 = 7.3]",
       "link": "https://doi.org/10.1007/s10639-024-12527-z"
     },
     {
       "year": "2024",
       "category": "International",
-      "citation": "Dai, C., Ke, F., Pan, Y., Moon, J., & Liu, Z. (2024). Effects of artificial intelligence-powered virtual agents on learning outcomes in simulation-based learning: A meta-analysis. Educational Psychology Review, 36, 31. https://doi.org/10.1007/s10648-024-09855-4 [SSCI, Scopus; IF 2025 = 11.9, IF5 = 16.4]",
+      "citation": "Dai, C.-P., Ke, F., Pan, Y., Moon, J., & Liu, Z. (2024). Effects of artificial intelligence-powered virtual agents on learning outcomes in simulation-based learning: A meta-analysis. Educational Psychology Review, 36, 31. https://doi.org/10.1007/s10648-024-09855-4 [SSCI, Scopus; IF 2025 = 11.9, IF5 = 16.4]",
       "link": "https://doi.org/10.1007/s10648-024-09855-4"
     },
     {
       "year": "2024",
       "category": "International",
-      "citation": "‡ Moon, J. (2024). Learning experience design of verbal prompts in virtual reality-based training for autistic children. Research in Learning Technology, 32. https://dx.doi.org/10.25304/rlt.v32.3129 [ESCI, Scopus; IF 2025 = 2.1, IF5 = 2.4]",
-      "link": "https://dx.doi.org/10.25304/rlt.v32.3129"
+      "citation": "‡ Moon, J. (2024). Learning experience design of verbal prompts in virtual reality-based training for autistic children. Research in Learning Technology, 32. https://doi.org/10.25304/rlt.v32.3129 [ESCI, Scopus; IF 2025 = 2.1, IF5 = 2.4]",
+      "link": "https://doi.org/10.25304/rlt.v32.3129"
     },
     {
       "year": "2023",
       "category": "International",
-      "citation": "Glaser, N., Schmidt, M., Thull, C., Tennant, A., Moon, J., & Ousley, C. (2023). Learner experience design and unpacking sociocultural, technological, and pedagogical design considerations of spherical video-based virtual reality systems for autistic learners: A systematic literature review. Journal of Autism and Developmental Disorders https://doi.org/10.1007/s10803-023-06168-3 [SSCI, Scopus; IF 2025 = 2.6, IF5 = 4.2]",
+      "citation": "Glaser, N., Schmidt, M., Thull, C., Tennant, A., Moon, J., & Ousley, C. (2023). Learner experience design and unpacking sociocultural, technological, and pedagogical design considerations of spherical video-based virtual reality systems for autistic learners: A systematic literature review. Journal of Autism and Developmental Disorders, 54(12), 4719–4739. https://doi.org/10.1007/s10803-023-06168-3 [SSCI, Scopus; IF 2025 = 2.6, IF5 = 4.2]",
       "link": "https://doi.org/10.1007/s10803-023-06168-3"
     },
     {
       "year": "2023",
       "category": "International",
-      "citation": "* Lee, U., Jung, H., Jeon, Y., Soh, Y., Hwang, W., Moon, J., Kim, H. (2023). Few-shot is enough: Exploring ChatGPT prompt engineering method for automatic question generation in English education. Education and Information Technologies https://doi.org/10.1007/s10639-023-12249-8 [SSCI, Scopus; IF 2025 = 7.2, IF5 = 7.3]",
+      "citation": "* Lee, U., Jung, H., Jeon, Y., Sohn, Y., Hwang, W., Moon, J., & Kim, H. (2023). Few-shot is enough: Exploring ChatGPT prompt engineering method for automatic question generation in English education. Education and Information Technologies, 29(9), 11483–11515. https://doi.org/10.1007/s10639-023-12249-8 [SSCI, Scopus; IF 2025 = 7.2, IF5 = 7.3]",
       "link": "https://doi.org/10.1007/s10639-023-12249-8"
     },
     {
       "year": "2023",
       "category": "International",
-      "citation": "‡ Moon, J., Choi, G. W., & Seo, J. (2023). Revisiting multimedia learning design principles in virtual reality-based learning environments for autistic individuals. Virtual Reality, 27, 3101-3113. https://doi.org/10.1007/s10055-023-00856-2 [SCIE, Scopus; IF 2025 = 5.4, IF5 = 6.7] ﻿﻿",
+      "citation": "‡ Moon, J., Choi, G. W., & Seo, J. Y. (2023). Revisiting multimedia learning design principles in virtual reality-based learning environments for autistic individuals. Virtual Reality, 27, 3101–3113. https://doi.org/10.1007/s10055-023-00856-2 [SCIE, Scopus; IF 2025 = 5.4, IF5 = 6.7] ﻿﻿",
       "link": "https://doi.org/10.1007/s10055-023-00856-2"
     },
     {
       "year": "2023",
       "category": "International",
-      "citation": "‡ Moon, J., & Ke, F. (2023). Effects of adaptive prompts in virtual reality-based social skills training for children with autism. Journal of Autism and Developmental Disorders, https://doi.org/10.1007/s10803-023-06021-7 [SSCI, Scopus; IF 2025 = 2.6, IF5 = 4.2]",
+      "citation": "‡ Moon, J., & Ke, F. (2023). Effects of adaptive prompts in virtual reality-based social skills training for children with autism. Journal of Autism and Developmental Disorders, 54(8), 2826–2846. https://doi.org/10.1007/s10803-023-06021-7 [SSCI, Scopus; IF 2025 = 2.6, IF5 = 4.2]",
       "link": "https://doi.org/10.1007/s10803-023-06021-7"
     },
     {
       "year": "2023",
       "category": "International",
-      "citation": "Liu, Z., & Moon, J. (2023). A framework for applying sequential data analytics to design personalized digital game-based learning for computing education. Journal of Educational Technology & Society, 26(2), 181-197. https://doi.org/10.30191/ETS.202304_26(2).0013 [SSCI, Scopus; IF 2025 = 7.1, IF5 = 7.5]",
+      "citation": "Liu, Z., & Moon, J. (2023). A framework for applying sequential data analytics to design personalized digital game-based learning for computing education. Journal of Educational Technology & Society, 26(2), 181–197. https://doi.org/10.30191/ETS.202304_26(2).0013 [SSCI, Scopus; IF 2025 = 7.1, IF5 = 7.5]",
       "link": "https://doi.org/10.30191/ETS.202304_26(2).0013"
     },
     {
       "year": "2023",
       "category": "International",
-      "citation": "‡ Moon, J., Lee, D., Choi, G.W., Seo, J., Do, J., & Lim, T. (2023). Learning analytics in seamless learning environments: A systematic review. Interactive Learning Environments. https://doi.org/10.1080/10494820.2023.2170422 [SSCI, Scopus; IF 2025 = 6.7, IF5 = 7.1]",
+      "citation": "‡ Moon, J., Lee, D., Choi, G. W., Seo, J., Do, J., & Lim, T. (2023). Learning analytics in seamless learning environments: A systematic review. Interactive Learning Environments. https://doi.org/10.1080/10494820.2023.2170422 [SSCI, Scopus; IF 2025 = 6.7, IF5 = 7.1]",
       "link": "https://doi.org/10.1080/10494820.2023.2170422"
     },
     {
       "year": "2022",
       "category": "International",
-      "citation": "Ke, F., Moon, J., & Sokolikj, Z. (2022). Designing and deploying a virtual social sandbox for children with autism. Disability and Rehabilitation: Assistive Technology, 19(4), 1178-1209. https://doi.org/10.1080/17483107.2022.2156630 [SSCI, Scopus; IF 2025 = 2.1, IF5 = 3.3]",
+      "citation": "Ke, F., Moon, J., & Sokolikj, Z. (2022). Designing and deploying a virtual social sandbox for children with autism. Disability and Rehabilitation: Assistive Technology, 19(4), 1178–1209. https://doi.org/10.1080/17483107.2022.2156630 [SSCI, Scopus; IF 2025 = 2.1, IF5 = 3.3]",
       "link": "https://doi.org/10.1080/17483107.2022.2156630"
     },
     {
       "year": "2022",
       "category": "International",
-      "citation": "* Yu, J., Ma, W., Moon, J., & Denham, A. (2022). Developing a stealth assessment system using a continuous conjunctive model. Journal of Learning Analytics, 9(3), 11-31. https://doi.org/10.18608/jla.2022.7639 [ESCI, Scopus; IF 2025 = 3.4, IF5 = 3.9]",
+      "citation": "* Yu, J., Ma, W., Moon, J., & Denham, A. (2022). Developing a stealth assessment system using a continuous conjunctive model. Journal of Learning Analytics, 9(3), 11–31. https://doi.org/10.18608/jla.2022.7639 [ESCI, Scopus; IF 2025 = 3.4, IF5 = 3.9]",
       "link": "https://doi.org/10.18608/jla.2022.7639"
     },
     {
       "year": "2022",
       "category": "International",
-      "citation": "‡ Moon, J., Ke, F., Sokolikj, Z., & Dahlstrom-Hakki, I. (2022). Multimodal data fusion to track students’ distress during educational gameplay. Journal of Learning Analytics, 9(3), 75-87. https://doi.org/10.18608/jla.2022.7631 [ESCI, Scopus; IF 2025 = 3.4, IF5 = 3.9]",
+      "citation": "‡ Moon, J., Ke, F., Sokolikj, Z., & Dahlstrom-Hakki, I. (2022). Multimodal data fusion to track students’ distress during educational gameplay. Journal of Learning Analytics, 9(3), 75–87. https://doi.org/10.18608/jla.2022.7631 [ESCI, Scopus; IF 2025 = 3.4, IF5 = 3.9]",
       "link": "https://doi.org/10.18608/jla.2022.7631"
     },
     {
       "year": "2022",
       "category": "International",
-      "citation": "Seo, J., Moon, J., Choi, G.W., & Do, J. (2022). A scoping review of three computational approaches to ethnographic research in digital learning environments. TechTrends. 66, 102–111. https://doi.org/10.1007/s11528-021-00689-3 [ESCI, Scopus; IF 2025 = 5.2, IF5 = 4.6]",
+      "citation": "Seo, J., Moon, J., Choi, G. W., & Do, J. (2022). A scoping review of three computational approaches to ethnographic research in digital learning environments. TechTrends, 66, 102–111. https://doi.org/10.1007/s11528-021-00689-3 [ESCI, Scopus; IF 2025 = 5.2, IF5 = 4.6]",
       "link": "https://doi.org/10.1007/s11528-021-00689-3"
     },
     {
       "year": "2022",
       "category": "International",
-      "citation": "Ke, F., Moon, J., & Sokolikj, Z. (2022). Virtual reality-based social skills training for children with autism spectrum disorder. Journal of Special Education Technology, 37(1), 49-62. https://doi.org/10.1177/0162643420945603 [SSCI, Scopus; IF 2025 = 2.7, IF5 = 2.8]",
+      "citation": "Ke, F., Moon, J., & Sokolikj, Z. (2022). Virtual reality-based social skills training for children with autism spectrum disorder. Journal of Special Education Technology, 37(1), 49–62. https://doi.org/10.1177/0162643420945603 [SSCI, Scopus; IF 2025 = 2.7, IF5 = 2.8]",
       "link": "https://doi.org/10.1177/0162643420945603"
     },
     {
@@ -1445,25 +1445,25 @@
     {
       "year": "2021",
       "category": "International",
-      "citation": "‡ Moon, J., & Park, Y. (2021). A scoping review on open educational resources to support interactions of learners with disabilities. The International Review of Research in Open and Distributed Learning https://doi.org/10.19173/irrodl.v22i1.5110 [SSCI, Scopus; IF 2025 = 4.5, IF5 = 3.7]",
+      "citation": "‡ Moon, J., & Park, Y. (2021). A scoping review on open educational resources to support interactions of learners with disabilities. The International Review of Research in Open and Distributed Learning. https://doi.org/10.19173/irrodl.v22i1.5110 [SSCI, Scopus; IF 2025 = 4.5, IF5 = 3.7]",
       "link": "https://doi.org/10.19173/irrodl.v22i1.5110"
     },
     {
       "year": "2021",
       "category": "International",
-      "citation": "Tlili, A., Chang, M., Moon, J., Liu, Z., Burgos, D., Chen, N. S., & Kinshuk (2021). A systematic literature review of empirical studies on learning analytics in educational games. International Journal of Interactive Multimedia and Artificial Intelligence, 7(2). http://dx.doi.org/10.9781/ijimai.2021.03.003 [SCIE, Scopus; IF 2025 = 2.9, IF5 = 2.2]",
-      "link": "http://dx.doi.org/10.9781/ijimai.2021.03.003"
+      "citation": "Tlili, A., Chang, M., Moon, J., Liu, Z., Burgos, D., Chen, N.-S., & Kinshuk (2021). A systematic literature review of empirical studies on learning analytics in educational games. International Journal of Interactive Multimedia and Artificial Intelligence, 7(2). https://doi.org/10.9781/ijimai.2021.03.003 [SCIE, Scopus; IF 2025 = 2.9, IF5 = 2.2]",
+      "link": "https://doi.org/10.9781/ijimai.2021.03.003"
     },
     {
       "year": "2020",
       "category": "International",
-      "citation": "‡ Moon, J., Ke, F., & Sokolikj, Z. (2020). Automatic assessment of cognitive and emotional states in virtual reality-based flexibility training for adolescents with autism. British Journal of Educational Technology, 51(5), 1766-1784. https://dx.doi.org/10.1111/bjet.13005 [SSCI, Scopus; IF 2025 = 13.0, IF5 = 11.1]",
-      "link": "https://dx.doi.org/10.1111/bjet.13005"
+      "citation": "‡ Moon, J., Ke, F., & Sokolikj, Z. (2020). Automatic assessment of cognitive and emotional states in virtual reality-based flexibility training for adolescents with autism. British Journal of Educational Technology, 51(5), 1766–1784. https://doi.org/10.1111/bjet.13005 [SSCI, Scopus; IF 2025 = 13.0, IF5 = 11.1]",
+      "link": "https://doi.org/10.1111/bjet.13005"
     },
     {
       "year": "2020",
       "category": "International",
-      "citation": "Liu, Z., Moon, J., Kim, B., & Dai, C. (2020). Integrating adaptivity to educational games: A combination of bibliometric and meta-analytic review. Educational Technology Research and Development. 68, 1931-1959. https://doi.org/10.1007/s11423-020-09791-4 [SSCI, Scopus; IF 2025 = 5.6, IF5 = 6.3]",
+      "citation": "Liu, Z., Moon, J., Kim, B., & Dai, C.-P. (2020). Integrating adaptivity to educational games: A combination of bibliometric and meta-analytic review. Educational Technology Research and Development, 68, 1931–1959. https://doi.org/10.1007/s11423-020-09791-4 [SSCI, Scopus; IF 2025 = 5.6, IF5 = 6.3]",
       "link": "https://doi.org/10.1007/s11423-020-09791-4"
     },
     {
@@ -1475,56 +1475,56 @@
     {
       "year": "2020",
       "category": "International",
-      "citation": "‡ Moon, J., & Ke, F. (2020). Exploring the relationships among middle school students’ peer interactions, task efficiency, and learning engagement in game-based learning. Simulation & Gaming, 51(3), 310-335. https://doi.org/10.1177/1046878120907940 [ESCI, Scopus; IF 2025 = 2.2, IF5 = 3.2]",
+      "citation": "‡ Moon, J., & Ke, F. (2020). Exploring the relationships among middle school students’ peer interactions, task efficiency, and learning engagement in game-based learning. Simulation & Gaming, 51(3), 310–335. https://doi.org/10.1177/1046878120907940 [ESCI, Scopus; IF 2025 = 2.2, IF5 = 3.2]",
       "link": "https://doi.org/10.1177/1046878120907940"
     },
     {
       "year": "2020",
       "category": "International",
-      "citation": "Moon, J., Do, J., Lee, D., & Choi, G. (2020). A conceptual framework for teaching computational thinking in personalized OERs. Smart Learning Environments, 7(6). https://doi.org/10.1186/s40561-019-0108-z [SSCI, Scopus; IF 2025 = 17.9, IF5 = 14.5]",
+      "citation": "Moon, J., Do, J., Lee, D., & Choi, G. W. (2020). A conceptual framework for teaching computational thinking in personalized OERs. Smart Learning Environments, 7(6). https://doi.org/10.1186/s40561-019-0108-z [SSCI, Scopus; IF 2025 = 17.9, IF5 = 14.5]",
       "link": "https://doi.org/10.1186/s40561-019-0108-z"
     },
     {
       "year": "2019",
       "category": "International",
-      "citation": "‡ Moon, J., & Ke, F. (2019). In-game actions to promote game-based math learning engagement. Journal of Educational Computing Research, 58(4), 863-885. https://doi.org/10.1177/0735633119878611 [SSCI, Scopus; IF 2025 = 8.5, IF5 = 8.1]",
+      "citation": "‡ Moon, J., & Ke, F. (2019). In-game actions to promote game-based math learning engagement. Journal of Educational Computing Research, 58(4), 863–885. https://doi.org/10.1177/0735633119878611 [SSCI, Scopus; IF 2025 = 8.5, IF5 = 8.1]",
       "link": "https://doi.org/10.1177/0735633119878611"
     },
     {
       "year": "2019",
       "category": "International",
-      "citation": "‡ Moon, J., & Ke, F. (2019). Exploring the treatment integrity of virtual reality-based social skills training for children with high-functioning autism. Interactive Learning Environments, 29(6), 939-953. http://dx.doi.org/10.1080/10494820.2019.1613665 [SSCI, Scopus; IF 2025 = 6.7, IF5 = 7.1]",
-      "link": "http://dx.doi.org/10.1080/10494820.2019.1613665"
+      "citation": "‡ Moon, J., & Ke, F. (2019). Exploring the treatment integrity of virtual reality-based social skills training for children with high-functioning autism. Interactive Learning Environments, 29(6), 939–953. https://doi.org/10.1080/10494820.2019.1613665 [SSCI, Scopus; IF 2025 = 6.7, IF5 = 7.1]",
+      "link": "https://doi.org/10.1080/10494820.2019.1613665"
     },
     {
       "year": "2018",
       "category": "International",
-      "citation": "Ke, F., & Moon, J. (2018). Virtual collaborative gaming as social skills training for high‐functioning autistic children. British Journal of Educational Technology, 49(4), 728-741. https://doi.org/10.1111/bjet.12626 [SSCI, Scopus; IF 2025 = 13.0, IF5 = 11.1]",
+      "citation": "Ke, F., & Moon, J. (2018). Virtual collaborative gaming as social skills training for high‐functioning autistic children. British Journal of Educational Technology, 49(4), 728–741. https://doi.org/10.1111/bjet.12626 [SSCI, Scopus; IF 2025 = 13.0, IF5 = 11.1]",
       "link": "https://doi.org/10.1111/bjet.12626"
     },
     {
       "year": "2018",
       "category": "International",
-      "citation": "‡ Moon, J. (2018). Reviews of social embodiment for design of non-player characters in virtual reality-based social skill training for autistic children. Multimodal Technologies and Interaction, 2(3), 53-62. https://doi.org/10.3390/mti2030053 [ESCI, Scopus; IF 2025 = 3.3, IF5 = 3.4]",
+      "citation": "‡ Moon, J. (2018). Reviews of social embodiment for design of non-player characters in virtual reality-based social skill training for autistic children. Multimodal Technologies and Interaction, 2(3), 53–62. https://doi.org/10.3390/mti2030053 [ESCI, Scopus; IF 2025 = 3.3, IF5 = 3.4]",
       "link": "https://doi.org/10.3390/mti2030053"
     },
     {
       "year": "2020",
       "category": "Korean",
-      "citation": "Do, J., Kim. S., & Moon, J. (2020). Exploring synchronous online course cases on secondary schools via semantic network analysis. Journal of Qualitative Inquiry. 6(3), 637-681. http://www.riss.kr/link?id=A107079753",
+      "citation": "Do, J., Kim, S., & Moon, J. (2020). Exploring synchronous online course cases on secondary schools via semantic network analysis. Journal of Qualitative Inquiry, 6(3), 637–681. http://www.riss.kr/link?id=A107079753",
       "link": "http://www.riss.kr/link?id=A107079753"
     },
     {
       "year": "2013",
       "category": "Korean",
-      "citation": "Ryu, J., & Moon, J. (2013). The effects of line length and information seeking in e-book for learning on eye-fixation time, cognitive load, and comprehension. The Korea Educational Review, 19(3), 293-313. http://uci.or.kr/G704-001273.2013.19.3.007",
+      "citation": "Ryu, J., & Moon, J. (2013). The effects of line length and information seeking in e-book for learning on eye-fixation time, cognitive load, and comprehension. The Korea Educational Review, 19(3), 293–313. http://uci.or.kr/G704-001273.2013.19.3.007",
       "link": "http://uci.or.kr/G704-001273.2013.19.3.007"
     },
     {
       "year": "2013",
       "category": "Korean",
-      "citation": "Ryu, J., Jung, H., & Moon, J. (2013). Needs analysis of distance education students for using e-textbooks on smart pads. The Journal of the Korea Content, 13(10), 594-603. http://doi.org/10.5392/JKCA.2013.13.10.594",
-      "link": "http://doi.org/10.5392/JKCA.2013.13.10.594"
+      "citation": "Ryu, J., Jung, H., & Moon, J. (2013). Needs analysis of distance education students for using e-textbooks on smart pads. The Journal of the Korea Content, 13(10), 594–603. https://doi.org/10.5392/JKCA.2013.13.10.594",
+      "link": "https://doi.org/10.5392/JKCA.2013.13.10.594"
     }
   ],
   "bookChapters": [
@@ -1550,14 +1550,15 @@
     },
     {
       "year": "2027",
-      "title": "Leveraging analytics to enhance immersive teacher simulations: Challenges and opportunities",
-      "authors": "Hong, S., Moon, J., Hwang, J., Eom, T., & Seo, G.",
-      "venue": "Innovations in immersive learning for teacher education: International perspectives · Springer",
+      "title": "Multimodal analysis of preservice teachers’ interactions in a generative AI-enhanced immersive teacher simulation",
+      "authors": "Hong, S., Moon, J., Eom, T., Hwang, J., & Seo, J.",
+      "venue": "Innovations in immersive learning for teacher education: International perspectives · Springer Nature",
       "bookTitle": "Innovations in immersive learning for teacher education: International perspectives",
-      "publisher": "Springer",
+      "publisher": "Springer Nature",
       "link": "",
       "doi": "",
       "tags": [
+        "GenAI",
         "XR",
         "Analytics",
         "Teacher Ed"
@@ -1565,12 +1566,12 @@
       "note": "",
       "status": "In Press",
       "type": "Book Chapter",
-      "citation": "Hong, S., Moon, J., Hwang, J., Eom, T., & Seo, G. (In Press, 2027). Leveraging analytics to enhance immersive teacher simulations: Challenges and opportunities. In D. Tafazoli, E. Southgate, & E. Shaw (Eds.), Innovations in immersive learning for teacher education: International perspectives. Springer."
+      "citation": "Hong, S., Moon, J., Eom, T., Hwang, J., & Seo, J. (In Press, 2027). Multimodal analysis of preservice teachers’ interactions in a generative AI-enhanced immersive teacher simulation. In D. Tafazoli, E. Southgate, & E. Shaw (Eds.), Innovations in immersive learning for teacher education: International perspectives. Springer Nature."
     },
     {
       "year": "2027",
       "title": "Designing for ethical deliberation and reasoning: AI-mediated dilemma spaces and exploratory learning",
-      "authors": "Moon, J., Lee, Y., Hong, S., Cho, M., Uddin, M., & Rho, J.",
+      "authors": "Moon, J., Lee, Y., Hong, S., Cho, M., Uddin, M. M., & Rho, J.",
       "venue": "Metaverse, generative AI, and brain–computer interfaces: Shaping the future of the digital landscape · Routledge",
       "bookTitle": "Metaverse, generative AI, and brain–computer interfaces: Shaping the future of the digital landscape",
       "publisher": "Routledge",
@@ -1584,7 +1585,7 @@
       "note": "corresponding author",
       "status": "In Press",
       "type": "Book Chapter",
-      "citation": "‡ Moon, J., Lee, Y., Hong, S., Cho, M., Uddin, M., & Rho, J. (In Press, 2027). Designing for ethical deliberation and reasoning: AI-mediated dilemma spaces and exploratory learning. In A. Darejeh & S. Sepasgozar (Eds.), Metaverse, generative AI, and brain–computer interfaces: Shaping the future of the digital landscape. Routledge."
+      "citation": "‡ Moon, J., Lee, Y., Hong, S., Cho, M., Uddin, M. M., & Rho, J. (In Press, 2027). Designing for ethical deliberation and reasoning: AI-mediated dilemma spaces and exploratory learning. In A. Darejeh & S. Sepasgozar (Eds.), Metaverse, generative AI, and brain–computer interfaces: Shaping the future of the digital landscape. Routledge."
     },
     {
       "year": "2026",
@@ -1641,11 +1642,11 @@
     },
     {
       "year": "2021",
-      "title": "Designing Dynamic Learning Supports for Game and Simulation-Based Learning in STEM Education",
-      "authors": "Kim, B. J., Ke, F., Moon, J., and West, L.",
-      "venue": "Aprea C. and Ifenthaler, D.(eds.) in Game-based Learning Across the Disciplines. Advances in Game-Based Learning, Springer, Cham",
-      "bookTitle": "",
-      "publisher": "",
+      "title": "Designing dynamic learning supports for game and simulation-based learning in STEM education",
+      "authors": "Kim, B.-J., Ke, F., Moon, J., & West, L.",
+      "venue": "Game-based learning across the disciplines (pp. 189–212) · Springer",
+      "bookTitle": "Game-based learning across the disciplines (pp. 189–212)",
+      "publisher": "Springer",
       "link": "https://doi.org/10.1007/978-3-030-75142-5_8",
       "doi": "10.1007/978-3-030-75142-5_8",
       "tags": [
@@ -1655,15 +1656,15 @@
       "note": "",
       "status": "Published",
       "type": "Book Chapter",
-      "citation": "Kim, B. J., Ke, F., Moon, J., and West, L. (2021). Designing Dynamic Learning Supports for Game and Simulation-Based Learning in STEM Education, Aprea C. and Ifenthaler, D.(eds.) in Game-based Learning Across the Disciplines. Advances in Game-Based Learning, Springer, Cham. https://doi.org/10.1007/978-3-030-75142-5_8"
+      "citation": "Kim, B.-J., Ke, F., Moon, J., & West, L. (2021). Designing dynamic learning supports for game and simulation-based learning in STEM education. In C. Aprea & D. Ifenthaler (Eds.), Game-based learning across the disciplines (pp. 189–212). Springer. https://doi.org/10.1007/978-3-030-75142-5_8"
     },
     {
       "year": "2020",
-      "title": "Open Educational Resources in Korea",
-      "authors": "Choi, G., Moon, J., Do, J., & Lee, D.",
-      "venue": "Huang, R., Liu, D., Tlili, A., Gao, Y., & Koper, R. (eds.) Open Education Resources in “Belt and Road” Countries, Lecture Note Series in Educational Technology. Springer, Singapore",
-      "bookTitle": "",
-      "publisher": "",
+      "title": "Open educational resources in Korea",
+      "authors": "Choi, G. W., Moon, J., Do, J., & Lee, D.",
+      "venue": "Current state of open educational resources in the “Belt and Road” countries (pp. 63–81) · Springer",
+      "bookTitle": "Current state of open educational resources in the “Belt and Road” countries (pp. 63–81)",
+      "publisher": "Springer",
       "link": "https://doi.org/10.1007/978-981-15-3040-1_5",
       "doi": "10.1007/978-981-15-3040-1_5",
       "tags": [
@@ -1672,16 +1673,16 @@
       "note": "",
       "status": "Published",
       "type": "Book Chapter",
-      "citation": "Choi, G., Moon, J., Do, J., & Lee, D. (2020). Open Educational Resources in Korea. Huang, R., Liu, D., Tlili, A., Gao, Y., & Koper, R. (eds.) Open Education Resources in “Belt and Road” Countries, Lecture Note Series in Educational Technology. Springer, Singapore. https://doi.org/10.1007/978-981-15-3040-1_5"
+      "citation": "Choi, G. W., Moon, J., Do, J., & Lee, D. (2020). Open educational resources in Korea. In R. Huang, D. Liu, A. Tlili, Y. Gao, & R. Koper (Eds.), Current state of open educational resources in the “Belt and Road” countries (pp. 63–81). Springer. https://doi.org/10.1007/978-981-15-3040-1_5"
     },
     {
       "year": "2019",
-      "title": "Rich Representations for Analyzing Learning Trajectories: Systematic Review on Sequential-Data Analytics in Game-based Learning Research",
-      "authors": "Moon, J. & Liu, Z.",
-      "venue": "Tlili, A., & Maiga (eds.) Data Analytics Approaches in Educational Games and Gamification Systems, Smart Computing, and Intelligence, Springer, Singapore",
-      "bookTitle": "",
-      "publisher": "",
-      "link": "http://doi.org/10.1007/978-981-32-9335-9_2",
+      "title": "Rich representations for analyzing learning trajectories: Systematic review on sequential data analytics in game-based learning research",
+      "authors": "Moon, J., & Liu, Z.",
+      "venue": "Data analytics approaches in educational games and gamification systems (pp. 27–53) · Springer",
+      "bookTitle": "Data analytics approaches in educational games and gamification systems (pp. 27–53)",
+      "publisher": "Springer",
+      "link": "https://doi.org/10.1007/978-981-32-9335-9_2",
       "doi": "10.1007/978-981-32-9335-9_2",
       "tags": [
         "Analytics",
@@ -1692,16 +1693,16 @@
       "note": "",
       "status": "Published",
       "type": "Book Chapter",
-      "citation": "Moon, J. & Liu, Z. (2019). Rich Representations for Analyzing Learning Trajectories: Systematic Review on Sequential-Data Analytics in Game-based Learning Research. Tlili, A., & Maiga (eds.) Data Analytics Approaches in Educational Games and Gamification Systems, Smart Computing, and Intelligence, Springer, Singapore. http://doi.org/10.1007/978-981-32-9335-9_2"
+      "citation": "Moon, J., & Liu, Z. (2019). Rich representations for analyzing learning trajectories: Systematic review on sequential data analytics in game-based learning research. In A. Tlili & M. Chang (Eds.), Data analytics approaches in educational games and gamification systems (pp. 27–53). Springer. https://doi.org/10.1007/978-981-32-9335-9_2"
     },
     {
       "year": "2019",
-      "title": "Educational Games and Gamification: From Foundations to Applications of Data Analytics",
+      "title": "Educational games and gamification: From foundations to applications of data analytics",
       "authors": "Kang, J., Moon, J., & Diederich, M.",
-      "venue": "Tlili, A., & Maiga (eds.) Data Analytics Approaches in Educational Games and Gamification Systems, Smart Computing, and Intelligence, Springer, Singapore",
-      "bookTitle": "",
-      "publisher": "",
-      "link": "http://doi.org/10.1007/978-981-32-9335-9_1",
+      "venue": "Data analytics approaches in educational games and gamification systems (pp. 3–23) · Springer",
+      "bookTitle": "Data analytics approaches in educational games and gamification systems (pp. 3–23)",
+      "publisher": "Springer",
+      "link": "https://doi.org/10.1007/978-981-32-9335-9_1",
       "doi": "10.1007/978-981-32-9335-9_1",
       "tags": [
         "Analytics",
@@ -1711,7 +1712,7 @@
       "note": "",
       "status": "Published",
       "type": "Book Chapter",
-      "citation": "Kang, J., Moon, J., & Diederich, M. (2019). Educational Games and Gamification: From Foundations to Applications of Data Analytics. Tlili, A., & Maiga (eds.) Data Analytics Approaches in Educational Games and Gamification Systems, Smart Computing, and Intelligence, Springer, Singapore. http://doi.org/10.1007/978-981-32-9335-9_1."
+      "citation": "Kang, J., Moon, J., & Diederich, M. (2019). Educational games and gamification: From foundations to applications of data analytics. In A. Tlili & M. Chang (Eds.), Data analytics approaches in educational games and gamification systems (pp. 3–23). Springer. https://doi.org/10.1007/978-981-32-9335-9_1"
     }
   ],
   "workingPapers": [
@@ -1901,10 +1902,10 @@
       "status": "Under review",
       "year": "Pipeline",
       "title": "A Bayesian meta-analysis of virtual reality-based safety training in construction sector",
-      "authors": "Moon, J., Awoyemi, I., Abu, S., Kim, E., & Marchiori, R.",
+      "authors": "Moon, J., Awoyemi, I. D., Abu, S., Kim, E., & Marchiori, R.",
       "note": "corresponding author",
       "venue": "Virtual Reality",
-      "citation": "*‡ Moon, J., Awoyemi, I., Abu, S., Kim, E., & Marchiori, R. (Under review). A Bayesian meta-analysis of virtual reality-based safety training in construction sector. Virtual Reality.",
+      "citation": "*‡ Moon, J., Awoyemi, I. D., Abu, S., Kim, E., & Marchiori, R. (Under review). A Bayesian meta-analysis of virtual reality-based safety training in construction sector. Virtual Reality.",
       "link": ""
     },
     {
@@ -1961,10 +1962,10 @@
       "status": "Under review",
       "year": "Pipeline",
       "title": "Exploring fidelity dimensions in extended reality technologies for mechanical engineering education: A systematic review",
-      "authors": "Awoyemi, I., Abu, S., Yuvaraja, H. K., Patiballa, K., & Moon, J.",
+      "authors": "Awoyemi, I. D., Abu, S., Yuvaraja, H. K., Patiballa, S. K., & Moon, J.",
       "note": "mentored collaboration",
       "venue": "TechTrends",
-      "citation": "* Awoyemi, I., Abu, S., Yuvaraja, H. K., Patiballa, K., & Moon, J. (Under review). Exploring fidelity dimensions in extended reality technologies for mechanical engineering education: A systematic review. TechTrends. (ESCI-indexed journal).",
+      "citation": "* Awoyemi, I. D., Abu, S., Yuvaraja, H. K., Patiballa, S. K., & Moon, J. (Under review). Exploring fidelity dimensions in extended reality technologies for mechanical engineering education: A systematic review. TechTrends. (ESCI-indexed journal).",
       "link": ""
     },
     {
@@ -2057,10 +2058,10 @@
       "status": "Under review",
       "year": "Pipeline",
       "title": "AI-enhanced educational game design: From the content generation to testing",
-      "authors": "Moon, J., Awoyemi, I., Abu, S., Na, H., Lee, Y., & Choi, G. W.",
+      "authors": "Moon, J., Awoyemi, I. D., Abu, S., Na, H., Lee, Y., & Choi, G. W.",
       "note": "",
       "venue": "Engineering Educational Games for a Sustainable Society: Play, Learn, and Transform, Springer",
-      "citation": "Moon, J., Awoyemi, I., Abu, S., Na, H., Lee, Y., & Choi, G. W. (Under review). AI-enhanced educational game design: From the content generation to testing. Engineering Educational Games for a Sustainable Society: Play, Learn, and Transform, Springer.",
+      "citation": "Moon, J., Awoyemi, I. D., Abu, S., Na, H., Lee, Y., & Choi, G. W. (Under review). AI-enhanced educational game design: From the content generation to testing. Engineering Educational Games for a Sustainable Society: Play, Learn, and Transform, Springer.",
       "link": ""
     },
     {
@@ -2141,10 +2142,10 @@
       "status": "In preparation",
       "year": "Pipeline",
       "title": "Modeling behavioral dynamics and cognitive states in virtual reality safety training: A learning analytics approach",
-      "authors": "Abu, S., Awoyemi, I., Moon, J.",
+      "authors": "Abu, S., Awoyemi, I. D., & Moon, J.",
       "note": "mentored collaboration",
       "venue": "",
-      "citation": "* Abu, S., Awoyemi, I., Moon, J. (In preparation). Modeling behavioral dynamics and cognitive states in virtual reality safety training: A learning analytics approach.",
+      "citation": "* Abu, S., Awoyemi, I. D., & Moon, J. (In preparation). Modeling behavioral dynamics and cognitive states in virtual reality safety training: A learning analytics approach.",
       "link": ""
     },
     {
@@ -2153,10 +2154,10 @@
       "status": "In preparation",
       "year": "Pipeline",
       "title": "Predictive validation of behavioral learning analytics: A machine learning approach",
-      "authors": "Abu, S., Awoyemi, I., Moon, J.",
+      "authors": "Abu, S., Awoyemi, I. D., & Moon, J.",
       "note": "mentored collaboration",
       "venue": "",
-      "citation": "* Abu, S., Awoyemi, I., Moon, J. (In preparation). Predictive validation of behavioral learning analytics: A machine learning approach.",
+      "citation": "* Abu, S., Awoyemi, I. D., & Moon, J. (In preparation). Predictive validation of behavioral learning analytics: A machine learning approach.",
       "link": ""
     },
     {
@@ -2714,30 +2715,30 @@
       "theme": "charcoal"
     }
   ],
-  "serviceReviewCopy": "Review service spans 23 journals across educational technology, learning sciences, and immersive learning, alongside grant review for National Science Foundation and Swiss National Sciences Foundation.",
+  "serviceReviewCopy": "Review service spans 23 journals across educational technology, learning sciences, and immersive learning, alongside grant review for National Science Foundation and Swiss National Science Foundation.",
   "talks": [
     {
       "title": "Enhancing the resolution of instructional design evaluation: Reliability and validity analysis of a multi-agent system applying Gagné’s nine events of instruction",
       "meta": "ICER 2026, Seoul, South Korea."
     },
     {
-      "title": "Teachers Designing AI: A Mentored Model of Situated Learning in the National AI Challenge",
-      "meta": "Presented at the 2026 International Conference on Learning Sciences and Educational Innovation (ICOLSEI). Seoul, South Korea."
+      "title": "Teachers designing AI: A mentored model of situated learning in the National AI Challenge",
+      "meta": "Presented at the 2026 International Conference on Learning Sciences and Educational Innovation (ICOLSEI), Seoul, South Korea."
     },
     {
       "title": "FieldExplorer: A network-based visualization platform for supporting novice researchers’ academic decision-making",
-      "meta": "Proposal submitted to the International Conference on Learning Sciences and Educational Innovation (ICOLSEI), Seoul, South Korea"
+      "meta": "Proposal submitted to the International Conference on Learning Sciences and Educational Innovation (ICOLSEI), Seoul, South Korea."
     },
     {
       "title": "SpeakWise: Capturing real-time reasoning evidence traces through AI-mediated oral assessment",
-      "meta": "Proposal submitted to the International Conference on Learning Sciences and Educational Innovation (ICOLSEI), Seoul, South Korea"
+      "meta": "Proposal submitted to the International Conference on Learning Sciences and Educational Innovation (ICOLSEI), Seoul, South Korea."
     },
     {
       "title": "Cognitive diagnostic modeling from open educational game data: A cross-domain analysis in science learning",
       "meta": "Poster Session, AERA 2026, Los Angeles, United States."
     },
     {
-      "title": "Embodied arts-Integrated AI literacy: A nested mixed-methods preliminary study with K-12 educators",
+      "title": "Embodied arts-integrated AI literacy: A nested mixed-methods preliminary study with K-12 educators",
       "meta": "Poster Session, AERA 2026, Los Angeles, United States."
     },
     {

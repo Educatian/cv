@@ -91,7 +91,7 @@
     [/ICOLSEI/, "academic-logos/icolsei.webp", "ICOLSEI 2026"],
     [/\bICER\b/, "academic-logos/icer.webp", "ICER"],
     [/APSCE|\bICCE\b/, "academic-logos/apsce.webp", "Asia-Pacific Society for Computers in Education"],
-    [/Education Communications and Technology/, "affiliation-logos/aect.png", "AECT"],
+    [/Education(?:al)? Communications and Technology/, "affiliation-logos/aect.png", "AECT"],
     [/Society of the Learning Sciences/, "affiliation-logos/isls.png", "ISLS"],
     [/Behaviour & Information Technology/, "journal-covers/thumb/bit.webp", "Behaviour & Information Technology"],
     [/Computer-Supported Collaborative Learning/, "academic-logos/ijcscl.webp", "ijCSCL"],
